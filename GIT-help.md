@@ -1,5 +1,7 @@
 #### Git while working
 
+##### branch
+
 delete branch local
 ```
 git branch -d <branchName>
@@ -15,6 +17,8 @@ rename branch
 git branch -m <newname>
 ```
 
+##### remote
+
 rename remote branch
 ```
 git branch -m newname
@@ -22,15 +26,25 @@ git push origin :oldname # delete old
 git push origin newname  # push new
 ```
 
+set remote url
+```
+git remote set-url origin git@github.com:Samsung/iotjs.git
+git remote set-url origin git@github.com:seanshpark/iotjs.git
+```
+
+add remote
+```
+git remote add upstream git@github.com:Samsung/iotjs.git
+git remote add upstream git@github.com:Samsung/jerryscript.git
+git remote add seanshpark git@github.com:seanshpark/jerryscript.git
+```
+
+##### undo
+
 undo last commit 
 ```
 git reset --soft HEAD~1 
 git reset (file)
-```
-
-undo last commit
-```
-git reset --soft HEAD~1
 ```
 
 undo add file

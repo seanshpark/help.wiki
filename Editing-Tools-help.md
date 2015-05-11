@@ -1,6 +1,6 @@
 #### Sublime Text 2
 
-##### Show trailing spaces package
+##### Show trailing spaces as RED background
 
 https://github.com/SublimeText/TrailingSpaces
 

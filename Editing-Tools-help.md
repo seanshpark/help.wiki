@@ -8,3 +8,13 @@ https://github.com/SublimeText/TrailingSpaces
 2. "Preferences > Browse Packages", this will open a explorer window
 3. copy extracted folder "TrailingSpaces-master" to packages folder
 4. restart editor
+
+
+##### CMake #####
+
+1. clone https://github.com/zyxar/Sublime-CMakeLists to CMake
+```
+cd ~/.config/sublime-text-2/Packages
+git clone https://github.com/zyxar/Sublime-CMakeLists CMake
+```
+2. restart editor

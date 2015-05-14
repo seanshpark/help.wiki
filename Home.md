@@ -1,4 +1,4 @@
-Let this be some help for my programming environment,
+Let this be some help for my development environment,
 
 * [Editing Tools Help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)

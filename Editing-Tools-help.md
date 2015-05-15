@@ -10,7 +10,7 @@ https://github.com/SublimeText/TrailingSpaces
 4. restart editor
 
 
-##### CMake #####
+#### CMake ####
 
 1. clone https://github.com/zyxar/Sublime-CMakeLists to CMake
 ```

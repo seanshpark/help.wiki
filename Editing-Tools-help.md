@@ -12,10 +12,11 @@ https://github.com/SublimeText/TrailingSpaces
 
 #### CMake ####
 
-1. clone https://github.com/zyxar/Sublime-CMakeLists to CMake
+1 clone https://github.com/zyxar/Sublime-CMakeLists to CMake
 ```
 cd ~/.config/sublime-text-2/Packages
 git clone https://github.com/zyxar/Sublime-CMakeLists CMake
 ```
 in Mac, its (home)Library/Application Support/Sublime Text 2/Packages
-2. restart editor
+
+2 restart editor

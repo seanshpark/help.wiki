@@ -55,7 +55,7 @@ git reset <filename>
 
 ##### patch
 
-get the patch
+get the patch
 ```
 # git checkout to applied version
 git format-patch (hash of previous version)

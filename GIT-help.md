@@ -51,3 +51,24 @@ undo add file
 ```
 git reset <filename>
 ```
+
+
+##### patch
+
+get the patch
+```
+# git checkout to applied version
+git format-patch (hash of previous version)
+```
+it'll drop a patch file with two diffs
+
+
+apply the patch
+```
+# see status
+git apply --stat (the patch file)
+# check
+git apply --check (the patch file)
+# apply
+git am < (the patch file)
+```

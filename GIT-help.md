@@ -1,6 +1,6 @@
-#### Git while working
+### Git while working
 
-##### branch
+#### branch
 
 delete branch local
 ```
@@ -17,7 +17,7 @@ rename branch
 git branch -m <newname>
 ```
 
-##### remote
+#### remote
 
 rename remote branch
 ```
@@ -39,7 +39,7 @@ git remote add upstream git@github.com:Samsung/jerryscript.git
 git remote add seanshpark git@github.com:seanshpark/jerryscript.git
 ```
 
-##### undo
+#### undo
 
 undo last commit 
 ```
@@ -53,7 +53,7 @@ git reset <filename>
 ```
 
 
-##### patch
+#### patch
 
 get the patch
 ```

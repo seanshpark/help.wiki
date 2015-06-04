@@ -52,6 +52,10 @@ undo add file
 git reset <filename>
 ```
 
+remove all untracked files
+```
+git clean -f
+```
 
 #### patch
 

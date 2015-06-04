@@ -17,6 +17,16 @@ rename branch
 git branch -m <newname>
 ```
 
+#### editing pull request
+
+1. do some edits
+2. add changes and push
+```
+git add .
+git commit --amend --no-edit
+git push --force
+```
+
 #### remote
 
 rename remote branch

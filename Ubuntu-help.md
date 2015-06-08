@@ -4,3 +4,17 @@ To disable ALT or Window key to show search menu
   * Search "compizconfig-settings-manager" in software center
     * Ubuntu Unity Plugin > "Key to show the menu bar while pressed" >> disable it
   * Reboot
+
+
+DNS settings
+* edit /etc/resolvconf/resolv.conf.d/head file
+* update resolve file
+```
+sudo resolvconf --enable-updates
+sudo resolvconf -u
+```
+* check
+```
+nslookup
+> server
+```

@@ -14,18 +14,33 @@
 this is for temporary...
 
 * prepare mbed and yotta
-* get seanshpark/jerryscript mbed-try branch
+* get embedding-dev branch
 * build...
 ```
-make -f Makefile.mbedk64f
-cd embedding/mbedk64f
-yotta build
+cd jerryscript
+git checkout embedding-dev
+make -f ./embedding/mbedk64f/Makefile.mbedk64f clean
+make -f ./embedding/mbedk64f/Makefile.mbedk64f
+make -f ./embedding/mbedk64f/Makefile.mbedk64f yotta
 ```
+
 * flash
 ```
 cp build/frdm-k64f-gcc/source/mbedk64f.bin /media/(...)/MBED/.
 ```
+
 * connect serial terminal and press RESET
+
+
+##### Adding network
+
+add `socket` module
+
+```
+cd embedding/mbedk64f
+yotta install sockets
+```
+
 
 ##### Debug
 

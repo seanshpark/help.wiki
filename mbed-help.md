@@ -39,6 +39,10 @@ add `socket` module
 ```
 cd jerryscript/embedding/mbedk64f
 yotta install sockets
+
+cd ../..
+make -f ./embedding/mbedk64f/Makefile.mbedk64f yotta
+
 ```
 
 

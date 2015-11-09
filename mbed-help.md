@@ -37,7 +37,7 @@ cp build/frdm-k64f-gcc/source/mbedk64f.bin /media/(...)/MBED/.
 add `socket` module
 
 ```
-cd embedding/mbedk64f
+cd jerryscript/embedding/mbedk64f
 yotta install sockets
 ```
 

@@ -95,7 +95,7 @@ With FRDM-K64F board, Ethernet is available.
 
 You need `socket` module install
 ```
-yotta install socket
+yotta install sockets
 ```
 
 #### Interfaces

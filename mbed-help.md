@@ -8,10 +8,35 @@
 
 * [Yotta setting inside firewall](https://github.com/seanshpark/help/wiki/mbed-setting-yotta)
 
+##### Prepare mbed lib/exe from empty folder
+
+* initialize
+```
+cd (to somewhere)
+yotta init
+(follow the questions...)
+yotta install mbed-drivers
+```
+
+* add some files in `source` folder
+* add your compile options to (whatever filename).cmake file
+* set target
+```
+yotta target frdm-k64f-gcc
+```
+* build
+```
+yotta build
+```
+* copy binary to target board
+```
+cp build/frdm-k64f-gcc/source/(your executable filename).bin /(mount path)/MBED/.
+```
+* press `RESET` button on the target board to reset
 
 ##### building jerryscript on mbed
 
-this is for temporary...
+this is for latest steps for `samsung/jerryscript` `embedding-dev` branch
 
 * prepare mbed and yotta
 * get embedding-dev branch

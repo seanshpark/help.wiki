@@ -1,3 +1,7 @@
+##### Compiler
+
+arm-none-eabi, version 4.8.4 from https://launchpad.net/gcc-arm-embedded/+download
+
 ##### Where to begin
 
 * http://yottadocs.mbed.com/#installing

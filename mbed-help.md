@@ -15,15 +15,17 @@
 cd (to somewhere)
 yotta init
 (follow the questions...)
-yotta install mbed-drivers
 ```
-
-* add some files in `source` folder
-* add your compile options to (whatever filename).cmake file
 * set target
 ```
 yotta target frdm-k64f-gcc
 ```
+* install mbed-drivers
+```
+yotta install mbed-drivers
+```
+* add some files in `source` folder
+* add your compile options to (whatever filename).cmake file
 * build
 ```
 yotta build

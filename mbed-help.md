@@ -185,3 +185,30 @@ void us_ticker_init(void) {
     vIRQ_EnableIRQ(PIT3_IRQn);
 }
 ```
+
+
+***
+
+
+Start...
+
+```
+extern "C" int main(void) {
+    minar::Scheduler::postCallback(
+        FunctionPointer2<void, int, char**>(&app_start).bind(0, NULL)
+    );
+    // The 'start' function below doesn't actually return, since it runs
+    // the MINAR's infinite event scheduler loop
+    return minar::Scheduler::start();
+}
+```
+
+start() is
+```
+int minar::Scheduler::start(){
+    instance();
+    return staticScheduler->data->start();
+}
+```
+
+where `minar::SchedulerData::start()` loops until `stop_dispatch` is made true in `minar::Scheduler::stop()`

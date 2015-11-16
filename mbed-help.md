@@ -212,3 +212,19 @@ int minar::Scheduler::start(){
 ```
 
 where `minar::SchedulerData::start()` loops until `stop_dispatch` is made true in `minar::Scheduler::stop()`
+
+
+***
+
+#### mbed gdb server
+
+https://github.com/mbedmicro/pyOCD
+
+```
+pip install --pre -U pyocd
+```
+
+and start server with
+```
+pyocd-gdbserver
+```

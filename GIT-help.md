@@ -86,3 +86,11 @@ git apply --check (the patch file)
 # apply
 git am < (the patch file)
 ```
+
+
+#### remove old remote branch information in local
+
+If your local has delete remote branch and want to remove them,
+```
+git fetch origin --prune
+```

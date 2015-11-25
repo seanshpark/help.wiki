@@ -1,4 +1,4 @@
-Steps to make a simple tcp echo server
+#### Steps to make a simple tcp echo server
 
 1) create project
 ```
@@ -39,11 +39,19 @@ yotta build
 Good example:
 https://github.com/ARMmbed/mbed-example-network/blob/master/test/echo-tcpserver/main.cpp
 
-7) Understanding TCPListener
+#### Internals
+
+1) about Socket class
+https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1Socket.html
+* simple class hierarchy on top of document
+ 
+2) Understanding TCPListener
 https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1TCPListener.html
 
-8) Understanding TCPStream
+3) Understanding TCPStream
 https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1TCPStream.html
 
-9) Client example
+#### Client
+
+1) Client example
 https://github.com/ARMmbed/mbed-example-network/tree/master/test/helloworld-tcpclient

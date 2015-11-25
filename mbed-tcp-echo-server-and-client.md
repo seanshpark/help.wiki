@@ -42,16 +42,16 @@ https://github.com/ARMmbed/mbed-example-network/blob/master/test/echo-tcpserver/
 #### Internals
 
 1) about Socket class
-https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1Socket.html
+* https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1Socket.html
 * simple class hierarchy on top of document
  
 2) Understanding TCPListener
-https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1TCPListener.html
+* https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1TCPListener.html
 
 3) Understanding TCPStream
-https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1TCPStream.html
+* https://docs.mbed.com/docs/mbed-client-guide/en/latest/api/classmbed_1_1Sockets_1_1v0_1_1TCPStream.html
 
 #### Client
 
 1) Client example
-https://github.com/ARMmbed/mbed-example-network/tree/master/test/helloworld-tcpclient
+* https://github.com/ARMmbed/mbed-example-network/tree/master/test/helloworld-tcpclient

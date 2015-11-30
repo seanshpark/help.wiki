@@ -16,6 +16,10 @@ rename branch
 ```
 git branch -m <newname>
 ```
+or
+```
+git branch -m <oldname> <newname>
+```
 
 #### editing pull request
 

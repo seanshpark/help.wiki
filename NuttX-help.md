@@ -8,3 +8,5 @@ git submodule add https://bitbucket.org/nuttx/apps.git apps
 cd nuttx
 git submodule update --init --recursive
 ```
+
+grab a coffee...

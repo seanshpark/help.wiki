@@ -1,7 +1,7 @@
 #### Get latest NuttX
 
 ```
-cd nuttx.up
+mkdir nuttx.up; cd nuttx.up
 git init
 git submodule add https://bitbucket.org/patacongo/nuttx.git nuttx
 git submodule add https://bitbucket.org/nuttx/apps.git apps

@@ -1,6 +1,6 @@
-#### Sublime Text 2
+## Sublime Text 2
 
-##### Show trailing spaces as RED background
+### Show trailing spaces as RED background
 
 https://github.com/SublimeText/TrailingSpaces
 
@@ -10,7 +10,7 @@ https://github.com/SublimeText/TrailingSpaces
 4. restart editor
 
 
-#### CMake ####
+### CMake ####
 
 1 clone https://github.com/zyxar/Sublime-CMakeLists to CMake
 ```

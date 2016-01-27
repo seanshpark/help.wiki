@@ -1,17 +1,23 @@
-1. Download JDK from oracle site
+## JDK on Ubuntu 14.04
+
+1, Download JDK from oracle site
 * maybe http://www.oracle.com/technetwork/java/javase/downloads/index.html
-2. extract files
-3. create folder to place
+
+2, extract files
+
+3, create folder to place
 ```
 sudo mkdir /usr/lib/jvm
 ```
-4. move to, for example
+
+4, move to, for example
 ```
 sudo mv jdk1.8.0_71 /usr/lib/jvm/.
 cd /usr/lib/jvm
 sudo ln -s jdk1.8.0_71 jdk
 ```
-5. add environments
+
+5, add environments
 ```
 sudo vi /etc/profile.d/jdk-oracle.sh
 ```
@@ -24,6 +30,7 @@ export JAVA_HOME=/usr/lib/jvm/jdk
 export DERBY_HOME=/usr/lib/jvm/jdk/db
 ```
 
-6. logout and login again
+6, logout and login again
+
 reference
 * http://askubuntu.com/questions/521145/how-to-install-oracle-java-on-ubuntu-14-04

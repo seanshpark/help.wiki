@@ -98,3 +98,10 @@ If your local has delete remote branch and want to remove them,
 ```
 git fetch origin --prune
 ```
+
+#### set name, email for repo
+
+```
+git config --local user.email "user@domain.com"
+git config --local user.name "Firstname Lastname"
+```

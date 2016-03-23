@@ -27,6 +27,6 @@ target remote <RPi IP:1234>
 ```
 where `<target binary>` is which you are running in RPi
 
-### with SysGCC
+## with SysGCC
 
 Good link: http://wiki.igrebot.fr/index.php?title=Raspi_Cross_Toolchain

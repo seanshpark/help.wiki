@@ -33,7 +33,7 @@ Good link: http://wiki.igrebot.fr/index.php?title=Raspi_Cross_Toolchain
 
 Uses Eclipse as IDE
 
-### With Visual Studio
+### With Visual Studio 2015
 * reference: http://www.instructables.com/id/Compile-Using-GNU-GCC-from-Visual-Studio/?ALLSTEPS
 
 1) Start a Makefile Project

@@ -27,6 +27,32 @@ target remote <RPi IP:1234>
 ```
 where `<target binary>` is which you are running in RPi
 
-## with SysGCC
+## SysGCC
 
 Good link: http://wiki.igrebot.fr/index.php?title=Raspi_Cross_Toolchain
+
+Uses Eclipse as IDE
+
+### With Visual Studio
+* reference: http://www.instructables.com/id/Compile-Using-GNU-GCC-from-Visual-Studio/?ALLSTEPS
+
+1) Start a Makefile Project
+* File > New > Project
+* VisualC++ > General > Makefile Project
+  * Build command line: build.bat
+  * Clean commands: clean.bat
+  * Clear Output input box
+
+2) Project properties
+* clean all `VC++ Directories` 
+* NMake
+   * delete `Preprocessor Definitions`
+   * add to includes
+      * D:\SysGCC\Raspberry\arm-linux-gnueabihf\include\c++\4.9
+      * D:\SysGCC\Raspberry\lib\gcc\arm-linux-gnueabihf\4.9\include
+      * D:\SysGCC\Raspberry\arm-linux-gnueabihf\sysroot\usr\include\arm-linux-gnueabihf
+      * D:\SysGCC\Raspberry\arm-linux-gnueabihf\sysroot\usr\include
+      * D:\SysGCC\Raspberry\arm-linux-gnueabihf\include\c++\4.9
+
+
+

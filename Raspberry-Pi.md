@@ -71,15 +71,17 @@ int main()
 ```
 set sources=*.cpp
 set executable=Main
+set pscp_exe="(path of pscp.exe from putty)"
+set putty_key="(file path of private key generated with puttygen)"
 
 PATH=D:\SysGCC\Raspberry\arm-linux-gnueabihf\bin:$PATH
 PATH=D:\SysGCC\Raspberry\bin:$PATH
 
 D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.9.exe -Wall -O3 %sources% -o %executable%
 
-REM move %executable% "\\PI\user\Home\Programs\%executable%"
+%pscp_exe% -i %putty_key% %executable% pi@(raspberry pi address):/home/pi/VS/.
 ```
-* better pscp (from putty) instead of move
-* build does not work. need to find why.
+* need to save public key to `~/.ssh/authorized_keys` file
 
 5) save as project template
+...

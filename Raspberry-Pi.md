@@ -52,7 +52,34 @@ Uses Eclipse as IDE
       * D:\SysGCC\Raspberry\lib\gcc\arm-linux-gnueabihf\4.9\include
       * D:\SysGCC\Raspberry\arm-linux-gnueabihf\sysroot\usr\include\arm-linux-gnueabihf
       * D:\SysGCC\Raspberry\arm-linux-gnueabihf\sysroot\usr\include
-      * D:\SysGCC\Raspberry\arm-linux-gnueabihf\include\c++\4.9
 
+3) Add Source
+* Project right click > Add > New Item < C++ File(.cpp)
+* Main.cpp
+```
+#include <stdio.h>
 
+int main()
+{
+  printf("Hello Pi from windows.\n");
+  return(0);
+}
+```
 
+4) Add batch files
+* build.bat
+```
+set sources=*.cpp
+set executable=Main
+
+PATH=D:\SysGCC\Raspberry\arm-linux-gnueabihf\bin:$PATH
+PATH=D:\SysGCC\Raspberry\bin:$PATH
+
+D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.6.exe -Wall -O3 %sources% -o %executable%
+
+REM move %executable% "\\PI\user\Home\Programs\%executable%"
+```
+* better pscp (from putty) instead of move
+* build does not work. need to find why.
+
+5) save as project template

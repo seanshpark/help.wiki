@@ -39,13 +39,13 @@ Uses Eclipse as IDE
 1) Start a Makefile Project
 * File > New > Project
 * VisualC++ > General > Makefile Project
-  * Build command line: build.bat
-  * Clean commands: clean.bat
-  * Clear Output input box
+  * `Build command line`: build.bat
+  * `Clean commands`: clean.bat
+  * Clear `Output` edit box
 
 2) Project properties
 * clean all `VC++ Directories` 
-* NMake
+* `NMake`
    * delete `Preprocessor Definitions`
    * add to includes
       * D:\SysGCC\Raspberry\arm-linux-gnueabihf\include\c++\4.9
@@ -54,7 +54,7 @@ Uses Eclipse as IDE
       * D:\SysGCC\Raspberry\arm-linux-gnueabihf\sysroot\usr\include
 
 3) Add Source
-* Project right click > Add > New Item < C++ File(.cpp)
+* Project right click > Add > New Item > C++ File(.cpp)
 * Main.cpp
 ```
 #include <stdio.h>
@@ -75,7 +75,7 @@ set executable=Main
 PATH=D:\SysGCC\Raspberry\arm-linux-gnueabihf\bin:$PATH
 PATH=D:\SysGCC\Raspberry\bin:$PATH
 
-D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.6.exe -Wall -O3 %sources% -o %executable%
+D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.9.exe -Wall -O3 %sources% -o %executable%
 
 REM move %executable% "\\PI\user\Home\Programs\%executable%"
 ```

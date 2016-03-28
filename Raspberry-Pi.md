@@ -8,6 +8,13 @@ name_server=(more server)
 name_server=8.8.8.8
 ```
 
+packages...
+```
+sudo apt-get install vim dnsutils
+```
+
+* `dnsutils` is missing for raspbian `jessie` 2015-11 version
+
 ### GCC-4.8
 
 Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/) to install GCC-4.8 from jessie.

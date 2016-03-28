@@ -1,3 +1,13 @@
+### Setup
+
+Need to set DNS nameserver IP at `/etc/resolvconf.conf` file if DHCP is updating to a wrong server
+
+```
+name_server=(some server)
+name_server=(more server)
+name_server=8.8.8.8
+```
+
 ### GCC-4.8
 
 Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/) to install GCC-4.8 from jessie.
@@ -27,13 +37,13 @@ target remote <RPi IP:1234>
 ```
 where `<target binary>` is which you are running in RPi
 
-## SysGCC
+### SysGCC
 
 Good link: http://wiki.igrebot.fr/index.php?title=Raspi_Cross_Toolchain
 
 Uses Eclipse as IDE
 
-### With Visual Studio 2015
+#### With Visual Studio 2015
 * reference: http://www.instructables.com/id/Compile-Using-GNU-GCC-from-Visual-Studio/?ALLSTEPS
 
 1) Start a Makefile Project
@@ -85,3 +95,4 @@ D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.9.exe -Wall -O3 %sources% -o %
 
 5) save as project template
 ...
+

@@ -103,3 +103,6 @@ D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.9.exe -Wall -O3 %sources% -o %
 5) save as project template
 ...
 
+### DNS update fix
+
+http://askubuntu.com/questions/690511/how-to-change-dns-in-ubuntu-15-10

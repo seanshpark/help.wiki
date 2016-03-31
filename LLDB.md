@@ -1,5 +1,14 @@
 #### Get the source
-* ...
+* lldb-mirror
+```
+git clone https://github.com/llvm-mirror/llvm.git
+cd llvm/tools
+git clone https://github.com/llvm-mirror/clang.git
+git clone https://github.com/llvm-mirror/lldb.git
+cd ../..
+mkdir llvm-build
+cd llvm-build
+```
 
 #### Build in linux
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux

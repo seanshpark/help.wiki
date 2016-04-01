@@ -46,7 +46,6 @@ mmap: failed to allocate 1102386424 bytes for output file: Cannot allocate memor
 
 Try with `RelWithDebugInfo`, http://llvm.org/docs/GettingStarted.html#compiling-the-llvm-suite-source-code
 ```
-
 cmake -G "Ninja" \
 -DCMAKE_INSTALL_PREFIX=(path to install llvm bin) \
 -DLLVM_ENABLE_DOXYGEN=Off \

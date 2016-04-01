@@ -36,7 +36,6 @@ cmake -G "Ninja" \
 -DLLVM_ENABLE_TERMINFO=0 \
 -DLLVM_INCLUDE_EXAMPLES=Off -DLLVM_INCLUDE_TESTS=Off \
 -DLLVM_BUILD_RUNTIME=Off \
--DCMAKE_BUILD_TYPE=RelWithDebInfo \
 (path to llvm source)
 ```
 But unfortunately fails with out of memory

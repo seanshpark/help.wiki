@@ -9,3 +9,6 @@ corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
 --packages ./packages/ \
 --source https://www.myget.org/F/dotnet-buildtools/
 ```
+
+### CI
+* http://dotnet-ci.cloudapp.net/job/dotnet_coreclr/job/master/

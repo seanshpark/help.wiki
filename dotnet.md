@@ -33,5 +33,5 @@ build.cmd linuxmscorlib arm
 ```
 # prepare arm-linux rootfs for corefx
 sudo ROOTFS_DIR=~/arm-rootfs-corefx/ ./cross/build-rootfs.sh arm
-./build.sh clean arm verbose managed skiptests
+ROOTFS_DIR=~/arm-rootfs-corefx/ ./build.sh clean arm verbose managed skiptests
 ```

@@ -13,7 +13,7 @@ cd llvm-build
 #### Build in linux
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux
 
-master branch
+`master` branch
 ```
 cmake -G "Ninja" \
 -DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.9 \
@@ -27,7 +27,8 @@ cmake -G "Ninja" \
 /home/maxwell/usbdisk/x86/llvm-mirror.git
 ```
 
-release_36
+`release_36` branch
+* checkout `release_36` branch from `llvm` itself and `tools/clang`, `tools/lldb` folder
 * fix for disable_python
 ```
 diff --git a/CMakeLists.txt b/CMakeLists.txt
@@ -55,6 +56,10 @@ cmake  -G "Ninja" \
 -DLLVM_INCLUDE_TESTS=0 \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
 /home/maxwell/usbdisk/x86/llvm-mirror.git
+```
+* install
+```
+cmake --build . --target install
 ```
 
 #### Build in RPi2, Ubuntu Mate, 15.10

@@ -108,3 +108,15 @@ copy_assemblies $__CoreFXDir/bin/AnyOS.AnyCPU.$__BuildType $__Destination
 echo ">>> " $__CoreFXDir/bin/$__BuildOS.AnyCPU.$__BuildType $__Destination
 copy_assemblies $__CoreFXDir/bin/$__BuildOS.AnyCPU.$__BuildType $__Destination
 ```
+
+#### debug coreclr
+
+Turn on log
+```
+export PAL_DBG_CHANNELS="+all.all"
+```
+
+Turn off log
+```
+unset PAL_DBG_CHANNELS
+```

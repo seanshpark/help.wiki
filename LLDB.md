@@ -16,7 +16,7 @@ cd llvm-build
 master branch
 ```
 cmake -G "Ninja" \
--DCMAKE_INSTALL_PREFIX=(path to install llvm bin) \
+-DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.9 \
 -DCMAKE_CXX_FLAGS='-std=c++11' \
 -DLLVM_ENABLE_DOXYGEN=Off \
 -DLLVM_TARGETS_TO_BUILD="ARM;X86" \
@@ -24,11 +24,11 @@ cmake -G "Ninja" \
 -DLLVM_ENABLE_TERMINFO=0 \
 -DLLVM_INCLUDE_EXAMPLES=Off -DLLVM_BUILD_RUNTIME=Off \
 -DLLVM_INCLUDE_TESTS=Off \
-(path to llvm source)
+/home/maxwell/usbdisk/x86/llvm-mirror.git
 ```
 
 release_36
-* fix
+* fix for disable_python
 ```
 diff --git a/CMakeLists.txt b/CMakeLists.txt
 index 26b641f..71980b6 100644
@@ -58,6 +58,7 @@ cmake  -G "Ninja" \
 ```
 
 #### Build in RPi2, Ubuntu Mate, 15.10
+takes very long time, don't do this...
 ```
 cmake -G "Ninja" \
 -DCMAKE_INSTALL_PREFIX=(path to install llvm bin) \

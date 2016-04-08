@@ -59,3 +59,52 @@ sudo mount -o loop,offset=68157440 -t ext4 ubuntu-mate-15.10.3-desktop-armhf-ras
 ```
 
 4) give `ROOTFS_DIR=` to the mount folder of RPi2 image
+
+
+### copy corefx to one folder
+```
+#!/usr/bin/env bash
+
+usage()
+{
+    echo "Usage: $0 CoreFx BuildOS BuildType Destination"
+    echo "CoreFX: corefx folder"
+    echo "BuildOS can be: Windows_NT, Linux, OSX, FreeBSD"
+    echo "BuildType can be: Debug, Release"
+    echo "Destination is the folder where assemblies will be copied over"
+
+    exit 1
+}
+
+copy_assemblies()
+{
+for file in `ls -1 $1`; do
+    if [ -d $1/$file ]; then
+        if [ -f $1/$file/$file.dll ]; then
+            cp -n $1/$file/$file.dll $2
+        fi
+    fi
+done
+}
+
+if [ $# -lt 4 ]; then
+    usage
+    exit 1
+else
+    __CoreFXDir=$1
+    __BuildOS=$2
+    __BuildType=$3
+    __Destination=$4
+fi
+
+echo "Building CoreFX $1 assemblies $2.$3 into $4"
+
+#__CoreFXDir=$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )
+
+
+echo ">>> " $__CoreFXDir/bin/AnyOS.AnyCPU.$__BuildType $__Destination
+copy_assemblies $__CoreFXDir/bin/AnyOS.AnyCPU.$__BuildType $__Destination
+
+echo ">>> " $__CoreFXDir/bin/$__BuildOS.AnyCPU.$__BuildType $__Destination
+copy_assemblies $__CoreFXDir/bin/$__BuildOS.AnyCPU.$__BuildType $__Destination
+```

@@ -60,6 +60,8 @@ cmake  -G "Ninja" \
 * install
 ```
 cmake --build . --target install
+# need to copy clang-tblgen
+cp bin/clang-tblgen /home/maxwell/bin/llvm-3.6/bin/.
 ```
 
 #### Build in RPi2, Ubuntu Mate, 15.10

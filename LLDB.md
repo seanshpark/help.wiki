@@ -97,6 +97,25 @@ cmake -G "Ninja" \
 (path to llvm source)
 ```
 
+#### Build in x86 (32bit) for native
+
+```
+cd /home/maxwell/usbdisk/x86/llvm-build-36.x86
+
+cmake  -G "Ninja" \
+-DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.6 \
+-DLLVM_ENABLE_DOXYGEN=0 \
+-DLLVM_TARGETS_TO_BUILD="ARM;X86" \
+-DLLVM_ENABLE_TERMINFO=0 \
+-DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 \
+-DLLVM_INCLUDE_TESTS=0 \
+-DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
+/home/maxwell/usbdisk/x86/llvm-mirror.git
+```
+
+copy bin/tblgen-clang to /home/maxwell/bin/llvm-3.6
+
+
 #### Build in x86 (32bit) for ARM
 
 # use coreclr/cross to prepare `arm-linux-gnueabihf` image

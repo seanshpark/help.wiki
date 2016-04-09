@@ -96,3 +96,33 @@ cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=RelWithDebInfo \
 (path to llvm source)
 ```
+
+#### Build in x86 (32bit) for ARM
+
+# use coreclr/cross to prepare `arm-linux-gnueabihf` image
+
+```
+sudo chroot /home/maxwell/usbdisk/zimg_arm_ubuntu_1510 apt-get -y install libxml2-dev libicu-dev 
+
+cmake  -G "Ninja" \
+-DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.6.arm \
+-DCMAKE_CROSSCOMPILING=1 \
+-DCMAKE_C_COMPILER=arm-linux-gnueabihf-gcc \
+-DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++ \
+-DCMAKE_LIBRARY_ARCHITECTURE=arm-linux-gnueabihf \
+-DLLVM_TABLEGEN=/home/maxwell/bin/llvm-3.6/bin/llvm-tblgen \
+-DCLANG_TABLEGEN=/home/maxwell/bin/llvm-3.6/bin/clang-tblgen \
+-DLLVM_HOST_TRIPLE=arm-linux-gnueabihf \
+-DLLVM_DEFAULT_TARGET_TRIPLE=arm-linux-gnueabihf \
+-DLLVM_ENABLE_DOXYGEN=0 \
+-DLLVM_TARGET_ARCH=ARM \
+-DLLVM_TARGETS_TO_BUILD="ARM" \
+-DLLVM_ENABLE_TERMINFO=0 \
+-DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 -DLLVM_INCLUDE_TESTS=0 \
+-DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
+-DCMAKE_C_FLAGS="-isystem /home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/include/arm-linux-gnueabihf -isystem /home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/include" \
+-DCMAKE_CXX_FLAGS="-isystem /home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/include/arm-linux-gnueabihf -isystem /home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/include" \
+-DLIBXML2_INCLUDE_DIR=/home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/include/libxml2 \
+-DLIBXML2_LIBRARIES=/home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/lib/arm-linux-gnueabihf/libxml2.so \
+/home/maxwell/usbdisk/x86/llvm-mirror.git
+```

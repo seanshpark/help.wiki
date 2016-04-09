@@ -118,7 +118,7 @@ copy bin/tblgen-clang to /home/maxwell/bin/llvm-3.6
 
 #### Build in x86 (32bit) for ARM
 
-# use coreclr/cross to prepare `arm-linux-gnueabihf` image
+* use coreclr/cross to prepare `arm-linux-gnueabihf` image
 
 ```
 sudo chroot /home/maxwell/usbdisk/zimg_arm_ubuntu_1510 apt-get -y install libxml2-dev libicu-dev 

@@ -43,14 +43,26 @@ build.cmd linuxmscorlib arm
 ```
 
 ### CoreFX cross for arm-linux
+
+Build
 ```
 # prepare arm-linux rootfs for corefx
 sudo ROOTFS_DIR=~/arm-rootfs-corefx/ ./cross/build-rootfs.sh arm
 ROOTFS_DIR=~/arm-rootfs-corefx/ ./build.sh clean arm verbose managed skiptests
 ```
 
+Copy CoreFX DLLs with below script
+```
+../copycorefx.sh `pwd` Linux Debug (dest folder)
+```
 
-### mounting RPi image file
+Copy System.Native.so file
+```
+cp ./bin/Linux.arm.Debug/Native/System.Native.so (dest folder)
+```
+
+
+### mounting RPi image file: experimental... not finished.
 
 1) download image file, ex) ubuntu-mate-15.10.3-desktop-armhf-raspberry-pi-2.img
 

@@ -19,7 +19,8 @@ corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
 build coreclr
 ```
 # prepare arm-linux rootfs for coreclr
-sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm
+sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
+
 # additional dlls
 sudo chroot /home/maxwell/zarm-rootfs-wily apt-get -y install lzma-dev liblzma5 \
       zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev 
@@ -32,7 +33,8 @@ sudo mv libssl.so libssl.so.x
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0  libcrypto.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
- 
+
+
 # build
 ROOTFS_DIR=~/arm-rootfs-wily/ ./build.sh clean arm cross verbose skipmscorlib
 ```
@@ -60,6 +62,37 @@ Copy System.Native.so file
 ```
 cp ./bin/Linux.arm.Debug/Native/System.Native.so (dest folder)
 ```
+
+
+### CoreCLR with LLVM-3.8
+
+```
+# build llvm-3.8 from source and install at
+# /home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm
+
+# build corefx
+ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
+LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/lib \
+LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
+./build.sh arm cross skipmscorlib clang3.8
+
+# copy to RPi2 NFS
+cp -R bin/Product/Linux.arm.Debug/* /home/maxwell/xp_seanrpi2/dotnet.38/.
+```
+
+### CoreFX with LLVM-3.8
+
+```
+ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
+LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/lib \
+LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
+./build.sh skiptests arm linux cross clang3.8
+
+# copy to RPi2 NFS
+../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
+```
+ 
+
 
 
 ### mounting RPi image file: experimental... not finished.

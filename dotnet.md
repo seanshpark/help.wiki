@@ -16,6 +16,12 @@ corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
 
 ### CoreCLR cross for arm-linux
 
+qemu
+* https://github.com/dotnet/coreclr/blob/master/Documentation/building/cross-building.md
+```
+sudo apt-get install qemu qemu-user-static binfmt-support debootstrap
+```
+
 build coreclr
 ```
 # prepare arm-linux rootfs for coreclr

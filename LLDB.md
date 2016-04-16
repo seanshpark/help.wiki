@@ -145,3 +145,6 @@ cmake  -G "Ninja" \
 -DLIBXML2_LIBRARIES=/home/maxwell/usbdisk/zimg_arm_ubuntu_1510/usr/lib/arm-linux-gnueabihf/libxml2.so \
 /home/maxwell/usbdisk/x86/llvm-mirror.git
 ```
+
+
+https://github.com/Microsoft/MIEngine/issues/238

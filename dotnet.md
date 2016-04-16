@@ -29,7 +29,7 @@ sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
 
 # additional dlls
 sudo chroot /home/maxwell/zarm-rootfs-wily apt-get -y install lzma-dev liblzma5 \
-      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev 
+      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev
 
 # lib files needs sym link fixed(for corefx)
 cd ~/zarm-rootfs-wily/usr/lib/arm-linux-gnueabihf

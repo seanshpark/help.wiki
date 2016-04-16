@@ -1,0 +1,50 @@
+# NFS
+
+reference
+* http://www.tldp.org/HOWTO/NFS-HOWTO/server.html
+* http://www.tldp.org/HOWTO/NFS-HOWTO/client.html
+
+## server
+
+install package
+```
+sudo apt-get install nfs-kernel-server
+```
+
+`/etc/exports` file setting
+```
+/home/maxwell/usbdisk      192.168.1.0/255.255.255.0(rw,sync,no_subtree_check,no_root_squash)
+```
+where set `192.168.`.0` to your client IP sub net
+
+
+service check, start if not running
+```
+sudo service nfs-kernel-server status
+sudo service nfs-kernel-server start
+```
+
+reload configuration
+```
+exportfs -r
+```
+
+check status
+```
+rpcinfo -p
+```
+
+## client
+
+package
+```
+sudo apt-get install nfs-common
+```
+
+mount
+```
+sudo mount 192.168.1.10:/home/maxwell/usbdisk /home/maxwell/usbdisk
+```
+where change `192.168.1.10` to your NFS server IP
+
+

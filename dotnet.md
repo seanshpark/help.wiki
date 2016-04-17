@@ -119,10 +119,14 @@ Number  Start      End          Size         Type     File system  Flags
 
 3) mount
 ```
-sudo mount -o loop,offset=68157440 -t ext4 ubuntu-mate-15.10.3-desktop-armhf-raspberry-pi-2.img.img /mnt/partition
+sudo mount -o loop,offset=68157440 -t ext4 ubuntu-mate-15.10.3-desktop-armhf-raspberry-pi-2.img /mnt/partition
 ```
 
 4) give `ROOTFS_DIR=` to the mount folder of RPi2 image
+
+
+> To do...
+* packages needs install, that may need to run in RPi2 or with chroot
 
 
 ### copy corefx to one folder

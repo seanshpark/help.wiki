@@ -1,8 +1,11 @@
 ## LLDB/Clang for CoreCLR
 
 0) prepare `arm-rootfs-wily` with CoreCLR tool
+
 1) get the source
+
 2) checkout 3.8 branch
+
 3) build for x86_64 and install
 ```
 # configure

@@ -1,3 +1,61 @@
+## LLDB/Clang for CoreCLR
+
+0) prepare `arm-rootfs-wily` with CoreCLR tool
+1) get the source
+2) checkout 3.8 branch
+3) build for x86_64 and install
+```
+# configure
+cmake -G "Ninja" \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.8 \
+-DLLVM_ENABLE_DOXYGEN=0 -DLLVM_ENABLE_TERMINFO=0 \
+-DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 -DLLVM_INCLUDE_TESTS=0 \
+-DLLVM_TARGETS_TO_BUILD='ARM;X86' \
+-DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
+/home/maxwell/xp_seanrpi2/llvm/llvm-mirror
+
+# build
+cmake --build .
+
+# install (to /home/maxwell/bin/llvm-3.8)
+cmake --build . --target install
+```
+
+3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
+
+4) cross build for arm-linux (rpi2, ubuntu 15.10, wily)
+```
+# configure
+cmake -G "Ninja" \
+-DCMAKE_INSTALL_PREFIX=/home/maxwell/xp_seanrpi2/llvm/install-38.arm \
+-DCMAKE_CROSSCOMPILING=1 \
+-DCMAKE_LIBRARY_ARCHITECTURE=arm-linux-gnueabihf \
+-DCMAKE_C_COMPILER=arm-linux-gnueabihf-gcc \
+-DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++ \
+-DLLVM_TABLEGEN=/home/maxwell/bin/llvm-3.8/bin/llvm-tblgen \
+-DCLANG_TABLEGEN=/home/maxwell/bin/llvm-3.8/bin/clang-tblgen \
+-DLLVM_HOST_TRIPLE=arm-linux-gnueabihf \
+-DLLVM_TARGET_ARCH=ARM \
+-DLLVM_TARGETS_TO_BUILD=ARM \
+-DLLVM_INCLUDE_TESTS=0 \
+-DLLVM_ENABLE_TERMINFO=0 -DLLVM_ENABLE_PIC=1 \
+-DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
+-DCMAKE_C_FLAGS="-isystem /home/maxwell/zarm-rootfs-wily/usr/include -I/home/maxwell/zarm-rootfs-wily/usr/include/arm-linux-gnueabihf" \
+-DCMAKE_CXX_FLAGS="-isystem /home/maxwell/zarm-rootfs-wily/usr/include -I/home/maxwell/zarm-rootfs-wily/usr/include/arm-linux-gnueabihf" \
+-DLIBXML2_LIBRARIES="/home/maxwell/zarm-rootfs-wily/usr/lib/arm-linux-gnueabihf/libxml2.so.2" \
+-DLIBXML2_INCLUDE_DIR="/home/maxwell/zarm-rootfs-wily/usr/include/libxml2" \
+/home/maxwell/xp_seanrpi2/llvm/llvm-mirror
+
+# build
+cmake --build .
+
+# install to NFS shared path for RPi2 (/home/maxwell/xp_seanrpi2/llvm/install-38.arm)
+cmake --build . --target install
+```
+
+## Old history... just for records
+
 #### Get the source
 * lldb-mirror
 ```
@@ -9,6 +67,8 @@ cd ../..
 mkdir llvm-build
 cd llvm-build
 ```
+
+
 
 #### Build in linux
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux

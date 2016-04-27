@@ -10,6 +10,22 @@ corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
 --source https://www.myget.org/F/dotnet-buildtools/
 ```
 
+### Debug CoreCLR with tests
+
+1) build CoreCLR with tests also
+
+2) Follow https://github.com/dotnet/coreclr/blob/master/Documentation/building/debugging-instructions.md#debugging-coreclr-on-windows to setup VS2015 for debugging
+
+
+3) create a folder
+* copy all CoreCLR files in `coreclr\bin\Product\Windows_NT.x64.Debug`
+* copy all files in `coreclr\bin\tests\Windows_NT.x64.Debug\Tests\Core_Root`
+* copy unit test file want to debug
+
+4) in VS2015, proj properties, set environment to 3) path/files
+
+
+
 ### CI
 * http://dotnet-ci.cloudapp.net/job/dotnet_coreclr/job/master/
 

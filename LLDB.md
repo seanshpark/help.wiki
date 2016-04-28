@@ -50,7 +50,7 @@ cmake --build . --target install
 
 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
 ```
-cd -v ./bin/clang-tblgen ~bin/llvm-3.8/bin/.
+cp -v ./bin/clang-tblgen ~/bin/llvm-3.8/bin/.
 ```
 
 3-2) make a symbolic link

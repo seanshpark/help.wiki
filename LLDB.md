@@ -1,13 +1,36 @@
 ## LLDB/Clang for CoreCLR
 
+Reference:
+* http://lldb.llvm.org/build.html#BuildingLldbOnLinux
+
 0) prepare `arm-rootfs-wily` with CoreCLR tool
 
 1) get the source
+```
+cd ~/xp_seanpri2/llvm
+git clone -b https://github.com/llvm-mirror/llvm.git llvm-mirror
+cd llvm-mirror/tools
+git clone -b https://github.com/llvm-mirror/clang.git
+git clone -b https://github.com/llvm-mirror/lldb.git
+```
 
 2) checkout 3.8 branch
-
-3) build for x86_64 and install
 ```
+cd ~/xp_seanpri2/llvm
+git checkout release_38
+cd tools/clang
+git checkout release_38
+cd ../lldb
+git checkout release_38
+```
+
+3) build for x86_64 and install; needed to cross build for arm
+```
+# create build folder
+cd ..
+mkdir build-38.x86
+cd build-38.x86
+
 # configure
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
@@ -26,6 +49,19 @@ cmake --build . --target install
 ```
 
 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
+
+3-2) make a symbolic link
+```
+cd ~/bin
+ln -s llvm-3.8 llvm
+```
+
+3-3) add `~/bin/llvm/bin` to path in `.profile`
+```
+# llvm
+PATH=$HOME/bin/llvm/bin:$PATH
+export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
+```
 
 4) cross build for arm-linux (rpi2, ubuntu 15.10, wily)
 ```

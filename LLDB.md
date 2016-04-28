@@ -16,7 +16,7 @@ git clone -b https://github.com/llvm-mirror/lldb.git
 
 2) checkout 3.8 branch
 ```
-cd ~/xp_seanpri2/llvm
+cd ~/xp_seanpri2/llvm/llvm-mirror
 git checkout release_38
 cd tools/clang
 git checkout release_38

@@ -1,32 +1,6 @@
-### Debug CoreCLR with tests
+## dotnet for ARM with LLVM-3.8
 
-1) build CoreCLR with tests also
-
-2) Follow https://github.com/dotnet/coreclr/blob/master/Documentation/building/debugging-instructions.md#debugging-coreclr-on-windows to setup VS2015 for debugging
-
-
-3) create a folder
-* copy all CoreCLR files in `coreclr\bin\Product\Windows_NT.x64.Debug`
-* copy all files in `coreclr\bin\tests\Windows_NT.x64.Debug\Tests\Core_Root`
-* copy unit test file want to debug
-
-4) in VS2015, proj properties, set environment to 3) path/files
-
-
-
-### CI
-* http://dotnet-ci.cloudapp.net/job/dotnet_coreclr/job/master/
-
-
-### CoreCLR cross for arm-linux
-
-qemu
-* https://github.com/dotnet/coreclr/blob/master/Documentation/building/cross-building.md
-```
-sudo apt-get install qemu qemu-user-static binfmt-support debootstrap
-```
-
-build coreclr
+### Prepare ARM root fs
 ```
 # prepare arm-linux rootfs for coreclr
 sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
@@ -43,8 +17,64 @@ sudo mv libssl.so libssl.so.x
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0  libcrypto.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
+```
 
 
+### CoreCLR for ARM with LLVM-3.8
+
+```
+# assume llvm-3.8 build from source is installed at
+# /home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm
+
+# build corefx
+ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
+LLVM_ARM_HOME=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm \
+./build.sh arm cross skipmscorlib clang3.8
+
+# copy to RPi2 NFS
+cp -R bin/Product/Linux.arm.Debug/* /home/maxwell/xp_seanrpi2/dotnet.38/.
+```
+
+### CoreFX for ARM with LLVM-3.8
+
+```
+ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
+LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/lib \
+LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
+./build.sh linux arm cross clang3.8 skiptests
+
+# copy to RPi2 NFS
+../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
+```
+ 
+
+## Debug CoreCLR with tests
+
+1) build CoreCLR with tests also in Windows
+
+2) Follow https://github.com/dotnet/coreclr/blob/master/Documentation/building/debugging-instructions.md#debugging-coreclr-on-windows to setup VS2015 for debugging
+
+
+3) create a folder
+* copy all CoreCLR files in `coreclr\bin\Product\Windows_NT.x64.Debug`
+* copy all files in `coreclr\bin\tests\Windows_NT.x64.Debug\Tests\Core_Root`
+* copy unit test file want to debug
+
+4) in VS2015, proj properties, set environment to 3) path/files
+
+
+# Old... for history
+
+### CoreCLR cross for arm-linux
+
+qemu
+* https://github.com/dotnet/coreclr/blob/master/Documentation/building/cross-building.md
+```
+sudo apt-get install qemu qemu-user-static binfmt-support debootstrap
+```
+
+build coreclr
+```
 # build
 ROOTFS_DIR=~/arm-rootfs-wily/ ./build.sh clean arm cross verbose skipmscorlib
 ```
@@ -74,34 +104,6 @@ cp ./bin/Linux.arm.Debug/Native/System.Native.so (dest folder)
 ```
 
 
-### CoreCLR with LLVM-3.8
-
-```
-# build llvm-3.8 from source and install at
-# /home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm
-
-# build corefx
-ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
-LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/lib \
-LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
-./build.sh arm cross skipmscorlib clang3.8
-
-# copy to RPi2 NFS
-cp -R bin/Product/Linux.arm.Debug/* /home/maxwell/xp_seanrpi2/dotnet.38/.
-```
-
-### CoreFX with LLVM-3.8
-
-```
-ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
-LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/lib \
-LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
-./build.sh skiptests arm linux cross clang3.8
-
-# copy to RPi2 NFS
-../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
-```
- 
 
 
 
@@ -193,7 +195,7 @@ Turn off log
 unset PAL_DBG_CHANNELS
 ```
 
-### etc
+## etc
 Check
 1)
 ```
@@ -205,3 +207,6 @@ corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
 --packages ./packages/ \
 --source https://www.myget.org/F/dotnet-buildtools/
 ```
+
+### CI
+* http://dotnet-ci.cloudapp.net/job/dotnet_coreclr/job/master/

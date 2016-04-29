@@ -1,5 +1,7 @@
 ## dotnet for ARM with LLVM-3.8
 
+Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8
+
 ### Prepare ARM root fs
 ```
 # prepare arm-linux rootfs for coreclr

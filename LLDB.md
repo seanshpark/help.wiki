@@ -6,7 +6,7 @@ Reference:
 0) prepare `arm-rootfs-wily` with CoreCLR tool
 
 ```
-# prepare arm-linux rootfs for coreclr
+# prepare arm-linux rootfs, in coreclr folder
 cd (coreclr folder)
 sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
 

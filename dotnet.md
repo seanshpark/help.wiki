@@ -1,15 +1,3 @@
-Check
-1)
-```
-https://www.myget.org/F/dotnet-buildtools/FindPackagesById()?id='Microsoft.DotNet.BuildTools'
-```
-2) 
-```
-corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
---packages ./packages/ \
---source https://www.myget.org/F/dotnet-buildtools/
-```
-
 ### Debug CoreCLR with tests
 
 1) build CoreCLR with tests also
@@ -203,4 +191,17 @@ export PAL_DBG_CHANNELS="+all.all"
 Turn off log
 ```
 unset PAL_DBG_CHANNELS
+```
+
+### etc
+Check
+1)
+```
+https://www.myget.org/F/dotnet-buildtools/FindPackagesById()?id='Microsoft.DotNet.BuildTools'
+```
+2) 
+```
+corefx/Tools/dotnetcli/bin/dotnet restore ./project.json \
+--packages ./packages/ \
+--source https://www.myget.org/F/dotnet-buildtools/
 ```

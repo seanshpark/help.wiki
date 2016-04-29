@@ -68,6 +68,10 @@ export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
 
 4) cross build for arm-linux (rpi2, ubuntu 15.10, wily)
 ```
+# change into build for arm
+mkdir ~/xp_seanrpi2/llvm/build-38.arm
+cd ~/xp_seanrpi2/llvm/build-38.arm
+
 # configure
 cmake -G "Ninja" \
 -DCMAKE_INSTALL_PREFIX=/home/maxwell/xp_seanrpi2/llvm/install-38.arm \

@@ -5,6 +5,25 @@ Reference:
 
 0) prepare `arm-rootfs-wily` with CoreCLR tool
 
+```
+# prepare arm-linux rootfs for coreclr
+cd (coreclr folder)
+sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
+
+# additional dlls
+sudo chroot /home/maxwell/zarm-rootfs-wily apt-get -y install lzma-dev liblzma5 \
+      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev
+
+# lib files needs sym link fixed(for corefx)
+cd ~/zarm-rootfs-wily/usr/lib/arm-linux-gnueabihf
+sudo mv libcrypto.so libcrypto.so.x
+sudo mv libz.so libz.so.x
+sudo mv libssl.so libssl.so.x
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0  libcrypto.so
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
+```
+
 1) get the source
 ```
 cd ~/xp_seanpri2/llvm

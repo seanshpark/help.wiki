@@ -1,11 +1,11 @@
 ### Setup
 
-Need to set DNS nameserver IP at `/etc/resolvconf.conf` file if DHCP is updating to a wrong server
+Need to set DNS nameserver IP at `/etc/resolv.conf` file if DHCP is updating to a wrong server
 
 ```
-name_server=(some server)
-name_server=(more server)
-name_server=8.8.8.8
+nameserver (some server)
+nameserver (more server)
+nameserver 8.8.8.8
 ```
 
 packages...

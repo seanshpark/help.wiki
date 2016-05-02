@@ -10,7 +10,7 @@ nameserver 8.8.8.8
 
 packages...
 ```
-sudo apt-get install vim dnsutils build-essential
+sudo apt-get install vim dnsutils build-essential nfs-common 
 ```
 
 * `dnsutils` is missing for raspbian `jessie` 2015-11 version

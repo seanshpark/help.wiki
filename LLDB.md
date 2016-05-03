@@ -16,7 +16,7 @@ sudo ROOTFS_DIR=~/arm-rootfs-xenial/ ./cross/build-rootfs.sh arm xenial
 sudo chroot /home/maxwell/zarm-rootfs-xenial apt-get -y install lzma-dev liblzma5 \
       zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev
 
-# lib files needs sym link fixed(for corefx)
+# fix lib files sym link (for corefx)
 cd ~/zarm-rootfs-xenial/usr/lib/arm-linux-gnueabihf
 sudo mv libcrypto.so libcrypto.so.x
 sudo mv libz.so libz.so.x

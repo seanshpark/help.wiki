@@ -76,3 +76,14 @@ sudo mount 192.168.1.10:/home/maxwell/usbdisk /home/maxwell/usbdisk
 where change `192.168.1.10` to your NFS server IP
 
 
+## NTP, time sync
+
+install package
+```
+sudo apt-get install ntpdate
+```
+
+sync time
+```
+sudo ntpdate ntp.ubuntu.com
+```

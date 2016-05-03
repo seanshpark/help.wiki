@@ -6,4 +6,4 @@
 Development
 * [LLDB](https://github.com/seanshpark/help/wiki/LLDB)
 * [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
-* [.Net and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
+* [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

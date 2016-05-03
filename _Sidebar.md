@@ -8,3 +8,4 @@ Development
 * [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
 * [Editing Tools help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
+* [JDK](https://github.com/seanshpark/help/wiki/JDK)

@@ -15,7 +15,7 @@ sudo apt-get install nfs-kernel-server
 ```
 /home/maxwell/usbdisk      192.168.1.0/255.255.255.0(rw,sync,no_subtree_check,no_root_squash)
 ```
-where set `192.168.`.0` to your client IP sub net
+where set `192.168.1.0` to your client IP sub net
 
 
 service check, start if not running

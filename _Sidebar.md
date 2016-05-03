@@ -1,0 +1,9 @@
+[Home](https://github.com/seanshpark/help/wiki)
+* [New Ubuntu](https://github.com/seanshpark/help/wiki/New-Ubuntu)
+* [GIT Help](https://github.com/seanshpark/help/wiki/GIT-help)
+* [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
+
+Development
+* [LLDB](https://github.com/seanshpark/help/wiki/LLDB)
+* [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
+* [.Net and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

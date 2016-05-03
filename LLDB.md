@@ -3,7 +3,9 @@
 Reference:
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux
 
-0) prepare `arm-rootfs-wily` with CoreCLR tool
+0) prepare `arm-rootfs-xenial` with CoreCLR tool, for Ubuntu 16.04
+
+change `xenial` to `wily` for Ubuntu 15.10
 
 ```
 # prepare arm-linux rootfs, in coreclr folder

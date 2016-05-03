@@ -13,7 +13,7 @@ cd (coreclr folder)
 sudo ROOTFS_DIR=~/zarm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
 
 # additional dlls
-sudo chroot /home/maxwell/zarm-rootfs-wilyapt-get -y install lzma-dev liblzma5 \
+sudo chroot /home/maxwell/zarm-rootfs-wily/apt-get -y install lzma-dev liblzma5 \
       zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev
 
 # fix lib files sym link (for corefx)

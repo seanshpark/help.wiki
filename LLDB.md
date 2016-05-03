@@ -10,7 +10,7 @@ change `xenial` to `wily` for Ubuntu 15.10
 ```
 # prepare arm-linux rootfs, in coreclr folder
 cd (coreclr folder)
-sudo ROOTFS_DIR=~/arm-rootfs-xenial/ ./cross/build-rootfs.sh arm xenial
+sudo ROOTFS_DIR=~/zarm-rootfs-xenial/ ./cross/build-rootfs.sh arm xenial
 
 # additional dlls
 sudo chroot /home/maxwell/zarm-rootfs-xenial apt-get -y install lzma-dev liblzma5 \

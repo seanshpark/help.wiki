@@ -95,4 +95,5 @@ sudo apt-get install binutils-arm-linux-gnueabihf
 sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 sudo apt-get install cmake ninja-build
 sudo apt-get install qemu qemu-user-static binfmt-support debootstrap
+sudo apt-get install libxml2-dev python2.7-dev
 ```

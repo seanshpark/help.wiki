@@ -9,7 +9,7 @@ sudo apt-get update
 sudo apt-get install ssh vim samba git build-essential
 ```
 
-## samba
+## Samba
 
 ```
 sudo smbpasswd –a maxwell
@@ -25,14 +25,13 @@ add to share folder
 map archive = no
 ```
 
-
 ## NFS
 
 reference
 * http://www.tldp.org/HOWTO/NFS-HOWTO/server.html
 * http://www.tldp.org/HOWTO/NFS-HOWTO/client.html
 
-### server
+### nfs server
 
 install package
 ```
@@ -62,7 +61,7 @@ check status
 rpcinfo -p
 ```
 
-### client
+### nfs client
 
 package
 ```
@@ -76,7 +75,7 @@ sudo mount 192.168.1.10:/home/maxwell/usbdisk /home/maxwell/usbdisk
 where change `192.168.1.10` to your NFS server IP
 
 
-## NTP, time sync
+## NTP time sync
 
 install package
 ```

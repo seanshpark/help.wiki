@@ -1,10 +1,38 @@
-# NFS
+## Network address
+
+`/etc/network/interfaces`
+
+## Initial programs
+
+```
+sudo apt-get update
+sudo apt-get install ssh vim samba git build-essential
+```
+
+## samba
+
+```
+sudo smbpasswd –a maxwell
+sudo vi /etc/samba/smb.conf
+```
+add to global
+```
+nt acl support = no
+```
+
+add to share folder
+```
+map archive = no
+```
+
+
+## NFS
 
 reference
 * http://www.tldp.org/HOWTO/NFS-HOWTO/server.html
 * http://www.tldp.org/HOWTO/NFS-HOWTO/client.html
 
-## server
+### server
 
 install package
 ```
@@ -34,7 +62,7 @@ check status
 rpcinfo -p
 ```
 
-## client
+### client
 
 package
 ```

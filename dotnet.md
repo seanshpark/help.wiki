@@ -49,7 +49,7 @@ LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
 ../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
 ```
  
-`copycorefx.sh` script
+### copycorefx.sh script
 ```
 #!/usr/bin/env bash
 

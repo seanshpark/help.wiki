@@ -15,6 +15,11 @@ sudo apt-get install vim dnsutils build-essential nfs-common libunwind8-dev
 
 * `dnsutils` is missing for raspbian `jessie` 2015-11 version
 
+### Useful Links
+
+* http://www.elinux.org/RPI_vcgencmd_usage
+
+
 ### GCC-4.8
 
 Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/) to install GCC-4.8 from jessie.

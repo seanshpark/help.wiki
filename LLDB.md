@@ -131,6 +131,13 @@ dis -A thumbv7 -b -s (start address) -e (end address)
 _default seems to be ARM so need to set architecture to thumbv7_
 
 
+## Articles
+
+* [How debuggers work](http://eli.thegreenplace.net/2011/01/23/how-debuggers-work-part-1.html)
+* [Dancing in the Debugger](https://www.objc.io/issues/19-debugging/lldb-debugging/)
+
+
+
 ## Old history... just for records
 
 #### Get the source

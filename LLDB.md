@@ -5,7 +5,7 @@ Reference:
 
 0) prepare `arm-rootfs-wily` with CoreCLR tool, for Ubuntu 15.10
 
-**xenial(16.04) failed to work (qemu problem?)**
+* _xenial(16.04) failed to work (qemu problem?)_
 
 ```
 # prepare arm-linux rootfs, in coreclr folder
@@ -120,6 +120,16 @@ cmake --build .
 # install to NFS shared path for RPi2 (/home/maxwell/xp_seanrpi2/llvm/install-38.arm)
 cmake --build . --target install
 ```
+
+## Using LLDB
+
+disassemble
+```
+dis -A thumbv7 -b -s (start address)
+dis -A thumbv7 -b -s (start address) -e (end address)
+```
+_default seems to be ARM so need to set architecture to thumbv7_
+
 
 ## Old history... just for records
 

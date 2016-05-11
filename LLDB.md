@@ -135,7 +135,7 @@ _default seems to be ARM so need to set architecture to thumbv7_
 
 * [How debuggers work](http://eli.thegreenplace.net/2011/01/23/how-debuggers-work-part-1.html)
 * [Dancing in the Debugger](https://www.objc.io/issues/19-debugging/lldb-debugging/)
-
+* [How debuggers work](http://www.alexonlinux.com/how-debugger-works)
 
 
 ## Old history... just for records

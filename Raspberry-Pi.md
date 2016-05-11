@@ -19,6 +19,12 @@ sudo apt-get install vim dnsutils build-essential nfs-common libunwind8-dev
 
 * http://www.elinux.org/RPI_vcgencmd_usage
 
+View running frequency (http://raspberrypi.stackexchange.com/questions/1219/how-do-i-determine-the-current-mhz)
+```
+sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq
+sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_min_freq
+sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_cur_freq
+```
 
 ### GCC-4.8
 

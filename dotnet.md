@@ -115,8 +115,6 @@ echo ">>> do manual cp $__CoreFXDir/bin/$__BuildOS.(?).$__BuildType/Native/*.so 
 4) in VS2015, proj properties, set environment to 3) path/files
 
 
-# Old... for history
-
 ## Inside CoreCLR
 
 ### PAL SEH
@@ -124,6 +122,10 @@ echo ">>> do manual cp $__CoreFXDir/bin/$__BuildOS.(?).$__BuildType/Native/*.so 
 
 This is what I've found in the source.
 * src/inc/palclr.h, Line 222, [Here](https://github.com/dotnet/coreclr/blob/master/src/inc/palclr.h#L222)
+
+
+# Old... for history
+
 
 ### CoreCLR cross for arm-linux
 

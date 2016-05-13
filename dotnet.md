@@ -117,6 +117,14 @@ echo ">>> do manual cp $__CoreFXDir/bin/$__BuildOS.(?).$__BuildType/Native/*.so 
 
 # Old... for history
 
+## Inside CoreCLR
+
+### PAL SEH
+`SEH` for [Structured Exception Handling](https://msdn.microsoft.com/en-us/library/windows/desktop/ms680657(v=vs.85).aspx)
+
+This is what I've found in the source.
+* src/inc/palclr.h, Line 222, [Here](https://github.com/dotnet/coreclr/blob/master/src/inc/palclr.h#L222)
+
 ### CoreCLR cross for arm-linux
 
 qemu

@@ -123,13 +123,25 @@ cmake --build . --target install
 
 ## Using LLDB
 
-disassemble
+### disassemble
 ```
 dis -A thumbv7 -b -s (start address)
 dis -A thumbv7 -b -s (start address) -e (end address)
 ```
 _default seems to be ARM so need to set architecture to thumbv7_
 
+
+### logs
+
+to view function call logs by module(?), use as below.
+
+```
+log enable --stack lldb process
+log enable --stack lldb target
+log enable --stack lldb breakpoints
+log enable --stack lldb api
+...
+```
 
 ## Articles
 

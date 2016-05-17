@@ -93,6 +93,9 @@ echo "Building CoreFX $1 assemblies $2.$3 into $4"
 echo ">>> " $__CoreFXDir/bin/AnyOS.AnyCPU.$__BuildType $__Destination
 copy_assemblies $__CoreFXDir/bin/AnyOS.AnyCPU.$__BuildType $__Destination
 
+echo ">>> " $__CoreFXDir/bin/Unix.AnyCPU.$__BuildType $__Destination
+copy_assemblies $__CoreFXDir/bin/Unix.AnyCPU.$__BuildType $__Destination
+
 echo ">>> " $__CoreFXDir/bin/$__BuildOS.AnyCPU.$__BuildType $__Destination
 copy_assemblies $__CoreFXDir/bin/$__BuildOS.AnyCPU.$__BuildType $__Destination
 

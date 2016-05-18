@@ -30,7 +30,7 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
 
 # build corefx
 ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
-LLVM_ARM_HOME=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm \
+LLVM_ARM_HOME=/home/maxwell/xp_seanrpi2/llvm/install-38.arm \
 ./build.sh arm cross skipmscorlib clang3.8
 
 # copy to RPi2 NFS
@@ -41,8 +41,8 @@ cp -R bin/Product/Linux.arm.Debug/* /home/maxwell/xp_seanrpi2/dotnet.38/.
 
 ```
 ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
-LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/lib \
-LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm/include \
+LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/lib \
+LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/include \
 ./build.sh linux arm cross clang3.8 skiptests
 
 # copy to RPi2 NFS

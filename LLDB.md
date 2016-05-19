@@ -5,7 +5,7 @@ Reference:
 
 0) prepare `arm-rootfs-wily` with CoreCLR tool, for Ubuntu 15.10
 
-* _xenial(16.04) failed to work (qemu problem?)_
+* _xenial(Ubuntu 16.04) failed to work (qemu problem?) so go with 15.10_
 
 ```
 # prepare arm-linux rootfs, in coreclr folder

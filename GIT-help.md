@@ -21,6 +21,12 @@ or
 git branch -m <oldname> <newname>
 ```
 
+remove already deleted branches in remote
+```
+git remote prune origin
+```
+
+
 #### editing pull request
 
 1. do some edits

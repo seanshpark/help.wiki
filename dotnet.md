@@ -28,7 +28,7 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
 # assume llvm-3.8 build from source is installed at
 # /home/maxwell/xp_seanrpi2/llvm/install-38.arm/llvm
 
-# build corefx
+# build coreclr
 ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
 LLVM_ARM_HOME=/home/maxwell/xp_seanrpi2/llvm/install-38.arm \
 ./build.sh arm cross skipmscorlib clang3.8
@@ -49,6 +49,10 @@ LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/include \
 ../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
 ```
  
+### using test overlay
+
+Better way to to prepare DLL files seems to be using unit test overlay folder.
+
 ### copycorefx.sh script
 ```
 #!/usr/bin/env bash

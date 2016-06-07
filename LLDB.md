@@ -29,10 +29,10 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
 1) get the source
 ```
 cd ~/xp_seanpri2/llvm
-git clone -b https://github.com/llvm-mirror/llvm.git llvm-mirror
+git clone https://github.com/llvm-mirror/llvm.git llvm-mirror
 cd llvm-mirror/tools
-git clone -b https://github.com/llvm-mirror/clang.git
-git clone -b https://github.com/llvm-mirror/lldb.git
+git clone https://github.com/llvm-mirror/clang.git
+git clone https://github.com/llvm-mirror/lldb.git
 ```
 
 2) checkout 3.8 branch

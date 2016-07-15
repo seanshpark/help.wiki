@@ -15,6 +15,9 @@ sudo apt-get install ssh vim samba git build-essential
 sudo smbpasswd –a maxwell
 sudo vi /etc/samba/smb.conf
 ```
+
+#### fix to preserve file attributes
+
 add to global
 ```
 nt acl support = no
@@ -25,7 +28,9 @@ add to share folder
 map archive = no
 ```
 
-fix execute file from windows
+#### fix execute file from windows
+
+add to share folder
 ```
 acl allow execute always = True
 ```

@@ -25,6 +25,12 @@ add to share folder
 map archive = no
 ```
 
+fix execute file from windows
+```
+acl allow execute always = True
+```
+
+
 ## NFS
 
 reference

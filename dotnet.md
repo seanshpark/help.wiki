@@ -40,10 +40,14 @@ cp -R bin/Product/Linux.arm.Debug/* /home/maxwell/xp_seanrpi2/dotnet.38/.
 ### CoreFX for ARM with LLVM-3.8
 
 ```
+# build native
 ROOTFS_DIR=/home/maxwell/zarm-rootfs-wily \
 LLDB_LIB_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/lib \
 LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/include \
-./build.sh linux arm cross clang3.8 skiptests
+./build-native.sh -SkipTests=True -buildArch=arm -CleanAllProjects -- cross clang3.8
+
+# build managed
+./build-managed.sh -buildArch=arm -os=Linux -skiptests
 
 # copy to RPi2 NFS
 ../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38

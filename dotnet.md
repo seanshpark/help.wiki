@@ -49,15 +49,18 @@ LLDB_INCLUDE_DIR=/home/maxwell/xp_seanrpi2/llvm/install-38.arm/include \
 # build managed
 ./build-managed.sh -buildArch=arm -os=Linux -skiptests
 
-# copy to RPi2 NFS
-../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
 ```
  
 ### using test overlay
 
 Better way to to prepare DLL files seems to be using unit test overlay folder.
 
-### copycorefx.sh script
+### using copycorefx.sh script to prepare run environment
+```
+# copy to RPi2 NFS
+../copycorefx.sh `pwd` Linux Debug /home/maxwell/xp_seanrpi2/dotnet.38
+```
+
 ```
 #!/usr/bin/env bash
 

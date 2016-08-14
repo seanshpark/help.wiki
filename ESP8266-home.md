@@ -2,6 +2,7 @@ Playing with ESP8266...
 
 * [Build environment setting](https://github.com/seanshpark/help/wiki/ESP8266-build-environment-setting)
 * [Build JerryScript on ESP8266](https://github.com/seanshpark/help/wiki/ESP8266-JerryScript)
+* [About ESP flashing tool](https://github.com/themadinventor/esptool/)
 
 While playing with ESP8266...
 * WiFi is somewhat unstable. It keeps disconnected to the AP when in station mode.

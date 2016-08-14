@@ -4,6 +4,7 @@ Playing with ESP8266...
 * [Build JerryScript on ESP8266](https://github.com/seanshpark/help/wiki/ESP8266-JerryScript)
 * [About ESP flashing tool](https://github.com/themadinventor/esptool/)
 * [Memory Map](https://github.com/esp8266/esp8266-wiki/wiki/Memory-Map)
+* [Erase Flash](http://www.pratikpanda.com/completely-format-erase-esp8266-flash-memory/)
 
 While playing with ESP8266...
 * WiFi is somewhat unstable. It keeps disconnected to the AP when in station mode.

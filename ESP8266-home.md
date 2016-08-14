@@ -15,6 +15,19 @@ sudo minicom --device /dev/ttyUSB0
 ```
 * `ENTER + CTRL-J` to Feed the command. Single `ENTER` won't work.
 
+Showing Boot Log with 74880 baud
+* http://sensornodeinfo.rockingdlabs.com/blog/2016/01/19/baud74880/
+```
+git clone https://gist.github.com/3f1a984533556cf890d9.git anybaud
+cd anybaud
+gcc gistfile.c -o anybaud
+cp anybaud ~/bin
+# run minicom, then run anybaud
+anybaud /dev/ttyUSB0 74880
+# don't have to run in su
+```
+
+
 ##### Reference
 * There's a [great book](http://neilkolban.com/tech/esp8266/) to read and it's free.
 * Reference documents: http://bbs.espressif.com/viewtopic.php?f=51&t=1024

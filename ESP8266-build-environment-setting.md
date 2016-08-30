@@ -19,19 +19,19 @@ I've changed the step to use SDK from Espressif official SDK (https://github.com
 
 dependencies for x86
 ```
-apt-get install git autoconf build-essential gperf \
+sudo apt-get install git autoconf build-essential gperf \
    bison flex texinfo libtool libncurses5-dev wget \
     gawk libc6-dev-i386 python-serial libexpat-dev
-mkdir /opt/Espressif
-chown $username /opt/Espressif/
+sudo mkdir -p /opt/Espressif
+sudo chown $USER /opt/Espressif/
 ```
 dependencies for x64
 ```
-apt-get install git autoconf build-essential gperf \
+sudo apt-get install git autoconf build-essential gperf \
     bison flex texinfo libtool libncurses5-dev wget \
     gawk libc6-dev-amd64 python-serial libexpat-dev
-mkdir /opt/Espressif
-chown $username /opt/Espressif/
+sudo mkdir -p /opt/Espressif
+sudo chown $USER /opt/Espressif/
 ```
 
 crosstool-NG
@@ -51,7 +51,7 @@ PATH=$PWD/builds/xtensa-lx106-elf/bin:$PATH
 ##### Espressif SDK: use Espressif official
 
 ```
-cd /opt/Esprissif
+cd /opt/Espressif
 git clone https://github.com/seanshpark/esp_iot_rtos_sdk.git esp_iot_rtos_sdk.git
 ln -s esp_iot_rtos_sdk.git ESP8266_SDK
 ```
@@ -86,7 +86,7 @@ sudo ln -s $PWD/esptool-py/esptool.py crosstool-NG/builds/xtensa-lx106-elf/bin/e
 
 ##### Get the source
 
-found one example that works with SDK V1.2 (which is based on FreeRTOS, as of writing)
+Found one example that works with SDK V1.2 (which is based on FreeRTOS, as of writing)
 
 * https://github.com/mattcallow/esp8266-sdk/tree/master/rtos_apps/01blinky
 
@@ -137,4 +137,4 @@ sudo /opt/Espressif/esptool-py/esptool.py \
 * connect GPIO2 with serial of 470 Ohm + LED and to GND
 * power On
 
-LED should blink on and off every second
+LED should blink on and off every second.

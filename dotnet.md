@@ -12,7 +12,7 @@ export ARM_LLVM_38=$HOME/usbdisk/rpi2/bin/llvm-3.8
 
 * set `NETCORE` to where CoreCLR, CoreFX and build scripts resides
 * set `ARM_ROOTFS_DIR` to ARM RootFS
-$ set `ARM_LLVM_38` to LLVM-3.8 ARM installation 
+* set `ARM_LLVM_38` to LLVM-3.8 ARM installation 
 
 ### Prepare ARM root fs
 ```

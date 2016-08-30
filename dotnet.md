@@ -1,18 +1,31 @@
 ## dotnet for ARM with LLVM-3.8
 
 Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8
+* this needs update...
+
+### Environment
+```
+export NETCORE=$HOME/usbdisk/sean64/netcore
+export ARM_ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-wily
+export ARM_LLVM_38=$HOME/usbdisk/rpi2/bin/llvm-3.8
+```
+
+* set `NETCORE` to where CoreCLR, CoreFX and build scripts resides
+* set `ARM_ROOTFS_DIR` to ARM RootFS
+$ set `ARM_LLVM_38` to LLVM-3.8 ARM installation 
 
 ### Prepare ARM root fs
 ```
 # prepare arm-linux rootfs for coreclr
-sudo ROOTFS_DIR=~/arm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
+cd $NETCORE/coreclr
+sudo ROOTFS_DIR=$ARM_ROOTFS_DIR/ ./cross/build-rootfs.sh arm wily
 
 # additional dlls
-sudo chroot /home/maxwell/zarm-rootfs-wily apt-get -y install lzma-dev liblzma5 \
+sudo chroot $ARM_ROOTFS_DIR apt-get -y install lzma-dev liblzma5 \
       zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev
 
 # lib files needs sym link fixed(for corefx)
-cd ~/zarm-rootfs-wily/usr/lib/arm-linux-gnueabihf
+cd $ARM_ROOTFS_DIR/usr/lib/arm-linux-gnueabihf
 sudo mv libcrypto.so libcrypto.so.x
 sudo mv libz.so libz.so.x
 sudo mv libssl.so libssl.so.x
@@ -21,6 +34,23 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
 ```
 
+### NET Core build scripts
+```
+cd $NETCORE
+git clone git@github.com:seanshpark/netcore_bin.git
+```
+
+### CoreCLR / CoreFX for ARM with LLVM-3.8
+
+```
+cd $NETCORE
+BASE_PATH=$NETCORE ROOTFS_DIR=$ARM_ROOTFS_DIR LLVM_ARM_HOME=$ARM_LLVM_38 \
+./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx
+```
+
+
+
+# OLD
 
 ### CoreCLR for ARM with LLVM-3.8
 

@@ -3,6 +3,11 @@ Home
 * [Building, Debugging, and Testing on Unix.md](https://github.com/dotnet/roslyn/blob/master/docs/contributing/Building%2C%20Debugging%2C%20and%20Testing%20on%20Unix.md)
 * Related issue: https://github.com/dotnet/cli/issues/2018
 
+## Problem
+```
+Failed to initialize CoreCLR, HRESULT: 0x80131500
+```
+
 ### In Ubuntu 16.04
 
 ```

@@ -3,28 +3,32 @@
 Reference:
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux
 
-0) prepare `arm-rootfs-wily` with CoreCLR tool, for Ubuntu 15.10
-
-* _xenial(Ubuntu 16.04) failed to work (qemu problem?) so go with 15.10_
+0) prepare `arm-rootfs-xenial` with CoreCLR tool, for Ubuntu 16.04
 
 ```
 # prepare arm-linux rootfs, in coreclr folder
 cd (coreclr folder)
-sudo ROOTFS_DIR=~/zarm-rootfs-wily/ ./cross/build-rootfs.sh arm wily
+sudo ROOTFS_DIR=~/zarm-rootfs-xenial ./cross/build-rootfs.sh arm xenial
 
 # additional dlls
-sudo chroot /home/maxwell/zarm-rootfs-wily/ apt-get -y install lzma-dev liblzma5 \
+sudo chroot /home/maxwell/zarm-rootfs-xenial/ apt-get -y install lzma-dev liblzma5 \
       zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev \
       python-dev
 
 # fix lib files sym link (for corefx)
-cd ~/zarm-rootfs-wily/usr/lib/arm-linux-gnueabihf
+cd ~/zarm-rootfs-xenial/usr/lib/arm-linux-gnueabihf
+
+sudo mv libcom_err.so libcom_err.so.x
 sudo mv libcrypto.so libcrypto.so.x
 sudo mv libz.so libz.so.x
 sudo mv libssl.so libssl.so.x
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0  libcrypto.so
+sudo mv libexpat.so libexpat.so.x
+
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libcom_err.so.2 libcom_err.so
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 libcrypto.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libexpat.so.1.6.0 libexpat.so
 ```
 
 1) get the source
@@ -109,12 +113,12 @@ cmake -G "Ninja" \
 -DLLVM_INCLUDE_TESTS=0 \
 -DLLVM_ENABLE_TERMINFO=0 -DLLVM_ENABLE_PIC=1 \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=0 \
--DCMAKE_C_FLAGS="-isystem /home/maxwell/zarm-rootfs-wily/usr/include -I/home/maxwell/zarm-rootfs-wily/usr/include/arm-linux-gnueabihf" \
--DCMAKE_CXX_FLAGS="-isystem /home/maxwell/zarm-rootfs-wily/usr/include -I/home/maxwell/zarm-rootfs-wily/usr/include/arm-linux-gnueabihf" \
--DLIBXML2_LIBRARIES="/home/maxwell/zarm-rootfs-wily/usr/lib/arm-linux-gnueabihf/libxml2.so.2" \
--DLIBXML2_INCLUDE_DIR="/home/maxwell/zarm-rootfs-wily/usr/include/libxml2" \
--DPYTHON_INCLUDE_DIR="/home/maxwell/zarm-rootfs-wily/usr/include/python2.7" \
--DPYTHON_LIBRARY="/home/maxwell/zarm-rootfs-wily/usr/lib/python2.7/config-arm-linux-gnueabihf/libpython2.7.so" \
+-DCMAKE_C_FLAGS="-isystem /home/maxwell/zarm-rootfs-xenial/usr/include -I/home/maxwell/zarm-rootfs-xenial/usr/include/arm-linux-gnueabihf" \
+-DCMAKE_CXX_FLAGS="-isystem /home/maxwell/zarm-rootfs-xenial/usr/include -I/home/maxwell/zarm-rootfs-xenial/usr/include/arm-linux-gnueabihf" \
+-DLIBXML2_LIBRARIES="/home/maxwell/zarm-rootfs-xenial/usr/lib/arm-linux-gnueabihf/libxml2.so.2" \
+-DLIBXML2_INCLUDE_DIR="/home/maxwell/zarm-rootfs-xenial/usr/include/libxml2" \
+-DPYTHON_INCLUDE_DIR="/home/maxwell/zarm-rootfs-xenial/usr/include/python2.7" \
+-DPYTHON_LIBRARY="/home/maxwell/zarm-rootfs-xenial/usr/lib/python2.7/config-arm-linux-gnueabihf/libpython2.7.so" \
 /home/maxwell/xp_seanrpi2/llvm/llvm-mirror
 
 # build

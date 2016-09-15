@@ -22,7 +22,8 @@ sudo ROOTFS_DIR=$ARM_ROOTFS_DIR/ ./cross/build-rootfs.sh arm xenial
 
 # additional dlls
 sudo chroot $ARM_ROOTFS_DIR apt-get -y install lzma-dev liblzma5 \
-      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev
+      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev \
+      libkrb5-dev libxml2-dev
 
 # lib files needs sym link fixed(for corefx)
 cd $ARM_ROOTFS_DIR/usr/lib/arm-linux-gnueabihf

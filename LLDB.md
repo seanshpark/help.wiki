@@ -8,15 +8,15 @@ Reference:
 ```
 # prepare arm-linux rootfs, in coreclr folder
 cd (coreclr folder)
-sudo ROOTFS_DIR=~/zarm-rootfs-xenial ./cross/build-rootfs.sh arm xenial
+sudo ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial/ ./cross/build-rootfs.sh arm xenial
 
 # additional dlls
-sudo chroot /home/maxwell/zarm-rootfs-xenial/ apt-get -y install lzma-dev liblzma5 \
-      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev \
-      python-dev
+sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y install lzma-dev liblzma5 \
+     zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev \
+     python-dev
 
 # fix lib files sym link (for corefx)
-cd ~/zarm-rootfs-xenial/usr/lib/arm-linux-gnueabihf
+cd $HOME/usbdisk/arm-rootfs-xenial/usr/lib/arm-linux-gnueabihf
 
 sudo mv libcom_err.so libcom_err.so.x
 sudo mv libcrypto.so libcrypto.so.x
@@ -29,20 +29,23 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 libcrypto.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libexpat.so.1.6.0 libexpat.so
+
+# upgrade to latest packages
+sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y upgrade
 ```
 
 1) get the source
 ```
-cd ~/xp_seanpri2/llvm
-git clone https://github.com/llvm-mirror/llvm.git llvm-mirror
-cd llvm-mirror/tools
+cd $HOME/usbdisk/sean64/github/llvm-mirror
+git clone https://github.com/llvm-mirror/llvm.git
+cd llvm/tools
 git clone https://github.com/llvm-mirror/clang.git
 git clone https://github.com/llvm-mirror/lldb.git
 ```
 
 2) checkout 3.8 branch
 ```
-cd ~/xp_seanpri2/llvm/llvm-mirror
+cd $HOME/usbdisk/sean64/github/llvm-mirror/llvm
 git checkout release_38
 cd tools/clang
 git checkout release_38
@@ -53,36 +56,37 @@ git checkout release_38
 3) build for x86_64 and install; needed to cross build for arm
 ```
 # create build folder
-cd ..
-mkdir build-38.x86
-cd build-38.x86
+mkdir $HOME/usbdisk/sean64/bin/llvm-3.8
+cd $HOME/usbdisk/sean64/bin/llvm-3.8
 
 # configure
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
--DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.8 \
+-DCMAKE_INSTALL_PREFIX=$HOME/usbdisk/sean64/bin/llvm-3.8 \
 -DLLVM_ENABLE_DOXYGEN=0 -DLLVM_ENABLE_TERMINFO=0 \
 -DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 -DLLVM_INCLUDE_TESTS=0 \
 -DLLVM_TARGETS_TO_BUILD='ARM;X86;AArch64' \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
-/home/maxwell/xp_seanrpi2/llvm/llvm-mirror
+$HOME/usbdisk/sean64/github/llvm-mirror/llvm
 
 # build
 cmake --build .
 
-# install (to /home/maxwell/bin/llvm-3.8)
+# install
 cmake --build . --target install
 ```
 
 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
 ```
-cp -v ./bin/clang-tblgen ~/bin/llvm-3.8/bin/.
+cp -v ./bin/clang-tblgen $HOME/usbdisk/sean64/bin/llvm-3.8/bin/.
 ```
 
 3-2) make a symbolic link
 ```
 cd ~/bin
+ln -s $HOME/usbdisk/sean64/bin/llvm-3.8 llvm-3.8
 ln -s llvm-3.8 llvm
+
 ```
 
 3-3) add `~/bin/llvm/bin` to path in `.profile`
@@ -95,36 +99,39 @@ export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
 4) cross build for arm-linux (RPi2, ubuntu 16.04, xenial)
 ```
 # change into build for arm
-mkdir ~/xp_seanrpi2/llvm/build-38.arm
-cd ~/xp_seanrpi2/llvm/build-38.arm
+mkdir $HOME/usbdisk/sean64/bin/llvm-3.8.arm.xenial
+cd $HOME/usbdisk/sean64/bin/llvm-3.8.arm.xenial
 
 # configure
+export ROOTFS_ARM=$HOME/usbdisk/arm-rootfs-xenial
+
 cmake -G "Ninja" \
--DCMAKE_INSTALL_PREFIX=/home/maxwell/xp_seanrpi2/llvm/install-38.arm \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_PREFIX=$HOME/usbdisk/rpi2.xenial/bin/llvm-3.8 \
 -DCMAKE_CROSSCOMPILING=1 \
 -DCMAKE_LIBRARY_ARCHITECTURE=arm-linux-gnueabihf \
 -DCMAKE_C_COMPILER=arm-linux-gnueabihf-gcc \
 -DCMAKE_CXX_COMPILER=arm-linux-gnueabihf-g++ \
--DLLVM_TABLEGEN=/home/maxwell/bin/llvm-3.8/bin/llvm-tblgen \
--DCLANG_TABLEGEN=/home/maxwell/bin/llvm-3.8/bin/clang-tblgen \
+-DLLVM_TABLEGEN=$HOME/bin/llvm-3.8/bin/llvm-tblgen \
+-DCLANG_TABLEGEN=$HOME/bin/llvm-3.8/bin/clang-tblgen \
 -DLLVM_HOST_TRIPLE=arm-linux-gnueabihf \
 -DLLVM_TARGET_ARCH='ARM;AArch64' \
 -DLLVM_TARGETS_TO_BUILD='ARM;AArch64' \
 -DLLVM_INCLUDE_TESTS=0 \
 -DLLVM_ENABLE_TERMINFO=0 -DLLVM_ENABLE_PIC=1 \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=0 \
--DCMAKE_C_FLAGS="-isystem /home/maxwell/zarm-rootfs-xenial/usr/include -I/home/maxwell/zarm-rootfs-xenial/usr/include/arm-linux-gnueabihf" \
--DCMAKE_CXX_FLAGS="-isystem /home/maxwell/zarm-rootfs-xenial/usr/include -I/home/maxwell/zarm-rootfs-xenial/usr/include/arm-linux-gnueabihf" \
--DLIBXML2_LIBRARIES="/home/maxwell/zarm-rootfs-xenial/usr/lib/arm-linux-gnueabihf/libxml2.so.2" \
--DLIBXML2_INCLUDE_DIR="/home/maxwell/zarm-rootfs-xenial/usr/include/libxml2" \
--DPYTHON_INCLUDE_DIR="/home/maxwell/zarm-rootfs-xenial/usr/include/python2.7" \
--DPYTHON_LIBRARY="/home/maxwell/zarm-rootfs-xenial/usr/lib/python2.7/config-arm-linux-gnueabihf/libpython2.7.so" \
-/home/maxwell/xp_seanrpi2/llvm/llvm-mirror
+-DCMAKE_C_FLAGS="-isystem $ROOTFS_ARM/usr/include -I$ROOTFS_ARM/usr/include/arm-linux-gnueabihf" \
+-DCMAKE_CXX_FLAGS="-isystem $ROOTFS_ARM/usr/include -I$ROOTFS_ARM/usr/include/arm-linux-gnueabihf" \
+-DLIBXML2_LIBRARIES="$ROOTFS_ARM/usr/lib/arm-linux-gnueabihf/libxml2.so.2" \
+-DLIBXML2_INCLUDE_DIR="$ROOTFS_ARM/usr/include/libxml2" \
+-DPYTHON_INCLUDE_DIR="$ROOTFS_ARM/usr/include/python2.7" \
+-DPYTHON_LIBRARY="$ROOTFS_ARM/usr/lib/python2.7/config-arm-linux-gnueabihf/libpython2.7.so" \
+$HOME/usbdisk/sean64/github/llvm-mirror/llvm
 
 # build
 cmake --build .
 
-# install to NFS shared path for RPi2 (/home/maxwell/xp_seanrpi2/llvm/install-38.arm)
+# install
 cmake --build . --target install
 ```
 

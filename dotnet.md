@@ -6,40 +6,13 @@ Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to pre
 ### Environment
 ```
 export NETCORE=$HOME/usbdisk/sean64/netcore
-export ARM_ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial
-export ARM_LLVM_38=$HOME/usbdisk/rpi2/bin/llvm-3.8
+export NETCORE_ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial
+export NETCORE_LLVM_38=$HOME/usbdisk/rpi2.xenial/bin/llvm-3.8
 ```
-
-* set `NETCORE` to where CoreCLR, CoreFX and build scripts resides
-* set `ARM_ROOTFS_DIR` to ARM RootFS
-* set `ARM_LLVM_38` to LLVM-3.8 ARM installation 
 
 ### Prepare ARM root fs
-```
-# prepare arm-linux rootfs for coreclr
-cd $NETCORE/coreclr
-sudo ROOTFS_DIR=$ARM_ROOTFS_DIR/ ./cross/build-rootfs.sh arm xenial
 
-# additional dlls
-sudo chroot $ARM_ROOTFS_DIR apt-get -y install lzma-dev liblzma5 \
-      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev \
-      libkrb5-dev libxml2-dev
-
-# lib files needs sym link fixed(for corefx)
-cd $ARM_ROOTFS_DIR/usr/lib/arm-linux-gnueabihf
-
-sudo mv libcom_err.so libcom_err.so.x
-sudo mv libcrypto.so libcrypto.so.x
-sudo mv libz.so libz.so.x
-sudo mv libssl.so libssl.so.x
-sudo mv libexpat.so libexpat.so.x
-
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libcom_err.so.2 libcom_err.so
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 libcrypto.so
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libexpat.so.1.6.0 libexpat.so
-```
+Same as it from LLDB
 
 ### NET Core build scripts
 ```
@@ -51,9 +24,41 @@ git clone git@github.com:seanshpark/netcore_bin.git
 
 ```
 cd $NETCORE
-BASE_PATH=$NETCORE ROOTFS_DIR=$ARM_ROOTFS_DIR LLVM_ARM_HOME=$ARM_LLVM_38 \
-./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx
+
+BASE_PATH=$NETCORE ROOTFS_DIR=$NETCORE_ROOTFS_DIR LLVM_ARM_HOME=$NETCORE_LLVM_38 \
+./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx --skip-build-tests \
+--enable-jit-debug  
 ```
+
+### NET Core Overlay
+```
+BASE_PATH=$NETCORE \
+./netcore_bin/build-overlay.sh Linux.arm.Debug \
+--coreClrBinDir=coreclr/bin/Product/Linux.arm.Debug \
+--coreFxBinDir="corefx/bin/Linux.AnyCPU.Debug;corefx/bin/Unix.AnyCPU.Debug;corefx/bin/AnyOS.AnyCPU.Debug" \
+--coreFxNativeBinDir=corefx/bin/Linux.arm.Debug
+```
+
+### export `usbdisk` to RPi2
+
+/etc/exports
+
+```
+/home/maxwell/usbdisk      192.168.1.0/255.255.255.0(rw,sync,no_subtree_check,no_root_squash)
+```
+
+## Prepare Raspberry Pi 2/3 Ubuntu Mate 16.04
+
+### download and flash
+
+* https://ubuntu-mate.org/raspberry-pi/
+
+### nfs mount in RPi2
+
+```
+sudo mount ubuntuhost:$HOME/usbdisk $HOME/usbdisk
+```
+where `ubuntuhost` is Ubuntu 16.04 x86-64 build host
 
 
 # OLD

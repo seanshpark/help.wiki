@@ -12,8 +12,8 @@ sudo ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial/ ./cross/build-rootfs.sh arm xen
 
 # additional dlls
 sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y install lzma-dev liblzma5 \
-     zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev libxml2-dev \
-     python-dev
+     zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev \
+     libxml2-dev python-dev
 
 # fix lib files sym link (for corefx)
 cd $HOME/usbdisk/arm-rootfs-xenial/usr/lib/arm-linux-gnueabihf

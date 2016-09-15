@@ -92,7 +92,7 @@ PATH=$HOME/bin/llvm/bin:$PATH
 export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
 ```
 
-4) cross build for arm-linux (RPi2, ubuntu 15.10, wily)
+4) cross build for arm-linux (RPi2, ubuntu 16.04, xenial)
 ```
 # change into build for arm
 mkdir ~/xp_seanrpi2/llvm/build-38.arm

@@ -1,4 +1,4 @@
-## dotnet for ARM with LLVM-3.8
+## dotnet for ARM with LLVM-3.8 on Ubuntu Mate 16.04 Xenial
 
 Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8
 

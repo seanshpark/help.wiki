@@ -1,7 +1,6 @@
 ## dotnet for ARM with LLVM-3.8
 
 Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8
-* this needs update...
 
 ### Environment
 ```
@@ -12,7 +11,7 @@ export NETCORE_LLVM_38=$HOME/usbdisk/rpi2.xenial/bin/llvm-3.8
 
 ### Prepare ARM root fs
 
-Same as it from LLDB
+Same as it from above LLDB link
 
 ### NET Core build scripts
 ```

@@ -53,12 +53,22 @@ BASE_PATH=$NETCORE \
 
 * https://ubuntu-mate.org/raspberry-pi/
 
-### nfs mount in RPi2
+### nfs mount in RPi2/3
 
 ```
 sudo mount ubuntuhost:$HOME/usbdisk $HOME/usbdisk
 ```
 where `ubuntuhost` is Ubuntu 16.04 x86-64 build host
+
+### running in RPi2/3
+
+```
+cd $NETCORE/dotnet-overlay
+
+./corerun ConsoleApp1.dll
+```
+
+where `ConsoleApp1.dll` is a sample .NET Core hello world application
 
 
 # OLD

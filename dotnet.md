@@ -38,21 +38,21 @@ BASE_PATH=$NETCORE \
 --coreFxNativeBinDir=corefx/bin/Linux.arm.Debug
 ```
 
-### export `usbdisk` to RPi2
+### export `usbdisk` to RPi2/3
 
-/etc/exports
+`/etc/exports`
 
 ```
 /home/maxwell/usbdisk      192.168.1.0/255.255.255.0(rw,sync,no_subtree_check,no_root_squash)
 ```
 
-## Prepare Raspberry Pi 2/3 Ubuntu Mate 16.04
+## Prepare RPi2/3 Ubuntu Mate 16.04
 
 ### download and flash
 
 * https://ubuntu-mate.org/raspberry-pi/
 
-### nfs mount in RPi2/3
+### NFS mount in RPi2/3
 
 ```
 sudo mount ubuntuhost:$HOME/usbdisk $HOME/usbdisk
@@ -69,6 +69,8 @@ cd $NETCORE/dotnet-overlay
 
 where `ConsoleApp1.dll` is a sample .NET Core hello world application
 
+
+***
 
 # OLD
 

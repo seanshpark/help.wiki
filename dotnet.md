@@ -6,7 +6,7 @@ Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to pre
 ### Environment
 ```
 export NETCORE=$HOME/usbdisk/sean64/netcore
-export ARM_ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-wily
+export ARM_ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial
 export ARM_LLVM_38=$HOME/usbdisk/rpi2/bin/llvm-3.8
 ```
 
@@ -18,7 +18,7 @@ export ARM_LLVM_38=$HOME/usbdisk/rpi2/bin/llvm-3.8
 ```
 # prepare arm-linux rootfs for coreclr
 cd $NETCORE/coreclr
-sudo ROOTFS_DIR=$ARM_ROOTFS_DIR/ ./cross/build-rootfs.sh arm wily
+sudo ROOTFS_DIR=$ARM_ROOTFS_DIR/ ./cross/build-rootfs.sh arm xenial
 
 # additional dlls
 sudo chroot $ARM_ROOTFS_DIR apt-get -y install lzma-dev liblzma5 \
@@ -26,12 +26,18 @@ sudo chroot $ARM_ROOTFS_DIR apt-get -y install lzma-dev liblzma5 \
 
 # lib files needs sym link fixed(for corefx)
 cd $ARM_ROOTFS_DIR/usr/lib/arm-linux-gnueabihf
+
+sudo mv libcom_err.so libcom_err.so.x
 sudo mv libcrypto.so libcrypto.so.x
 sudo mv libz.so libz.so.x
 sudo mv libssl.so libssl.so.x
-sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0  libcrypto.so
+sudo mv libexpat.so libexpat.so.x
+
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libcom_err.so.2 libcom_err.so
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libcrypto.so.1.0.0 libcrypto.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libz.so.1.2.8 libz.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
+sudo ln -s ../../../lib/arm-linux-gnueabihf/libexpat.so.1.6.0 libexpat.so
 ```
 
 ### NET Core build scripts
@@ -47,7 +53,6 @@ cd $NETCORE
 BASE_PATH=$NETCORE ROOTFS_DIR=$ARM_ROOTFS_DIR LLVM_ARM_HOME=$ARM_LLVM_38 \
 ./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx
 ```
-
 
 
 # OLD

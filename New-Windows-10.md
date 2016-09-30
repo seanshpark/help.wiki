@@ -1,7 +1,10 @@
 ## Adjusting
 
 #### Flip Mouse wheel
-* use regedit to change
+```
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\...\Device Parameters
+```
+Change `FlipFlopWheel` value from 0 to 1
 
 #### Desktop Color to custom solid
 ```

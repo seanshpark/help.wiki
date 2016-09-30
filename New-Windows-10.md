@@ -12,3 +12,12 @@ C:\Windows\System32\control.exe /name Microsoft.Personalization /page pageWallpa
 
 * ControlPanel > Language > (click language) > Option > Change Type
 * Use 101 key type 1 for RealForce
+
+#### Caps to Control
+* http://superuser.com/questions/949385/map-capslock-to-control-in-windows-10#949533
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]
+"Scancode Map"=hex:00,00,00,00,00,00,00,00,02,00,00,00,1d,00,3a,00,00,00,00,00
+```

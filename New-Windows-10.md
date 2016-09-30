@@ -25,7 +25,7 @@ Windows Registry Editor Version 5.00
 "Scancode Map"=hex:00,00,00,00,00,00,00,00,02,00,00,00,1d,00,3a,00,00,00,00,00
 ```
 
-#### Register CPU heating
+#### CPU heating problem with "Antimalware Service Executable"
 ```
 C:\Program Files\Windows Defender\MsMpEng.exe
 ```

@@ -30,3 +30,9 @@ Windows Registry Editor Version 5.00
 C:\Program Files\Windows Defender\MsMpEng.exe
 ```
 Add to ControlPanel > Update > Windows Defender > Exception
+
+#### TEMP environment
+
+For SSD, Change TEMP and TMP environment variable for User and System
+
+Control Panel > Advanced System > Environment

@@ -31,8 +31,18 @@ C:\Program Files\Windows Defender\MsMpEng.exe
 ```
 Add to ControlPanel > Update > Windows Defender > Exception
 
-#### TEMP environment
+### TEMP environment
 
 For SSD, Change TEMP and TMP environment variable for User and System
 
 Control Panel > Advanced System > Environment
+
+#### FireFox, Change cache folder
+1. Type about:config into the location bar and press enter
+2. Accept the warning message that appears, you will be taken to a list of preferences
+3. Right-click somewhere in the list and select "New > String"
+4. For the name of the preference type browser.cache.disk.parent_directory
+5. For its value type the path to where you want to store the cache
+6. Next locate the preference browser.cache.disk.enable, it must be set to true, if it is not, double-click on it to change its value 
+
+Reference: https://support.mozilla.org/en-US/questions/768867

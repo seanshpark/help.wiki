@@ -46,3 +46,20 @@ Control Panel > Advanced System > Environment
 6. Next locate the preference browser.cache.disk.enable, it must be set to true, if it is not, double-click on it to change its value 
 
 Reference: https://support.mozilla.org/en-US/questions/768867
+
+#### Edge, Change cache folder
+
+1. Copy current cache content
+
+   ```
+   robocopy "%USERPROFILE%\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\AC" "D:\temp.iecache\MsEdge" /E /COPYALL /DCOPY:DAT
+   ```
+2. Move `AC` to `AC Backup` in the explorer
+3. Make a symlink
+
+   ```
+   mklink /D "%USERPROFILE%\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\AC" "D:\temp.iecache\MsEdge"
+   ```
+
+
+Reference: https://social.technet.microsoft.com/Forums/en-US/3c0f59fe-a823-44ec-8825-2ef71cf4a374/move-microsoft-edge-cache-to-another-folder-second-drive?forum=win10itprogeneral

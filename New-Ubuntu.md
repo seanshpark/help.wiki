@@ -113,3 +113,10 @@ sudo apt-get install libxml2-dev python2.7-dev
 ```
 sudo dpkg --configure -a
 ```
+
+## annoying thigs
+
+Storage is keep doing things...
+```
+sudo chmod -x /etc/cron.daily/mlocate
+```

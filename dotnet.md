@@ -29,6 +29,14 @@ BASE_PATH=$NETCORE ROOTFS_DIR=$NETCORE_ROOTFS_DIR LLVM_ARM_HOME=$NETCORE_LLVM_38
 --enable-jit-debug  
 ```
 
+#### CoreCLR build
+```
+#!/bin/bash
+cd coreclr
+ROOTFS_DIR=$NETCORE_ROOTFS_DIR \
+./build.sh arm debug cross skiptests skipnuget
+```
+
 ### NET Core Overlay
 ```
 BASE_PATH=$NETCORE \

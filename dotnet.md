@@ -24,9 +24,12 @@ git clone git@github.com:seanshpark/netcore_bin.git
 ```
 cd $NETCORE
 
-BASE_PATH=$NETCORE ROOTFS_DIR=$NETCORE_ROOTFS_DIR LLVM_ARM_HOME=$NETCORE_LLVM_38 \
-./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx --skip-build-tests \
---enable-jit-debug  
+BASE_PATH=$NETCORE \
+ROOTFS_DIR=$NETCORE_ROOTFS_DIR \
+LLVM_ARM_HOME=$NETCORE_LLVM_38 \
+./netcore_bin/dotnet-build-arm.sh \
+clean debug coreclr corefx \
+--skip-build-tests --enable-jit-debug  
 ```
 
 #### CoreCLR build

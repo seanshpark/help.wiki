@@ -141,6 +141,7 @@ cmake --build . --target install
 mkdir $HOME/usbdisk/x86/github/llvm-mirror/build-38.x86
 cd $HOME/usbdisk/x86/github/llvm-mirror/build-38.x86
 
+# configure
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
 -DCMAKE_INSTALL_PREFIX=$HOME/bin/llvm-3.8 \
@@ -149,6 +150,13 @@ cmake -G "Ninja" \
 -DLLVM_TARGETS_TO_BUILD='ARM;X86' \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
 $HOME/usbdisk/x86/github/llvm-mirror/llvm
+
+# build
+cmake --build .
+
+# install
+cmake --build . --target install
+
 ```
 
 

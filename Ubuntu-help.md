@@ -1,4 +1,4 @@
-To disable ALT or Window key to show search menu
+## To disable ALT or Window key to show search menu
 * http://askubuntu.com/questions/122209/how-do-i-modify-or-disable-the-huds-use-of-the-alt-key
   * Settings > Keyboard > Shortcuts > "Key to show the HUD" >> "BACKSPACE" to disable it
   * Search "compizconfig-settings-manager" in software center
@@ -6,7 +6,7 @@ To disable ALT or Window key to show search menu
   * Reboot
 
 
-DNS settings
+## DNS settings
 * edit /etc/resolvconf/resolv.conf.d/head file
 * update resolve file
 ```
@@ -18,3 +18,8 @@ sudo resolvconf -u
 nslookup
 > server
 ```
+
+## updatedb.mlocate
+Running in my Linux... and makes my HDD busy...
+* updatedb - update a database for mlocate 
+* locate - find files by name

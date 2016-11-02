@@ -3,7 +3,7 @@
 Reference:
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux
 
-0) prepare `arm-rootfs-xenial` with CoreCLR tool, for Ubuntu 16.04
+### 0) prepare `arm-rootfs-xenial` with CoreCLR tool, for Ubuntu 16.04
 
 ```
 # prepare arm-linux rootfs, in coreclr folder
@@ -34,7 +34,7 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libexpat.so.1.6.0 libexpat.so
 sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y upgrade
 ```
 
-1) get the source
+### 1) get the source
 ```
 cd $HOME/usbdisk/sean64/github/llvm-mirror
 git clone https://github.com/llvm-mirror/llvm.git
@@ -43,7 +43,7 @@ git clone https://github.com/llvm-mirror/clang.git
 git clone https://github.com/llvm-mirror/lldb.git
 ```
 
-2) checkout 3.8 branch
+### 2) checkout 3.8 branch
 ```
 cd $HOME/usbdisk/sean64/github/llvm-mirror/llvm
 git checkout release_38
@@ -53,7 +53,7 @@ cd ../lldb
 git checkout release_38
 ```
 
-3) build for x86_64 and install; needed to cross build for arm
+### 3) build for x86_64 and install; needed to cross build for arm
 ```
 # create build folder
 mkdir $HOME/usbdisk/sean64/bin/llvm-3.8
@@ -76,12 +76,12 @@ cmake --build .
 cmake --build . --target install
 ```
 
-3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
+#### 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
 ```
 cp -v ./bin/clang-tblgen $HOME/usbdisk/sean64/bin/llvm-3.8/bin/.
 ```
 
-3-2) make a symbolic link
+#### 3-2) make a symbolic link
 ```
 cd ~/bin
 ln -s $HOME/usbdisk/sean64/bin/llvm-3.8 llvm-3.8
@@ -89,14 +89,14 @@ ln -s llvm-3.8 llvm
 
 ```
 
-3-3) add `~/bin/llvm/bin` to path in `.profile`
+#### 3-3) add `~/bin/llvm/bin` to path in `.profile`
 ```
 # llvm
 PATH=$HOME/bin/llvm/bin:$PATH
 export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
 ```
 
-4) cross build for arm-linux (RPi2, ubuntu 16.04, xenial)
+### 4) cross build for arm-linux (RPi2, ubuntu 16.04, xenial)
 ```
 # change into build for arm
 mkdir $HOME/usbdisk/sean64/bin/llvm-3.8.arm.xenial
@@ -135,7 +135,7 @@ cmake --build .
 cmake --build . --target install
 ```
 
-5) native build x86 32bit
+### 5) native build x86 32bit
 
 ```
 mkdir $HOME/usbdisk/x86/github/llvm-mirror/build-38.x86

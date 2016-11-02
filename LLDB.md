@@ -135,6 +135,23 @@ cmake --build .
 cmake --build . --target install
 ```
 
+5) native build x86 32bit
+
+```
+mkdir $HOME/usbdisk/x86/github/llvm-mirror/build-38.x86
+cd $HOME/usbdisk/x86/github/llvm-mirror/build-38.x86
+
+cmake -G "Ninja" \
+-DCMAKE_BUILD_TYPE=Release \
+-DCMAKE_INSTALL_PREFIX=$HOME/bin/llvm-3.8 \
+-DLLVM_ENABLE_DOXYGEN=0 -DLLVM_ENABLE_TERMINFO=0 \
+-DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 -DLLVM_INCLUDE_TESTS=0 \
+-DLLVM_TARGETS_TO_BUILD='ARM;X86' \
+-DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
+$HOME/usbdisk/x86/github/llvm-mirror/llvm
+```
+
+
 ## Using LLDB
 
 ### disassemble

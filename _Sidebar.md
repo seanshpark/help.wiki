@@ -5,7 +5,7 @@
 * [ESP-8266](https://github.com/seanshpark/help/wiki/ESP8266-home)
 
 Development
-* [LLDB](https://github.com/seanshpark/help/wiki/LLDB)
+* [Clang+LLDB](https://github.com/seanshpark/help/wiki/LLDB)
 * [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
 * [MSBuild](https://github.com/seanshpark/help/wiki/MSBuild)

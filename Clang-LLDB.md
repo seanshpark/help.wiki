@@ -1,4 +1,4 @@
-## LLDB/Clang for CoreCLR
+## Clang+LLDB for CoreCLR
 
 Reference:
 * http://lldb.llvm.org/build.html#BuildingLldbOnLinux

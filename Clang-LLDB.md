@@ -294,22 +294,42 @@ cmake -G "Ninja" \
 
 #### Build in x86 (32bit) for native
 
+Get the source
 ```
-cd /home/maxwell/usbdisk/x86/llvm-build-36.x86
+# clone
+cd $NETCORE
+mkdir llvm; cd llvm
+git clone https://github.com/seanshpark/llvm.git
+cd llvm/tools
+git clone https://github.com/seanshpark/clang.git
+git clone https://github.com/seanshpark/lldb.git
+
+# checkout 3.8 branch
+cd $NETCORE/llvm/llvm
+git checkout release_38-arm7l
+cd tools/clang
+git checkout release_38
+cd ../lldb
+git checkout release_38-arm7l
+```
+
+Build
+```
+mkdir $NETCORE/llvm/build-38.x86
+cd $NETCORE/llvm/build-38.x86
 
 cmake  -G "Ninja" \
--DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.6 \
+-DCMAKE_INSTALL_PREFIX=/home/maxwell/bin/llvm-3.8 \
 -DLLVM_ENABLE_DOXYGEN=0 \
 -DLLVM_TARGETS_TO_BUILD="ARM;X86" \
 -DLLVM_ENABLE_TERMINFO=0 \
 -DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 \
 -DLLVM_INCLUDE_TESTS=0 \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
-/home/maxwell/usbdisk/x86/llvm-mirror.git
+$NETCORE/llvm/llvm
+
+copy bin/tblgen-clang to /home/maxwell/bin/llvm-3.8
 ```
-
-copy bin/tblgen-clang to /home/maxwell/bin/llvm-3.6
-
 
 #### Build in x86 (32bit) for ARM
 

@@ -11,7 +11,7 @@ Board
 * [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
 
 Measurements
-* [Disk performance]()
+* [Disk performance](https://github.com/seanshpark/help/blob/master/documents/disk.performance.md)
 
 Old things in documents
 * https://github.com/seanshpark/help/tree/master/documents

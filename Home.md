@@ -9,12 +9,9 @@ General
 
 Board
 * [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
-* [ESP8266](https://github.com/seanshpark/help/wiki/ESP8266-home)
-* [STM32F429i](https://github.com/seanshpark/help/wiki/STM32F429i-discovery-Help)
-
-Software
-* [mbed help](https://github.com/seanshpark/help/wiki/mbed-help)
-* [NuttX help](https://github.com/seanshpark/help/wiki/NuttX-help)
 
 Measurements
 * [Disk performance]()
+
+Old things in documents
+* https://github.com/seanshpark/help/tree/master/documents

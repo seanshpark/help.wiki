@@ -3,7 +3,7 @@ Let this be some help for my development environment,
 General
 * [Editing Tools Help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
-* [New Ubuntu]https://github.com/seanshpark/help/wiki/New-Ubuntu)
+* [New Ubuntu](https://github.com/seanshpark/help/wiki/New-Ubuntu)
 * [New Windows 10](https://github.com/seanshpark/help/wiki/New-Windows-10)
 
 ARM

@@ -2,7 +2,6 @@
 * [New Ubuntu](https://github.com/seanshpark/help/wiki/New-Ubuntu)
 * [GIT Help](https://github.com/seanshpark/help/wiki/GIT-help)
 * [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
-* [ESP-8266](https://github.com/seanshpark/help/wiki/ESP8266-home)
 
 Development
 * [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)

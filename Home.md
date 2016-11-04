@@ -1,12 +1,18 @@
-Let this be some help for my development environment,
+Help!
 
-General
-* [Editing Tools Help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
-* [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
 
-ARM
+Hobby
 * [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
+
+Development
+* [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
+* [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)
+* [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
+* [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
+* [Editing Tools](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
 * [arm-linux-gnueabi-](https://releases.linaro.org/components/toolchain/binaries/5.3-2016.02/arm-linux-gnueabihf/) cross compilers download
+* [MSBuild](https://github.com/seanshpark/help/wiki/MSBuild)
+* [JDK](https://github.com/seanshpark/help/wiki/JDK)
 
 Measurements
 * [Disk performance](https://github.com/seanshpark/help/blob/master/documents/disk.performance.md)
@@ -14,10 +20,4 @@ Measurements
 Old things in documents
 * https://github.com/seanshpark/help/tree/master/documents
 
-Development
-* [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)
-* [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
-* [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
-* [MSBuild](https://github.com/seanshpark/help/wiki/MSBuild)
-* [Editing Tools help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
-* [JDK](https://github.com/seanshpark/help/wiki/JDK)
+

@@ -3,8 +3,6 @@ Let this be some help for my development environment,
 General
 * [Editing Tools Help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
-* [New Ubuntu](https://github.com/seanshpark/help/wiki/New-Ubuntu)
-* [New Windows 10](https://github.com/seanshpark/help/wiki/New-Windows-10)
 
 ARM
 * [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
@@ -15,3 +13,11 @@ Measurements
 
 Old things in documents
 * https://github.com/seanshpark/help/tree/master/documents
+
+Development
+* [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)
+* [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
+* [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
+* [MSBuild](https://github.com/seanshpark/help/wiki/MSBuild)
+* [Editing Tools help](https://github.com/seanshpark/help/wiki/Editing-Tools-help)
+* [JDK](https://github.com/seanshpark/help/wiki/JDK)

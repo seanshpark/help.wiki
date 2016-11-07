@@ -67,6 +67,8 @@ Reference: https://social.technet.microsoft.com/Forums/en-US/3c0f59fe-a823-44ec-
 
 http://winaero.com/blog/how-to-move-page-file-in-windows-10-to-another-disk/
 
+SSD connected to USB doesn't seem to work like second HDD on desktop. Need to give minimum(400MB) to C and then large amount (1024M ~ 16384M) to D.
+
 #### Disable hiberfil.sys
 
 open admin command prompt

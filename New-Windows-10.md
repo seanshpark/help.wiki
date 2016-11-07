@@ -67,3 +67,15 @@ Reference: https://social.technet.microsoft.com/Forums/en-US/3c0f59fe-a823-44ec-
 
 http://winaero.com/blog/how-to-move-page-file-in-windows-10-to-another-disk/
 
+#### disable hiberfil.sys
+
+open admin command prompt
+```
+powercfg.exe /hibernate off
+```
+and on back again
+```
+powercfg.exe /hibernate on
+```
+
+Reference: https://support.microsoft.com/en-us/kb/920730

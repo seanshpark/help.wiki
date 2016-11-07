@@ -61,5 +61,9 @@ Reference: https://support.mozilla.org/en-US/questions/768867
    mklink /D "%USERPROFILE%\AppData\Local\Packages\Microsoft.MicrosoftEdge_8wekyb3d8bbwe\AC" "D:\temp.iecache\MsEdge"
    ```
 
-
 Reference: https://social.technet.microsoft.com/Forums/en-US/3c0f59fe-a823-44ec-8825-2ef71cf4a374/move-microsoft-edge-cache-to-another-folder-second-drive?forum=win10itprogeneral
+
+#### Windows System paging file to another drive
+
+http://winaero.com/blog/how-to-move-page-file-in-windows-10-to-another-disk/
+

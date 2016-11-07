@@ -73,7 +73,7 @@ open admin command prompt
 ```
 powercfg.exe /hibernate off
 ```
-and on back again
+and on back again you need to
 ```
 powercfg.exe /hibernate on
 ```
@@ -83,11 +83,11 @@ Reference: https://support.microsoft.com/en-us/kb/920730
 
 #### Move swapfile.sys
 
-First, disable swap.
+First, disable paging.
 
 Next, make a symbolic file by open admin command prompt and 
 ```
 mklink c:\swapfile.sys d:\swapfile.sys
 ```
 
-Then, enable swap again
+Then, enable paging again.

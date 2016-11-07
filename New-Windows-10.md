@@ -67,7 +67,7 @@ Reference: https://social.technet.microsoft.com/Forums/en-US/3c0f59fe-a823-44ec-
 
 http://winaero.com/blog/how-to-move-page-file-in-windows-10-to-another-disk/
 
-#### disable hiberfil.sys
+#### Disable hiberfil.sys
 
 open admin command prompt
 ```
@@ -79,3 +79,15 @@ powercfg.exe /hibernate on
 ```
 
 Reference: https://support.microsoft.com/en-us/kb/920730
+
+
+#### Move swapfile.sys
+
+First, disable swap.
+
+Next, make a symbolic file by open admin command prompt and 
+```
+mklink c:\swapfile.sys d:\swapfile.sys
+```
+
+Then, enable swap again

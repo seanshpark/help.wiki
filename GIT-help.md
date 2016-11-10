@@ -116,4 +116,9 @@ git config --local user.name "Firstname Lastname"
 git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
 ```
 
+and then
+```
+git lg
+```
+
 from : https://coderwall.com/p/euwpig/a-better-git-log

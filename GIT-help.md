@@ -109,3 +109,11 @@ git fetch origin --prune
 git config --local user.email "user@domain.com"
 git config --local user.name "Firstname Lastname"
 ```
+
+### better log
+
+```
+git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
+```
+
+from : https://coderwall.com/p/euwpig/a-better-git-log

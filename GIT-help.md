@@ -48,15 +48,13 @@ git push origin newname  # push new
 
 set remote url
 ```
-git remote set-url origin git@github.com:Samsung/iotjs.git
-git remote set-url origin git@github.com:seanshpark/iotjs.git
+git remote set-url origin https://github.com/seanshpark/coreclr.git
 ```
 
 add remote
 ```
-git remote add upstream git@github.com:Samsung/iotjs.git
-git remote add upstream git@github.com:Samsung/jerryscript.git
-git remote add seanshpark git@github.com:seanshpark/jerryscript.git
+git remote add upstream http://github.com/dotnet/coreclr.git
+git remote add upstream http://github.com/dotnet/corefx.git
 ```
 
 #### undo

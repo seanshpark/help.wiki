@@ -135,3 +135,5 @@ Password: <type your password>
 $ git push http://example.com/repo.git
 [your credentials are used automatically]
 ```
+
+from : https://git-scm.com/docs/git-credential-cache

@@ -93,3 +93,20 @@ mklink c:\swapfile.sys d:\swapfile.sys
 ```
 
 Then, enable paging again.
+
+## Advance
+
+### Pin program to all Virtual desktops
+
+* http://superuser.com/questions/950960/pin-applications-to-multiple-desktops-in-windows-10
+* with Windows 10 Anniversary
+```
+You can now pin a window so it’s available on every desktop. 
+To do this, launch Task View (button on the task bar) then
+right-click on the window you want to pin and choose 
+“Show this window on all desktops”. Try pinning Skype or
+Groove Music so they’re always at your fingertips.
+And if you have a multi-mon setup, you might enjoy
+the ability to have your email app on the second monitor
+no matter which desktop you switch to.
+```

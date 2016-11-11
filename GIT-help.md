@@ -122,3 +122,16 @@ git lg
 ```
 
 from : https://coderwall.com/p/euwpig/a-better-git-log
+
+### cache id and password
+
+```
+$ git config credential.helper 'cache --timeout=2592000'
+$ git push http://example.com/repo.git
+Username: <type your username>
+Password: <type your password>
+
+[work for 30 days]
+$ git push http://example.com/repo.git
+[your credentials are used automatically]
+```

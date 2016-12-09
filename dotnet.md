@@ -10,7 +10,7 @@ CoreCLR
 # build rootfs
 sudo ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./cross/build-rootfs.sh x86 xenial
 # build
-ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build.sh x86 debug cross clang3.8 skipnuget
+ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./build.sh x86 debug cross clang3.8 skipnuget
 ```
 
 CoreFX

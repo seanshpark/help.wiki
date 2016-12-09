@@ -1,3 +1,35 @@
+## dotnet for x86, ubuntu xenial
+
+Environment
+```
+export NETCORE=$HOME/netcore
+```
+
+CoreCLR
+```
+# build rootfs
+sudo ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./cross/build-rootfs.sh x86 xenial
+# build
+ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build.sh x86 debug cross clang3.8 skipnuget
+```
+
+CoreFX
+```
+# for host
+sudo apt-get install symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev
+# build host and managed dlls
+./build-native.sh -debug
+
+# re-use coreclr x86 roofs
+sudo chroot $NETCORE/rootfs/x86-xenial38 apt-get -y install \
+symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev
+chroot $NETCORE/rootfs/x86-xenial38 symlinks -cr /usr
+
+# build native
+ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 -- cross
+```
+
+
 ## dotnet for ARM with LLVM-3.8 on Ubuntu Mate 16.04 Xenial
 
 Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8

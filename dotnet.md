@@ -1,4 +1,4 @@
-## dotnet for x86, ubuntu xenial
+## dotnet for x86, ubuntu xenial, Work In Progress
 
 Environment
 ```
@@ -27,8 +27,10 @@ chroot $NETCORE/rootfs/x86-xenial38 symlinks -cr /usr
 
 # build native
 ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 -- cross
-```
 
+# build managed (using x64)
+./build-managed.sh -debug -verbose
+```
 
 ## dotnet for ARM with LLVM-3.8 on Ubuntu Mate 16.04 Xenial
 

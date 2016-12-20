@@ -32,7 +32,11 @@ dis(able) 1
 ena(ble) 1
 ```
 
-b *0xb247dc71 : add breakpoint at 0xb247dc71
+add breakpoint at some specific address
+
+```
+b *0xb247dc71 // add breakpoint at 0xb247dc71
+```
 
 ### step
 
@@ -43,5 +47,7 @@ b *0xb247dc71 : add breakpoint at 0xb247dc71
 
 ### dump
 
-* x/_n_i : dump _n_ instructions, disassemble
-* x/_n_x : dump _n_ hex values
+* `x/_n_i` : dump _n_ instructions, disassemble
+   * `x/20i`
+* `x/_n_x` : dump _n_ hex values
+   * `x/20x`

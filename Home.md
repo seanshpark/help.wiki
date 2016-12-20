@@ -7,6 +7,7 @@ Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
 * [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)
 * [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
+* [.NET CoreCLR Debugging](https://github.com/seanshpark/help/wiki/.NET-CoreCLR-Debugging)
 * [GDB](https://github.com/seanshpark/help/wiki/GDB)
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
 * [NuGet](https://github.com/seanshpark/help/wiki/NuGet)

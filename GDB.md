@@ -1,0 +1,47 @@
+# GDB frequent used commands
+
+## settings
+### show assembly code in c/c++
+
+```
+set disassemble-next-line on
+```
+
+### default settings ?
+
+put `set` inside `~/.gdbinit` file
+
+## commands
+
+### show register value 
+```
+info register
+```
+
+### breakpoint
+
+add
+```
+b umthunkstub.S:114
+b dllimportcallback.h:286
+```
+
+enable or disable with breakpoint number
+```
+dis(able) 1
+ena(ble) 1
+```
+
+b *0xb247dc71 : add breakpoint at 0xb247dc71
+
+### step
+
+* `s` : step in
+* `n` : next, step over
+* `ni` : next assembly instruction
+* `si` : step in assembly instruction, like `call`
+
+### dump
+
+* x/_n_i : dump _n_ instructions, disassemble
+* x/_n_x : dump _n_ hex values

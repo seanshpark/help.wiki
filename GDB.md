@@ -47,7 +47,7 @@ b *0xb247dc71 // add breakpoint at 0xb247dc71
 
 ### dump
 
-* x/_n_i : dump _n_ instructions, disassemble
+* x/ni : dump _n_ instructions, disassemble
    * `x/20i`
-* x/_n_x : dump _n_ hex values
+* x/nx : dump _n_ hex values
    * `x/20x`

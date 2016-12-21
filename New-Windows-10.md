@@ -110,3 +110,30 @@ And if you have a multi-mon setup, you might enjoy
 the ability to have your email app on the second monitor
 no matter which desktop you switch to.
 ```
+
+### Disable reboot after update
+
+* http://tunecomp.net/disable-automatic-reboot-after-updates-installation-in-windows-10/
+
+How to disable off automatic reboot using the Task Scheduler
+
+1. Launch the Task Scheduler.
+2. Go to Task Scheduler `Library/Microsoft/Windows/Update Orchestrator`
+3. Right-click on the task named `Reboot`
+4. Select `Disable`
+
+How to disable automatic restart for installation of updates using the Group Policy
+
+1. Run `gpedit.msc`
+2. Go to Computer `Configuration/Administrative Templates/Windows Components/Windows Update`.
+3. Double-click on `No auto restart with loggedon users for scheduled automatic updates installations` 
+4. Select `Enabled` and click `OK`
+
+How to disable auto matic reboot after the installation of updates using the Registry editor
+
+1. Launch the registry editor:
+2. Go to HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate\AU
+3. If you don’t have the AU key, create it in the WindowsUpdate. 
+4. Create a new `DWORD-32` value.
+5. Name it NoAutoRebootWithLoggedOnUsers.
+6. Double-click it, type `1` and click `OK`

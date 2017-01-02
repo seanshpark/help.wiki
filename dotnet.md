@@ -13,6 +13,14 @@ sudo ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./cross/build-rootfs.sh x86 xenial
 ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./build.sh x86 debug cross clang3.8 skipnuget
 ```
 
+CoreCLR for testing
+```
+# build in windows 10 host
+cd netcore\coreclr
+build-test.cmd -rebuild -priority=2
+```
+
+
 CoreFX
 ```
 # for host
@@ -31,14 +39,6 @@ ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 
 # build managed (using x64)
 ./build-managed.sh -debug -verbose
 ```
-
-CoreFX for testing CoreCLR
-```
-# build in windows 10 host
-cd netcore\coreclr
-build-test.cmd -rebuild -priority=2
-```
-
 
 
 ## dotnet for ARM with LLVM-3.8 on Ubuntu Mate 16.04 Xenial

@@ -32,6 +32,15 @@ ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 
 ./build-managed.sh -debug -verbose
 ```
 
+CoreFX for testing CoreCLR
+```
+# build in windows 10 host
+cd netcore\coreclr
+build-test.cmd -rebuild -priority=2
+```
+
+
+
 ## dotnet for ARM with LLVM-3.8 on Ubuntu Mate 16.04 Xenial
 
 Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8

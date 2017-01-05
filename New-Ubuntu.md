@@ -149,3 +149,17 @@ nslookup
 Running in my Linux... and makes my HDD busy...
 * updatedb - update a database for mlocate 
 * locate - find files by name
+
+# Server in text mode
+
+To change text console size... open `/etc/default/grub` and
+
+```
+GRUB_CMDLINE_LINUX_DEFAULT="text"  
+GRUB_CMDLINE_LINUX="text"  
+```
+and then run `update-grub` and reboot
+```
+sudo update-grub
+sudo reboot
+```

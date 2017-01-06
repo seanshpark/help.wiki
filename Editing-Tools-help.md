@@ -1,3 +1,9 @@
+## Visual Studio Code
+
+Now my main editing tool in Linux...
+
+https://code.visualstudio.com/
+
 ## Sublime Text 2
 
 ### Show trailing spaces as RED background

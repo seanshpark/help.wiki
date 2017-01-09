@@ -47,7 +47,7 @@ Control Panel > Advanced System > Environment
 
 Reference: https://support.mozilla.org/en-US/questions/768867
 
-#### Edge, Change cache folder
+#### Edge, Change cache folder : Does not work anymore, security reason.
 
 1. Copy current cache content
 

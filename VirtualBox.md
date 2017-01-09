@@ -14,3 +14,11 @@ If you want to connect, through SSH, use "port forwarding"
    * Guest IP: 10.0.2.15 (IP of the guest system)
    * Guest Port: service port you want to forward
 7. OK
+
+### Testing
+
+Connect from another machine
+
+```
+ssh -p 7070 user@virtualboxhost
+```

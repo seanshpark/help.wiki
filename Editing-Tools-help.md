@@ -4,6 +4,18 @@ Now my main editing tool in Linux...
 
 https://code.visualstudio.com/
 
+#### Installing plugins behind proxy firewall
+
+Open user settings and add...
+```
+{
+    "http.proxyStrictSSL": false,
+    "http.proxy":"http://proxyserver:port/",
+    "https.proxy":"http://proxyserver:port/"
+}
+```
+Related issue: https://github.com/Microsoft/vscode/issues/155
+
 ## Sublime Text 2
 
 ### Show trailing spaces as RED background

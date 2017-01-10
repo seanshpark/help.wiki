@@ -1,4 +1,12 @@
-### Setup
+## Setup with Ubuntu Mate 16.04 LTS (https://ubuntu-mate.org/raspberry-pi/)
+
+### Packages
+
+```
+sudo apt-get install vim dnsutils build-essential nfs-common libunwind8-dev
+```
+
+### DNS
 
 Need to set DNS nameserver IP at `/etc/resolv.conf` file if DHCP is updating to a wrong server
 
@@ -8,12 +16,24 @@ nameserver (more server)
 nameserver 8.8.8.8
 ```
 
-packages...
+### Partion with Swap...
+
 ```
-sudo apt-get install vim dnsutils build-essential nfs-common libunwind8-dev
+Command (m for help): p
+Disk /dev/mmcblk0: 29.7 GiB, 31914983424 bytes, 62333952 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0x580a66ff
+
+Device         Boot    Start      End  Sectors  Size Id Type
+/dev/mmcblk0p1 *        2048   133119   131072   64M  c W95 FAT32 (LBA)
+/dev/mmcblk0p2        133120 54132735 53999616 25.8G 83 Linux
+/dev/mmcblk0p4      54132736 62333951  8201216  3.9G 82 Linux swap / Solaris
 ```
 
-* `dnsutils` is missing for raspbian `jessie` 2015-11 version
+## Information
 
 ### Useful Links
 
@@ -25,11 +45,6 @@ sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq
 sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_min_freq
 sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_cur_freq
 ```
-
-### GCC-4.8
-
-Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/) to install GCC-4.8 from jessie.
-
 
 ### Remote debug with gdb
 
@@ -117,3 +132,13 @@ D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.9.exe -Wall -O3 %sources% -o %
 ### DNS update fix
 
 http://askubuntu.com/questions/690511/how-to-change-dns-in-ubuntu-15-10
+
+## For Raspbian
+
+### GCC-4.8
+
+Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2014/02/28/gcc-4-8-on-raspberry-pi-wheezy/) to install GCC-4.8 from jessie.
+
+### Packages
+
+* `dnsutils` is missing for raspbian `jessie` 2015-11 version

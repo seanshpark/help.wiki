@@ -34,6 +34,13 @@ Device         Boot    Start      End  Sectors  Size Id Type
 /dev/mmcblk0p4      54132736 62333951  8201216  3.9G 82 Linux swap / Solaris
 ```
 
+## Mount USB memory stick 
+
+/etc/fstab
+```
+/dev/sdb1    /home/maxwell/usbmem    ext4    defaults    0    1
+```
+
 ## Information
 
 ### Useful Links

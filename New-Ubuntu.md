@@ -12,7 +12,8 @@ sudo apt-get install ssh vim samba git build-essential
 ## Samba
 
 ```
-sudo smbpasswd –a maxwell
+sudo smbpasswd -a maxwell
+# don't copy aboce line. "-" is not what you are looking at.
 sudo vi /etc/samba/smb.conf
 ```
 

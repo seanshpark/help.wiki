@@ -38,7 +38,7 @@ Device         Boot    Start      End  Sectors  Size Id Type
 
 /etc/fstab
 ```
-/dev/sdb1    /home/maxwell/usbmem    ext4    defaults    0    1
+/dev/sda1    /home/maxwell/usbmem    ext4    defaults    0    1
 ```
 
 ## Information

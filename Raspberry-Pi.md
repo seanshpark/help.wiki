@@ -54,7 +54,7 @@ RPi should be also connected to network with IP address
 #### run gdb server in RPi
 
 ```
-gdbserver :1234 iotjs
+gdbserver :1234 someprogram
 ```
 where 1234 is listening port
 

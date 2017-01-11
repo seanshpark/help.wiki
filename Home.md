@@ -2,6 +2,7 @@
 
 Hobby
 * [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
+* [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
 
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)

@@ -135,6 +135,7 @@ CoreCLR
 CoreFX
 ```
 ./src/Native/build-native.sh arm clang3.8
+./build.sh arm skipgenerateversion skipmscorlib clang3.8
 ```
 
 ***

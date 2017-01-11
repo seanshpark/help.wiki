@@ -124,6 +124,19 @@ cd $NETCORE/dotnet-overlay
 where `ConsoleApp1.dll` is a sample .NET Core hello world application
 
 
+## CoreCLR/CoreFX native build inside RPi3
+
+CoreCLR
+
+```
+./build.sh clang3.8 skipnuget skiptests
+```
+
+CoreFX
+```
+./src/Native/build-native.sh arm clang3.8
+```
+
 ***
 
 # OLD

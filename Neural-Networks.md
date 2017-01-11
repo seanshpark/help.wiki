@@ -5,3 +5,4 @@
 ## Tutorials
 
 * http://code-spot.co.za/2009/10/08/15-steps-to-implemented-a-neural-net/
+* https://takinginitiative.wordpress.com/2008/04/23/basic-neural-network-tutorial-c-implementation-and-source-code/

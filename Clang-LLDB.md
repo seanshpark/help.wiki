@@ -36,16 +36,16 @@ sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y upgrade
 
 ### 1) get the source
 ```
-cd $HOME/usbdisk/sean64/github/llvm-mirror
-git clone https://github.com/llvm-mirror/llvm.git
+cd $HOME/usbdisk/github/llvm
+git clone https://github.com/llvm/llvm.git
 cd llvm/tools
-git clone https://github.com/llvm-mirror/clang.git
-git clone https://github.com/llvm-mirror/lldb.git
+git clone https://github.com/llvm/clang.git
+git clone https://github.com/llvm/lldb.git
 ```
 
 ### 2) checkout 3.8 branch
 ```
-cd $HOME/usbdisk/sean64/github/llvm-mirror/llvm
+cd $HOME/usbdisk/github/llvm-mirror/llvm
 git checkout release_38
 cd tools/clang
 git checkout release_38

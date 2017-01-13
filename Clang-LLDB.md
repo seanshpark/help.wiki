@@ -36,17 +36,18 @@ sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y upgrade
 
 ### 1) get the source
 ```
-cd $HOME/usbdisk/github/llvm
-git clone https://github.com/llvm/llvm.git
+cd $HOME/v/src/llvm
+git clone git@github.com:seanshpark/llvm.git
 cd llvm/tools
-git clone https://github.com/llvm/clang.git
-git clone https://github.com/llvm/lldb.git
+git clone git@github.com:seanshpark/clang.git
+git clone git@github.com:seanshpark/lldb.git
 ```
 
 ### 2) checkout 3.8 branch
 ```
-cd $HOME/usbdisk/github/llvm-mirror/llvm
-git checkout release_38
+cd $HOME/v/src/llvm/llvm
+git checkout origin/release_38
+git checkout -b release_38
 cd tools/clang
 git checkout release_38
 cd ../lldb
@@ -56,18 +57,18 @@ git checkout release_38
 ### 3) build for x86_64 and install; needed to cross build for arm
 ```
 # create build folder
-mkdir $HOME/usbdisk/sean64/bin/llvm-3.8
-cd $HOME/usbdisk/sean64/bin/llvm-3.8
+mkdir -p $HOME/v/build/llvm-3.8
+cd $HOME/v/build/llvm-3.8
 
 # configure
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
--DCMAKE_INSTALL_PREFIX=$HOME/usbdisk/sean64/bin/llvm-3.8 \
+-DCMAKE_INSTALL_PREFIX=$HOME/bin/llvm-3.8 \
 -DLLVM_ENABLE_DOXYGEN=0 -DLLVM_ENABLE_TERMINFO=0 \
 -DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 -DLLVM_INCLUDE_TESTS=0 \
 -DLLVM_TARGETS_TO_BUILD='ARM;X86;AArch64' \
 -DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
-$HOME/usbdisk/sean64/github/llvm-mirror/llvm
+$HOME/v/src/llvm
 
 # build
 cmake --build .
@@ -78,13 +79,12 @@ cmake --build . --target install
 
 #### 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
 ```
-cp -v ./bin/clang-tblgen $HOME/usbdisk/sean64/bin/llvm-3.8/bin/.
+cp -v ./bin/clang-tblgen $HOME/bin/llvm-3.8/bin/.
 ```
 
 #### 3-2) make a symbolic link
 ```
 cd ~/bin
-ln -s $HOME/usbdisk/sean64/bin/llvm-3.8 llvm-3.8
 ln -s llvm-3.8 llvm
 
 ```
@@ -99,15 +99,15 @@ export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
 ### 4) cross build for arm-linux (RPi2, ubuntu 16.04, xenial)
 ```
 # change into build for arm
-mkdir $HOME/usbdisk/sean64/bin/llvm-3.8.arm.xenial
-cd $HOME/usbdisk/sean64/bin/llvm-3.8.arm.xenial
+mkdir -p $HOME/v/build/llvm-3.8.arm.xenial
+cd $HOME/v/build/llvm-3.8.arm.xenial
 
 # configure
-export ROOTFS_ARM=$HOME/usbdisk/arm-rootfs-xenial
+export ROOTFS_ARM=$HOME/v/roofs-arm-xenial
 
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
--DCMAKE_INSTALL_PREFIX=$HOME/usbdisk/rpi2.xenial/bin/llvm-3.8 \
+-DCMAKE_INSTALL_PREFIX=$HOME/v/bin/llvm-3.8-arm \
 -DCMAKE_CROSSCOMPILING=1 \
 -DCMAKE_LIBRARY_ARCHITECTURE=arm-linux-gnueabihf \
 -DCMAKE_C_COMPILER=arm-linux-gnueabihf-gcc \
@@ -126,7 +126,7 @@ cmake -G "Ninja" \
 -DLIBXML2_INCLUDE_DIR="$ROOTFS_ARM/usr/include/libxml2" \
 -DPYTHON_INCLUDE_DIR="$ROOTFS_ARM/usr/include/python2.7" \
 -DPYTHON_LIBRARY="$ROOTFS_ARM/usr/lib/python2.7/config-arm-linux-gnueabihf/libpython2.7.so" \
-$HOME/usbdisk/sean64/github/llvm-mirror/llvm
+$HOME/v/llvm/llvm
 
 # build
 cmake --build .

@@ -8,15 +8,15 @@ Reference:
 ```
 # prepare arm-linux rootfs, in coreclr folder
 cd (coreclr folder)
-sudo ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial/ ./cross/build-rootfs.sh arm xenial
+sudo ROOTFS_DIR=$HOME/v/rootfs/arm-xenial/ ./cross/build-rootfs.sh arm xenial
 
 # additional dlls
-sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y install lzma-dev liblzma5 \
+sudo chroot $HOME/v/rootfs/arm-xenial/ apt-get -y install lzma-dev liblzma5 \
      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev \
      libxml2-dev python-dev
 
 # fix lib files sym link (for corefx)
-cd $HOME/usbdisk/arm-rootfs-xenial/usr/lib/arm-linux-gnueabihf
+cd $HOME/v/rootfs/arm-xenial/usr/lib/arm-linux-gnueabihf
 
 sudo mv libcom_err.so libcom_err.so.x
 sudo mv libcrypto.so libcrypto.so.x
@@ -31,7 +31,7 @@ sudo ln -s ../../../lib/arm-linux-gnueabihf/libssl.so.1.0.0 libssl.so
 sudo ln -s ../../../lib/arm-linux-gnueabihf/libexpat.so.1.6.0 libexpat.so
 
 # upgrade to latest packages
-sudo chroot $HOME/usbdisk/arm-rootfs-xenial/ apt-get -y upgrade
+sudo chroot $HOME/v/rootfs/arm-xenial/ apt-get -y upgrade
 ```
 
 ### 1) get the source

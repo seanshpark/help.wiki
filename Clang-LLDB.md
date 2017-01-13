@@ -15,7 +15,7 @@ sudo chroot $HOME/v/rootfs/arm-xenial/ apt-get -y install lzma-dev liblzma5 \
      zlib1g-dev zlib1g openssl libssl-dev libcurl4-openssl-dev libkrb5-dev \
      libxml2-dev python-dev
 
-# fix lib files sym link (for corefx)
+# fix lib files sym link (for corefx): do need to do this. just leaving here for historical reason.
 cd $HOME/v/rootfs/arm-xenial/usr/lib/arm-linux-gnueabihf
 
 sudo mv libcom_err.so libcom_err.so.x

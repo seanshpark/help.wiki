@@ -24,6 +24,6 @@ Measurements
 Old things in documents
 * https://github.com/seanshpark/help/tree/master/documents
 
-Old documents
+Old documents for history
 * [Clang LLDB old](https://github.com/seanshpark/help/wiki/Clang-LLDB-old)
 

@@ -103,7 +103,7 @@ mkdir -p $HOME/v/build/llvm-3.8.arm.xenial
 cd $HOME/v/build/llvm-3.8.arm.xenial
 
 # configure
-export ROOTFS_ARM=$HOME/v/roofs-arm-xenial
+export ROOTFS_ARM=$HOME/v/rootfs/arm-xenial
 
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
@@ -126,7 +126,7 @@ cmake -G "Ninja" \
 -DLIBXML2_INCLUDE_DIR="$ROOTFS_ARM/usr/include/libxml2" \
 -DPYTHON_INCLUDE_DIR="$ROOTFS_ARM/usr/include/python2.7" \
 -DPYTHON_LIBRARY="$ROOTFS_ARM/usr/lib/python2.7/config-arm-linux-gnueabihf/libpython2.7.so" \
-$HOME/v/llvm/llvm
+$HOME/v/src/llvm
 
 # build
 cmake --build .

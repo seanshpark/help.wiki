@@ -51,3 +51,18 @@ b *0xb247dc71 // add breakpoint at 0xb247dc71
    * `x/20i`
 * x/nx : dump _n_ hex values
    * `x/20x`
+
+
+### multiple commands in one line
+
+Use user defined function with multiple commands, like macro recording
+```
+(gdb) define fn
+> c
+> info register esp
+> end
+(gdb)
+```
+to use, just type the name 
+(gdb) fn
+```

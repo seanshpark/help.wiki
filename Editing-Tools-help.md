@@ -16,6 +16,23 @@ Open user settings and add...
 ```
 Related issue: https://github.com/Microsoft/vscode/issues/155
 
+#### disable dropdowns
+
+```
+// Enables parameter hints
+"editor.parameterHints": false,
+
+// Controls if suggestions should automatically show up when typing trigger characters
+"editor.suggestOnTriggerCharacters": false,
+
+// Controls if quick suggestions should show up or not while typing
+"editor.quickSuggestions": false,
+
+// Enable word based suggestions.
+"editor.wordBasedSuggestions": false
+```
+
+
 ## Sublime Text 2
 
 ### Show trailing spaces as RED background

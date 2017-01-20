@@ -37,3 +37,11 @@ Eclipse is a fine tool for remote debugging in Linux when your are experienced w
 13) In Debugger, Add to "Shared Libraries"
 
 14) In Source, Add "Source Lookup Path"
+
+
+## Debugging .NET Core, corerun
+
+* Seems to fail while loading some managed DLL
+   * Need to change execution folder
+   * you can add `cd (somefolder)` in `.bashrc` file need to find a way to set in eclipse
+   * login shell has `-c {0}` but what is this {0} ?

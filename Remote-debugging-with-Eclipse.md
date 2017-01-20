@@ -26,7 +26,7 @@ Eclipse is a fine tool for remote debugging in Linux when your are experienced w
 
 10) Empty "Commands to execute..."
 
-11) Uncheck "Skip download to target path"
+11) Check "Skip download to target path"
 
 12) In Arguments path,
 

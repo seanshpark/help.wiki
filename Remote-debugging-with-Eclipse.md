@@ -18,7 +18,7 @@ Eclipse is a fine tool for remote debugging in Linux when your are experienced w
 
 7-1) Set "Host" and "User" values
 
-7-2) Set password
+7-2) Set RSA or password
 
 8) Click Properties > set remote workplace location to your remote exectution path
 

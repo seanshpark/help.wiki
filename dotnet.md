@@ -28,22 +28,22 @@ sudo apt-get install symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl
 # build host and managed dlls
 ./build-native.sh -debug
 
-# re-use coreclr x86 roofs
-sudo chroot $NETCORE/rootfs/x86-xenial38 apt-get -y install \
+# Re-Use CoreCLR x86 rootfs also for CoreFX
+sudo chroot $HOME/v/rootfs/x86-xenial38 apt-get -y install \
 symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev
-chroot $NETCORE/rootfs/x86-xenial38 symlinks -cr /usr
+chroot $HOME/v/rootfs/x86-xenial38 symlinks -cr /usr
 
 # build native
 ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 -- cross
 
-# build managed (using x64)
+# build managed (using linux-x64)
 ./build-managed.sh -debug -verbose
 ```
 
 
 ## dotnet for ARM with LLVM-3.8 on ARM Ubuntu Mate 16.04 Xenial
 
-Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8
+(Follow https://github.com/seanshpark/help/wiki/LLDB to prepare LLVM-3.8)
 
 ### Environment
 ```
@@ -55,7 +55,7 @@ export NETCORE=$HOME/v/netcore
 Same as it from above LLDB link
 ```
 cd $NETCORE/coreclr
-sudo ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 ./cross/build-rootfs.sh arm xenial
+sudo ROOTFS_DIR=$HOME/v/rootfs/arm-xenial ./cross/build-rootfs.sh arm xenial
 ```
 
 ### NET Core build scripts
@@ -70,7 +70,7 @@ git clone git@github.com:seanshpark/netcore_bin.git
 cd $NETCORE
 
 BASE_PATH=$NETCORE \
-ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 LLVM_ARM_HOME=$HOME/v/bin/llvm-3.8-arm \
+ROOTFS_DIR=$HOME/v/rootfs/arm-xenial LLVM_ARM_HOME=$HOME/v/bin/llvm-3.8-arm \
 ./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx \
 --skip-build-tests --enable-jit-debug  
 ```
@@ -78,7 +78,8 @@ ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 LLVM_ARM_HOME=$HOME/v/bin/llvm-3.8-arm \
 #### CoreCLR build with default build.sh
 ```
 cd coreclr
-ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 ./build.sh arm debug cross skiptests skipnuget
+ROOTFS_DIR=$HOME/v/rootfs/arm-xenial ./build.sh arm debug cross skipnuget
+# or with skiptests if want to also skip building tests
 ```
 
 ### NET Core Overlay
@@ -107,7 +108,7 @@ BASE_PATH=$NETCORE \
 ### NFS mount in RPi2/3
 
 ```
-sudo mount ubuntuhost:$HOME/usbdisk $HOME/usbdisk
+sudo mount ubuntuhost:/maxwell/v $HOME/v
 ```
 where `ubuntuhost` is Ubuntu 16.04 x86-64 build host
 

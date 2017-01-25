@@ -41,15 +41,13 @@ ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 
 ```
 
 
-## dotnet for ARM with LLVM-3.8 on Ubuntu Mate 16.04 Xenial
+## dotnet for ARM with LLVM-3.8 on ARM Ubuntu Mate 16.04 Xenial
 
 Follow https://github.com/seanshpark/help/wiki/LLDB#lldbclang-for-coreclr to prepare LLVM-3.8
 
 ### Environment
 ```
-export NETCORE=$HOME/usbdisk/sean64/netcore
-export NETCORE_ROOTFS_DIR=$HOME/usbdisk/arm-rootfs-xenial
-export NETCORE_LLVM_38=$HOME/usbdisk/rpi2.xenial/bin/llvm-3.8
+export NETCORE=$HOME/v/netcore
 ```
 
 ### Prepare ARM root fs
@@ -77,10 +75,8 @@ clean debug coreclr corefx \
 
 #### CoreCLR build
 ```
-#!/bin/bash
 cd coreclr
-ROOTFS_DIR=$NETCORE_ROOTFS_DIR \
-./build.sh arm debug cross skiptests skipnuget
+ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 ./build.sh arm debug cross skiptests skipnuget
 ```
 
 ### NET Core Overlay
@@ -92,12 +88,12 @@ BASE_PATH=$NETCORE \
 --coreFxNativeBinDir=corefx/bin/Linux.arm.Debug
 ```
 
-### export `usbdisk` to RPi2/3
+### export `v` to RPi2/3
 
 `/etc/exports`
 
 ```
-/home/maxwell/usbdisk      192.168.1.0/255.255.255.0(rw,sync,no_subtree_check,no_root_squash)
+/home/maxwell/v 192.168.1.0/255.255.255.0(rw,sync,no_subtree_check,no_root_squash)
 ```
 
 ## Prepare RPi2/3 Ubuntu Mate 16.04

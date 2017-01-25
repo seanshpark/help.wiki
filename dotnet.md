@@ -53,6 +53,10 @@ export NETCORE=$HOME/v/netcore
 ### Prepare ARM root fs
 
 Same as it from above LLDB link
+```
+cd $NETCORE/coreclr
+sudo ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 ./cross/build-rootfs.sh arm xenial
+```
 
 ### NET Core build scripts
 ```
@@ -60,20 +64,18 @@ cd $NETCORE
 git clone git@github.com:seanshpark/netcore_bin.git
 ```
 
-### CoreCLR / CoreFX for ARM with LLVM-3.8
+### CoreCLR / CoreFX for ARM with netcore_bin
 
 ```
 cd $NETCORE
 
 BASE_PATH=$NETCORE \
-ROOTFS_DIR=$NETCORE_ROOTFS_DIR \
-LLVM_ARM_HOME=$NETCORE_LLVM_38 \
-./netcore_bin/dotnet-build-arm.sh \
-clean debug coreclr corefx \
+ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 LLVM_ARM_HOME=$HOME/v/bin/llvm-3.8-arm \
+./netcore_bin/dotnet-build-arm.sh clean debug coreclr corefx \
 --skip-build-tests --enable-jit-debug  
 ```
 
-#### CoreCLR build
+#### CoreCLR build with default build.sh
 ```
 cd coreclr
 ROOTFS_DIR=$HOME/v/rootfs/arm-xenial38 ./build.sh arm debug cross skiptests skipnuget

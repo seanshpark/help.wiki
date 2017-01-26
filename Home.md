@@ -30,3 +30,5 @@ Old things in documents
 Old documents for history
 * [Clang LLDB old](https://github.com/seanshpark/help/wiki/Clang-LLDB-old)
 
+Hot documents
+* https://monoinfinito.wordpress.com/series/exception-handling-in-c/

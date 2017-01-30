@@ -1,11 +1,11 @@
 ## dotnet for x86, ubuntu xenial, Work In Progress
 
-Environment
+#### Environment
 ```
 export NETCORE=$HOME/netcore
 ```
 
-CoreCLR
+#### CoreCLR
 ```
 # build rootfs
 sudo ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./cross/build-rootfs.sh x86 xenial
@@ -13,15 +13,18 @@ sudo ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./cross/build-rootfs.sh x86 xenial
 ROOTFS_DIR=$NETCORE/rootfs/x86-xenial ./build.sh x86 debug cross clang3.8 skipnuget
 ```
 
-CoreCLR for testing
+#### CoreCLR for testing
 ```
 # build in windows 10 host
 cd netcore\coreclr
 build-test.cmd -rebuild -priority=2
 ```
+* Zip `corclr/bin/tests/Windows_NT.x64.Debug` into `Windows_NT.x64.Debug.zip`
+* Copy to $NETCORE and extract Zip
+* There should be `$NETCORE/Windows_NT.x64.Debug` folder
 
 
-CoreFX
+#### CoreFX
 ```
 # for host
 sudo apt-get install symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev

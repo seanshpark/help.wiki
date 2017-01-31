@@ -2,6 +2,18 @@
 
 `/etc/network/interfaces`
 
+example
+```
+auto enp0s5
+iface enp0s5 inet static
+	address 1.2.3.4
+	netmask 255.255.255.0
+	network 1.2.3.0
+	broadcast 1.2.3.255
+	gateway 1.2.3.1
+	dns-nameservers 1.1.1.1 2.2.2.2
+```
+
 ## Initial programs
 
 ```

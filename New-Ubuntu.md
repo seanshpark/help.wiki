@@ -13,7 +13,7 @@ sudo apt-get install ssh vim samba git build-essential
 
 ```
 sudo smbpasswd -a maxwell
-# don't copy aboce line. "-" is not what you are looking at.
+# don't copy above line. "-" is not what you are looking at.
 sudo vi /etc/samba/smb.conf
 ```
 

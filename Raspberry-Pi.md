@@ -17,7 +17,7 @@ nameserver (more server)
 nameserver 8.8.8.8
 ```
 
-### Partion with Swap...
+### Partition with Swap...
 
 ```
 Command (m for help): p

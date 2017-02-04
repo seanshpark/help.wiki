@@ -53,6 +53,15 @@ sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq
 sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_min_freq
 sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_cur_freq
 ```
+### Running Status
+
+Temperature
+```
+/opt/vc/bin/vcgencmd measure_temp
+```
+* http://www.elinux.org/RPI_vcgencmd_usage
+* `vcgencmd get_config int`
+
 
 ### Remote debug with gdb
 

@@ -163,6 +163,10 @@ Running in my Linux... and makes my HDD busy...
 * updatedb - update a database for mlocate 
 * locate - find files by name
 
+## CUPS printer server 
+
+Refer http://blog.pi3g.com/2013/08/using-the-raspberry-pi-as-cups-print-server-for-windows-and-apple-mac-airprint/
+
 # Server in text mode
 
 To change text console size... open `/etc/default/grub` and

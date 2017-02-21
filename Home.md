@@ -11,6 +11,7 @@ Development
 * [.NET CoreCLR Debugging](https://github.com/seanshpark/help/wiki/.NET-CoreCLR-Debugging)
 * [GDB](https://github.com/seanshpark/help/wiki/GDB)
 * [Graphics](https://github.com/seanshpark/help/wiki/Graphics)
+* [Remote DBG w/Eclipse](https://github.com/seanshpark/help/wiki/Remote-debugging-with-Eclipse)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

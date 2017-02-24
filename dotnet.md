@@ -9,7 +9,7 @@ export ROOTFS_X86=$HOME/v/rootfs/x86-xenial
 #### CoreCLR
 ```
 # build rootfs
-sudo ROOTFS_DIR=$ROOTFS_X86 ./cross/build-rootfs.sh x86 xenial
+sudo ROOTFS_DIR=$ROOTFS_X86 ./cross/build-rootfs.sh x86 xenial lldb3.8
 # build
 ROOTFS_DIR=$ROOTFS_X86 ./build.sh x86 debug cross clang3.8 skipnuget
 ```

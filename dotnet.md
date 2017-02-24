@@ -2,7 +2,7 @@
 
 #### Environment
 ```
-export NETCORE=$HOME/netcore
+export NETCORE=$HOME/v/netcore
 export ROOTFS_X86=$HOME/v/rootfs/x86-xenial
 ```
 

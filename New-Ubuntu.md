@@ -170,7 +170,15 @@ Refer http://blog.pi3g.com/2013/08/using-the-raspberry-pi-as-cups-print-server-f
 ## Remove old kernel packages
 
 - http://www.pontikis.net/blog/remove-old-kernels-debian-ubuntu
-
+```
+dpkg --list | grep linux-image
+sudo apt-get --purge remove linux-image-4.4.0-2*
+...
+sudo apt-get --purge remove linux-image-extra-4.4.0-2*
+...
+sudo update-grub2
+sudo systemctl reboot
+```
 
 # Server in text mode
 

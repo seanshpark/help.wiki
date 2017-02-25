@@ -180,3 +180,7 @@ and then run `update-grub` and reboot
 sudo update-grub
 sudo reboot
 ```
+
+## Remove old kernel packages
+
+- http://www.pontikis.net/blog/remove-old-kernels-debian-ubuntu

@@ -167,6 +167,11 @@ Running in my Linux... and makes my HDD busy...
 
 Refer http://blog.pi3g.com/2013/08/using-the-raspberry-pi-as-cups-print-server-for-windows-and-apple-mac-airprint/
 
+## Remove old kernel packages
+
+- http://www.pontikis.net/blog/remove-old-kernels-debian-ubuntu
+
+
 # Server in text mode
 
 To change text console size... open `/etc/default/grub` and
@@ -181,6 +186,3 @@ sudo update-grub
 sudo reboot
 ```
 
-## Remove old kernel packages
-
-- http://www.pontikis.net/blog/remove-old-kernels-debian-ubuntu

@@ -21,7 +21,7 @@ sudo apt-get update
 sudo apt-get install ssh vim samba git build-essential
 ```
 
-## New storage disl
+## New storage disk
 
 ```
 # partition
@@ -143,7 +143,7 @@ sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 sudo dpkg --configure -a
 ```
 
-## annoying thigs
+## annoying things
 
 Storage is keep doing things...
 ```

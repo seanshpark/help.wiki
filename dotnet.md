@@ -6,6 +6,12 @@ export NETCORE=$HOME/v/netcore
 export ROOTFS_X86=$HOME/v/rootfs/x86-xenial
 ```
 
+#### Packages
+
+```
+sudo apt-get install lib32stdc++6
+```
+
 #### CoreCLR
 ```
 # build rootfs

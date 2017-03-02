@@ -21,6 +21,19 @@ sudo apt-get update
 sudo apt-get install ssh vim samba git build-essential
 ```
 
+## New storage disl
+
+```
+# partition
+sudo fdisk /dev/sdb
+
+# format
+sudo mkfs.ext4 /dev/sdb1
+
+# /etc/fstab for mount
+/dev/sdb1 /home/maxwell/u ext4 defaults 0 1
+```
+
 ## Samba
 
 ```

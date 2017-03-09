@@ -193,6 +193,26 @@ sudo update-grub2
 sudo systemctl reboot
 ```
 
+## Remove programs eating up memory
+
+```
+sudo apt-get remove gnome-software
+sudo apt-get purge gnome-software
+
+# can remove in 16.04
+sudo apt-get remove evolution-data-server
+```
+
+```
+# desktop logged on but no app running and ssh connected
+$ free
+              total        used        free      shared  buff/cache   available
+Mem:        4037772      361320     3157348       11612      519104     3404660
+Swap:       4192252           0     4192252
+
+```
+
+
 # Server in text mode
 
 To change text console size... open `/etc/default/grub` and

@@ -212,6 +212,10 @@ Swap:       4192252           0     4192252
 
 ```
 
+For Raspberry Pi 2 running Ubuntu 16.04
+```
+sudo apt-get remove snapd
+```
 
 # Server in text mode
 

@@ -11,7 +11,7 @@ iface enp0s5 inet static
 	network 1.2.3.0
 	broadcast 1.2.3.255
 	gateway 1.2.3.1
-	dns-nameservers 1.1.1.1 2.2.2.2
+	dns-nameservers 164.124.101.2 8.8.8.8
 ```
 
 ## Initial programs

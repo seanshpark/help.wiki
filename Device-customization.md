@@ -6,6 +6,11 @@ First...
 
 ### Custom DPI
 
+cd to adb
+```
+cd C:\Program Files (x86)\Android\android-sdk\platform-tools
+```
+
 Get current
 ```
 (in command prompt)

@@ -21,6 +21,9 @@ TabS2 is `320` for 8"
 - Keyboard layout is broken
 - Camera won't work. It stops.
 
+단기Tab is `160`
+- default: 800 x 1280, density 160 (188x189) dpi
+
 To Change
 ```
 (in command prompt)
@@ -31,6 +34,10 @@ wm density 480
 reboot
 ```
 
+단기tab: Home will abnormally quit.
+```
+# wm density 240
+```
 
 Reference
 - http://android.stackexchange.com/questions/44480/a-way-to-get-the-current-resolution-size-and-dpi-from-the-command-line-terminal

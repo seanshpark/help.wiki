@@ -35,9 +35,12 @@ reboot
 ```
 
 단기tab: Home will abnormally quit.
-```
-# wm density 240
-```
+1. launcher browser (chrome)
+2. change dpi
+   ```
+   wm density 240
+   ```
+3. don't quit the browser
 
 Reference
 - http://android.stackexchange.com/questions/44480/a-way-to-get-the-current-resolution-size-and-dpi-from-the-command-line-terminal

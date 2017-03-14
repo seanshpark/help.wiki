@@ -47,6 +47,7 @@ Related issue: https://github.com/Microsoft/vscode/issues/155
     ```
 It's somewhere in `C:\Users\(uid)\AppData\Roaming\Code\User`
 
+Reference: https://code.visualstudio.com/docs/customization/locales
 
 ## Sublime Text 2
 

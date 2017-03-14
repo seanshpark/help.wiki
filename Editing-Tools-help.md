@@ -45,6 +45,7 @@ Related issue: https://github.com/Microsoft/vscode/issues/155
 	//"locale":"ko"
 	"locale":"en"
     ```
+It's somewhere in `C:\Users\(uid)\AppData\Roaming\Code\User`
 
 
 ## Sublime Text 2

@@ -16,7 +16,7 @@ Open user settings and add...
 ```
 Related issue: https://github.com/Microsoft/vscode/issues/155
 
-#### disable dropdowns
+#### Disable dropdowns
 
 ```
 // Enables parameter hints
@@ -31,6 +31,20 @@ Related issue: https://github.com/Microsoft/vscode/issues/155
 // Enable word based suggestions.
 "editor.wordBasedSuggestions": false
 ```
+
+#### Change to english(menu and stuff)
+
+1. Press Ctrl+Shift+P to bring up the Command Palette and type "config"
+
+2. Select "Configure Language"
+
+3. `locale.json` file will show up
+
+4. change
+    ```
+	//"locale":"ko"
+	"locale":"en"
+    ```
 
 
 ## Sublime Text 2

@@ -170,7 +170,7 @@ sudo update-rc.d ssh defaults
 
 Boot logo
 ```
-# disable boot
+# disable boot logo
 sudo apt-get remove plymouth
 
 # reinstall

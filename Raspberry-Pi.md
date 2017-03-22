@@ -162,6 +162,13 @@ Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2
 
 # Ubuntu Mate
 
+SSH
+```
+# Enable by default
+sudo update-rc.d ssh defaults
+```
+
+Boot logo
 ```
 # disable boot
 sudo apt-get remove plymouth

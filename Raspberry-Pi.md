@@ -159,3 +159,13 @@ Visit [gcc-4-8-on-raspberry-pi-wheezy](https://somewideopenspace.wordpress.com/2
 ### Packages
 
 * `dnsutils` is missing for raspbian `jessie` 2015-11 version
+
+# Ubuntu Mate
+
+```
+# disable boot
+sudo apt-get remove plymouth
+
+# reinstall
+sudo apt-get install lightdm plymouth plymouth-label plymouth-theme-ubuntu-mate-logo
+```

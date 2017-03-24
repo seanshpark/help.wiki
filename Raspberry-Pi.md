@@ -4,7 +4,7 @@
 ### Packages
 
 ```
-sudo apt-get install vim dnsutils build-essential nfs-common libunwind8-dev
+sudo apt-get install vim dnsutils build-essential cmake nfs-common libunwind8-dev
 ```
 
 ### DNS
@@ -38,7 +38,7 @@ Device         Boot    Start      End  Sectors  Size Id Type
 
 /etc/fstab
 ```
-/dev/sda1    /home/maxwell/usbmem    ext4    defaults    0    1
+/dev/sda1    /home/maxwell/u    ext4    defaults    0    1
 ```
 
 ## Information
@@ -150,6 +150,18 @@ D:\SysGCC\Raspberry\bin\arm-linux-gnueabihf-gcc-4.9.exe -Wall -O3 %sources% -o %
 
 http://askubuntu.com/questions/690511/how-to-change-dns-in-ubuntu-15-10
 
+### Enable i2c
+
+/boot/config.txt
+```
+# i2c on
+dtparam=i2c_arm=on
+
+# i2s on
+dtparam=spi=on
+```
+
+
 ## For Raspbian
 
 ### GCC-4.8
@@ -191,3 +203,4 @@ Model name:            ARMv7 Processor rev 4 (v7l)
 CPU max MHz:           1200.0000
 CPU min MHz:           600.0000
 ```
+

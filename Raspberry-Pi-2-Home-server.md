@@ -3,6 +3,7 @@
 ## Install OSMC
 
 Follow
+- https://osmc.tv/download/
 - http://www.averagemanvsraspberrypi.com/2015/10/install-osmc-on-a-usb-stick.html
 - https://osmc.tv/wiki/general/usernames-and-passwords/
 

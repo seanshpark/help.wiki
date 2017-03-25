@@ -49,6 +49,7 @@ PHP Version 5.6.30-0+deb8u1
 
 ## Samba Server
 
+https://github.com/seanshpark/help/wiki/New-Ubuntu#samba
 
 ## Media Player
 

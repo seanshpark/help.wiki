@@ -17,6 +17,8 @@ And...
 ```
 sudo apt-get install vim samba ufw
 ```
+After installing vim, you may need to reboot. Default vi is from busybox.
+
 
 add hosts to `/etc/hosts`
 

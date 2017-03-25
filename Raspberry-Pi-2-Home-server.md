@@ -54,7 +54,7 @@ PHP Version 5.6.30-0+deb8u1
 
 - https://www.question-defense.com/tools/phpmyadmin-blowfish-secret-generator
 
-### enable <?
+### enable "<?" with "<?php"
 
 ```
 sudo vi /etc/php5/apache2/php.ini

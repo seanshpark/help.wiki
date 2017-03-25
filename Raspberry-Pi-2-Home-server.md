@@ -12,6 +12,15 @@ And...
 - Check IP Address
 - Enable SSH
 
+Settings
+
+- Copy malgul ttf files to to
+    - /usr/share/kodi/media/Fonts
+    - /usr/share/fonts/truetype/malgul
+- Settings > Player > Language
+    - Change items in `Subtitles`
+
+
 ## Basic stuffs
 
 ```
@@ -50,6 +59,4 @@ PHP Version 5.6.30-0+deb8u1
 ## Samba Server
 
 https://github.com/seanshpark/help/wiki/New-Ubuntu#samba
-
-## Media Player
 

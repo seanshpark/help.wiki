@@ -12,6 +12,8 @@ Follow
 sudo apt-get install vim samba
 ```
 
+add hosts to `/etc/hosts`
+
 ## Web Server
 
 ```

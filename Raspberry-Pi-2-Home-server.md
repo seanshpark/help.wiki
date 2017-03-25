@@ -41,6 +41,11 @@ phpinfo();
 ```
 PHP Version 5.6.30-0+deb8u1
 ```
+### phpMyAdmin
+
+- https://www.question-defense.com/tools/phpmyadmin-blowfish-secret-generator
+
+
 
 ## Samba Server
 

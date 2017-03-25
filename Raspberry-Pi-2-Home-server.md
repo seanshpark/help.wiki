@@ -9,7 +9,7 @@ Follow
 ## Basic stuffs
 
 ```
-sudo apt-get install vim samba
+sudo apt-get install vim samba ufw
 ```
 
 add hosts to `/etc/hosts`

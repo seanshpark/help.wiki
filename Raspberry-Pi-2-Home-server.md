@@ -24,7 +24,7 @@ add hosts to `/etc/hosts`
 
 ```
 sudo apt-get install apache2 mysql-server
-sudo apt-get install php5 php5-mcrypt php5-mysql
+sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-mysql
 ```
 
 Follow this site, but use above install package names.

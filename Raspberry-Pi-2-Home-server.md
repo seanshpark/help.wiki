@@ -30,6 +30,16 @@ sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-mysql
 Follow this site, but use above install package names.
 - https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04
 
+/var/www/html/info.php
+```
+<?php
+phpinfo();
+?>
+```
+```
+PHP Version 5.6.30-0+deb8u1
+```
+
 ## Samba Server
 
 

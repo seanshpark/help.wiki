@@ -46,11 +46,15 @@ sudo vi /etc/samba/smb.conf
 
 add to global
 ```
+[global]
+
 nt acl support = no
 ```
 
 add to share folder
 ```
+[...]
+
 map archive = no
 ```
 
@@ -58,9 +62,21 @@ map archive = no
 
 add to share folder
 ```
+[...]
+
 acl allow execute always = True
 ```
 
+#### fix huge dir size in windows
+
+add to global
+```
+[global]
+
+allocation roundup size = 4096
+```
+
+from https://ubuntuforums.org/showthread.php?t=2268135
 
 ## NFS
 

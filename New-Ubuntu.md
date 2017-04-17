@@ -78,6 +78,11 @@ allocation roundup size = 4096
 
 from https://ubuntuforums.org/showthread.php?t=2268135
 
+#### how to get block size ?
+```
+sudo dumpe2fs /dev/sda1 | grep -e 'Block size'
+```
+
 ## NFS
 
 reference

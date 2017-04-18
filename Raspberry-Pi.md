@@ -54,6 +54,15 @@ sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_max_freq
 sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_min_freq
 sudo cat /sys/devices/system/cpu/cpu0/cpufreq/cpuinfo_cur_freq
 ```
+
+* disable apt-get auto updates: https://www.garron.me/en/linux/turn-off-stop-ubuntu-automatic-update.html
+
+edit `/etc/apt/apt.conf.d/10periodic` and change to
+```
+APT::Periodic::Update-Package-Lists "0";
+```
+
+
 ### Running Status
 
 Temperature

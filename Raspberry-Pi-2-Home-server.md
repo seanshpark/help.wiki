@@ -73,3 +73,44 @@ sudo systemctl restart apache2
 
 https://github.com/seanshpark/help/wiki/New-Ubuntu#samba
 
+## Adding SWAP
+
+```
+sudo mkdir -p /var/swap
+sudo dd if=/dev/zero of=/var/swap/swapfile bs=1024 count=2097152
+sudo chmod 0600 /var/swap/swapfile
+sudo mkswap /var/swap/swapfile
+```
+Will show something like this;
+```
+Setting up swapspace version 1, size = 2097148 KiB
+no label, UUID=753b4af0-a9f8-4c99-9e6b-2d98dcf30490
+```
+Turn on swap
+```
+sudo swapon /var/swap/swapfile
+```
+`free` will show something like this
+```
+             total       used       free     shared    buffers     cached
+Mem:        751028     732180      18848      26860       1000     505512
+-/+ buffers/cache:     225668     525360
+Swap:      2097148          0    2097148
+```
+Edit `/etc/fstab` and add
+```
+/var/swap/swapfile none swap sw 0 0
+```
+
+Swap usage
+```
+swapon -s
+
+Filename                                Type            Size    Used    Priority
+/var/swap/swapfile                      file            2097148 0       -1
+```
+
+Reference
+- https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/
+
+

@@ -113,4 +113,20 @@ Filename                                Type            Size    Used    Priority
 Reference
 - https://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/
 
+## Install MantisBT
 
+- Download from https://www.mantisbt.org/download.php page
+- Extract to Web server home page, say `mantisbt`
+- Open http://(osmc-server-ip)/mantisbt
+- Follow the installation procedure.
+
+Settings
+- Default `administrator` password is `root`
+- Add work user using the Web-GUI
+- To set user password without the e-mail, open MySQLAdmin and run SQL
+  ```
+  update mantis_user_table set password=md5('password') where username='username';
+  ```
+Reference
+- https://www.mantisbt.org/docs/master/en-US/Admin_Guide/html-desktop/#admin.install.config
+- http://stackoverflow.com/questions/2145023/mantis-new-user-registration-without-email

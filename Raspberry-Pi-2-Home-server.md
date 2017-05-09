@@ -20,16 +20,21 @@ Settings
 - Settings > Player > Language
     - Change items in `Subtitles`
 
+### Updates
 
-## Basic stuffs
+Update packages: Read https://osmc.tv/wiki/general/keeping-your-osmc-system-up-to-date/
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+```
 
+### Basic stuffs
 ```
 sudo apt-get install vim samba ufw
 ```
 After installing vim, you may need to reboot. Default vi is from busybox.
 
-
-add hosts to `/etc/hosts`
+Add hosts to `/etc/hosts`
 
 ## Web Server
 
@@ -47,11 +52,12 @@ Follow this site, but use above install package names.
 phpinfo();
 ?>
 ```
+
 ```
 PHP Version 5.6.30-0+deb8u1
 ```
-### phpMyAdmin
 
+### phpMyAdmin
 - https://www.question-defense.com/tools/phpmyadmin-blowfish-secret-generator
 
 ### enable "<?" with "<?php"
@@ -59,7 +65,8 @@ PHP Version 5.6.30-0+deb8u1
 ```
 sudo vi /etc/php5/apache2/php.ini
 ```
-turn on
+
+Turn `<?` on
 ```
 short_open_tag = On
 ```
@@ -71,10 +78,11 @@ sudo systemctl restart apache2
 
 ## Samba Server
 
-https://github.com/seanshpark/help/wiki/New-Ubuntu#samba
+Follow https://github.com/seanshpark/help/wiki/New-Ubuntu#samba
 
 ## Adding SWAP
 
+Say 2GB
 ```
 sudo mkdir -p /var/swap
 sudo dd if=/dev/zero of=/var/swap/swapfile bs=1024 count=2097152
@@ -90,6 +98,7 @@ Turn on swap
 ```
 sudo swapon /var/swap/swapfile
 ```
+
 `free` will show something like this
 ```
              total       used       free     shared    buffers     cached
@@ -97,15 +106,14 @@ Mem:        751028     732180      18848      26860       1000     505512
 -/+ buffers/cache:     225668     525360
 Swap:      2097148          0    2097148
 ```
+
 Edit `/etc/fstab` and add
 ```
 /var/swap/swapfile none swap sw 0 0
 ```
 
-Swap usage
+Swap usage with `swapon -s`
 ```
-swapon -s
-
 Filename                                Type            Size    Used    Priority
 /var/swap/swapfile                      file            2097148 0       -1
 ```
@@ -130,3 +138,14 @@ Settings
 Reference
 - https://www.mantisbt.org/docs/master/en-US/Admin_Guide/html-desktop/#admin.install.config
 - http://stackoverflow.com/questions/2145023/mantis-new-user-registration-without-email
+
+
+## Install GitLab
+
+https://about.gitlab.com/downloads/#raspberrypi2
+
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+```
+

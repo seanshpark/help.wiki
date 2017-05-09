@@ -149,3 +149,40 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 
+Install dependencies
+```
+sudo apt-get install curl openssh-server ca-certificates postfix apt-transport-https
+curl https://packages.gitlab.com/gpg.key | sudo apt-key add -
+```
+
+Install GitLab on OSMC
+```
+cd ~
+wget https://packages.gitlab.com/install/repositories/gitlab/raspberry-pi2/script.deb.sh
+sudo os=debian dist=jessie bash script.deb.sh
+```
+Output would look like this
+```
+Detected operating system as debian/jessie.
+Checking for curl...
+Detected curl...
+Running apt-get update... done.
+Installing debian-archive-keyring which is needed for installing
+apt-transport-https on many Debian systems.
+Installing apt-transport-https... done.
+Installing /etc/apt/sources.list.d/gitlab_raspberry-pi2.list...done.
+Importing packagecloud gpg key... done.
+Running apt-get update... done.
+
+The repository is setup! You can now install packages.
+```
+
+And then,
+```
+sudo apt-get install gitlab-ce
+```
+
+Configure
+```
+sudo gitlab-ctl reconfigure
+```

@@ -198,3 +198,16 @@ GitLab installs its own PostgreSQL, some logs while configure;
     [execute] CREATE ROLE
     - execute /opt/gitlab/bin/gitlab-psql -d template1 -c "CREATE USER gitlab_replicator REPLICATION"
 ```
+
+Configure port
+```
+sudo vi /etc/gitlab/gitlab.rb
+```
+and set with port to `external_url`
+```
+external_url 'http://192.168.1.2:8000'
+```
+Run reconfigure once more
+```
+sudo gitlab-ctl reconfigure
+```

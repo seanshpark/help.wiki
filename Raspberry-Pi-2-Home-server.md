@@ -182,7 +182,7 @@ And then,
 sudo apt-get install gitlab-ce
 ```
 
-Configure
+### Configure GitLab
 ```
 sudo gitlab-ctl reconfigure
 ```
@@ -211,3 +211,17 @@ Run reconfigure once more
 ```
 sudo gitlab-ctl reconfigure
 ```
+
+### First time connect
+
+Steps,
+- Now open with web browser, `http://192.168.1.2:8000`
+- You'll be asked to set the password of `root` user. Type in twice.
+- Login with `root`
+- Add user with regular ID
+- Edit user and set password
+- Logout root and login with the user
+- You'll be asked to change the password.
+- Login again and now your ready to go
+
+

@@ -186,3 +186,15 @@ Configure
 ```
 sudo gitlab-ctl reconfigure
 ```
+
+GitLab installs its own PostgreSQL, some logs while configure;
+```
+  * execute[create gitlab database user] action run
+    [execute] CREATE ROLE
+    - execute /opt/gitlab/bin/gitlab-psql -d template1 -c "CREATE USER gitlab"
+  * execute[create gitlabhq_production database] action run
+    - execute /opt/gitlab/embedded/bin/createdb --port 5432 -h /var/opt/gitlab/postgresql -O gitlab gitlabhq_production
+  * execute[create gitlab_replicator replication user] action run
+    [execute] CREATE ROLE
+    - execute /opt/gitlab/bin/gitlab-psql -d template1 -c "CREATE USER gitlab_replicator REPLICATION"
+```

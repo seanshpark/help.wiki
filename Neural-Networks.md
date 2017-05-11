@@ -4,6 +4,11 @@
 
 # Sites
 
+## Books
+
+* http://neuralnetworksanddeeplearning.com/index.html
+* http://www.deeplearningbook.org/
+
 ## Samples
 
 * https://github.com/huangzehao/SimpleNeuralNetwork

@@ -8,6 +8,7 @@
 
 * http://neuralnetworksanddeeplearning.com/index.html
 * http://www.deeplearningbook.org/
+* http://natureofcode.com/book/introduction/
 
 ## Samples
 

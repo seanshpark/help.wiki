@@ -1,23 +1,41 @@
-## dotnet for x86, ubuntu xenial, Work In Progress
+## dotnet for x86/arm, ubuntu xenial, Work In Progress
 
 #### Environment
 ```
 export NETCORE=$HOME/v/netcore
 export ROOTFS_X86=$HOME/v/rootfs/x86-xenial
+# or
+export ROOTFS_ARM=$HOME/v/rootfs/arm-xenial
 ```
 
 #### Packages
 
 ```
 sudo apt-get install lib32stdc++6
+sudp apt-get install libxml2-utils
+```
+
+#### RootFS with CoreFX
+
+```
+sudo ROOTFS_DIR=$ROOTFS_X86 ./cross/build-rootfs.sh x86 xenial lldb3.8
+sudo ROOTFS_DIR=$ROOTFS_ARM ./cross/build-rootfs.sh arm xenial lldb3.8
+```
+and maybe
+```
+choot $ROOTFS_X86 apt-get -y install \
+gettext libcurl4-openssl-dev libicu-dev libkrb5-dev libssl-dev \
+libunwind8-dev zlib1g-dev
 ```
 
 #### CoreCLR
 ```
-# build rootfs
-sudo ROOTFS_DIR=$ROOTFS_X86 ./cross/build-rootfs.sh x86 xenial lldb3.8
-# build
+./build.sh clang3.9 skipnuget
+
 ROOTFS_DIR=$ROOTFS_X86 ./build.sh x86 debug cross clang3.8 skipnuget
+
+ROOTFS_DIR=$ROOTFS_ARM ./build.sh arm debug cross clang3.9 \
+skipnuget cmakeargs "-DFEATURE_GDBJIT=TRUE -DSKIP_LLDBPLUGIN=TRUE"
 ```
 
 #### CoreCLR for testing
@@ -32,24 +50,32 @@ build-test.cmd -rebuild -priority=2
 
 
 #### CoreFX
+
+Cleaning
+```
+./build.sh -CleanAllProjects
+git clean -fd
+```
+
 ```
 # for host
 sudo apt-get install symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev
 # build host and managed dlls
-./build-native.sh -debug
+./build-native.sh -debug -- clang3.9
 
-# Re-Use CoreCLR x86 rootfs also for CoreFX
-sudo chroot $HOME/v/rootfs/x86-xenial38 apt-get -y install \
-symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev
-chroot $HOME/v/rootfs/x86-xenial38 symlinks -cr /usr
+# for x86
+ROOTFS_DIR=$ROOTF_X86 ./build-native.sh -debug -buildArch=x86 -- cross clang3.9
 
-# build native
-ROOTFS_DIR=$NETCORE/rootfs/x86-xenial38 ./build-native.sh -debug -buildArch=x86 -- cross
+# for ARM
+ROOTFS_DIR=$ROOTFS_ARM ./build-native.sh -debug -buildArch=arm -- cross clang3.9
 
 # build managed (using linux-x64)
-./build-managed.sh -debug -verbose
-```
+./build-managed.sh 
 
+# build with test
+./build-managed.sh -BuildTests=True -SkipTests=True -BuildPackages=False
+```
+---
 
 ## dotnet for ARM with LLVM-3.8 on ARM Ubuntu Mate 16.04 Xenial
 

@@ -98,22 +98,39 @@ cp corerun dotnet
 rm System.Private.CoreLib.ni.dll
 ```
 
+Test programs (Optional)
+```
+mkdir -p $NETCORE/zoverlay.arm/bin
+cd $NETCORE/zoverlay.arm/bin
+
+mkdir AnyOS.AnyCPU.Debug
+mkdir Unix.AnyCPU.Debug
+mkdir Linux.AnyCPU.Debug
+
+cp -Rv $NETCORE/corefx/bin/AnyOS.AnyCPU.Debug/*.Tests AnyOS.AnyCPU.Debug/.
+cp -Rv $NETCORE/corefx/bin/Unix.AnyCPU.Debug/*.Tests Unix.AnyCPU.Debug/.
+cp -Rv $NETCORE/corefx/bin/Linux.AnyCPU.Debug/*.Tests Linux.AnyCPU.Debug/.
+```
+
+
 Run test
 ```
 # in RPi2/3
 cd $NETCORE/zoverlay.arm
 
 $NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
---corefx-tests $NETCORE/corefx/bin \
+--corefx-tests $NETCORE/zoverlay.arm/bin \
 --os Linux --arch arm \
 --sequential \
-| tee $NETCORE/corefxtest-rpi3.log
+| tee $NETCORE/corefxtest-arm.log
 ```
+
+You can use `--corefx-tests $NETCORE/corefx/bin` and don't copy the test programs.
 
 A single test use `--test-dir`
 ```
 $NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
---corefx-tests $NETCORE/corefx/bin \
+--corefx-tests $NETCORE/zoverlay.arm/bin \
 --os Linux --arch arm \
 --sequential \
 --test-dir Unix.AnyCPU.Debug/System.Net.WebSockets.Client.Tests \

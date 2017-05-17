@@ -120,8 +120,10 @@ $NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
 | tee $NETCORE/corefxtest-rpi3.log
 ```
 
-
-
+Check with direct connection
+- System.Net.WebSockets.Client.Tests
+- System.Net.Http.Functional.Tests
+- System.Net.Tests
 
 
 ---

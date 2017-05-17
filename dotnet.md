@@ -57,6 +57,7 @@ Cleaning
 git clean -fd
 ```
 
+Build
 ```
 # for host
 sudo apt-get install symlinks zlib1g-dev libcurl4-openssl-dev libkrb5-dev libssl-dev
@@ -75,6 +76,39 @@ ROOTFS_DIR=$ROOTFS_ARM ./build-native.sh -debug -buildArch=arm -- cross clang3.9
 # build with test
 ./build-managed.sh -BuildTests=True -SkipTests=True -BuildPackages=False
 ```
+#### CoreFX Testing
+
+Prepare test overlay
+```
+mkdir -p $NETCORE/zoverlay.arm
+cd  $NETCORE/zoverlay.arm
+
+cp -v $NETCORE/corefx/bin/runtime/netcoreapp-Linux-Debug-x64/*.dll .
+cp -v $NETCORE/corefx/bin/Linux.arm.Debug/native/*.so .
+cp -vR $NETCORE/coreclr/bin/Product/Linux.arm.Debug/* .
+
+# some test requires dotnet
+cp corerun dotnet
+
+# remove ni as it's x64
+rm System.Private.CoreLib.ni.dll
+```
+
+Run test
+```
+# in RPi2/3
+cd $NETCORE/zoverlay.arm
+
+$NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
+--corefx-tests $NETCORE/corefx/bin \
+--os Linux --arch arm \
+--sequential \
+| tee $NETCORE/corefxtest-rpi3.log
+```
+
+
+
+
 ---
 
 ## dotnet for ARM with LLVM-3.8 on ARM Ubuntu Mate 16.04 Xenial

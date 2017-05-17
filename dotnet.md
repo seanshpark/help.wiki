@@ -38,15 +38,16 @@ ROOTFS_DIR=$ROOTFS_ARM ./build.sh arm debug cross clang3.9 \
 skipnuget cmakeargs "-DFEATURE_GDBJIT=TRUE -DSKIP_LLDBPLUGIN=TRUE"
 ```
 
-#### CoreCLR for testing
+#### CoreCLR unit test programs
 ```
 # build in windows 10 host
 cd netcore\coreclr
-build-test.cmd -rebuild -priority=2
+# build-test.cmd -rebuild -priority=2
+build.cmd x86
 ```
-* Zip `corclr/bin/tests/Windows_NT.x64.Debug` into `Windows_NT.x64.Debug.zip`
+* Zip `corclr/bin/tests/Windows_NT.x86.Debug` into `Windows_NT.x86.Debug.zip`
 * Copy to $NETCORE and extract Zip
-* There should be `$NETCORE/Windows_NT.x64.Debug` folder
+* There should be `$NETCORE/Windows_NT.x86.Debug` folder
 
 
 #### CoreFX

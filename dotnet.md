@@ -76,6 +76,9 @@ ROOTFS_DIR=$ROOTFS_ARM ./build-native.sh -debug -buildArch=arm -- cross clang3.9
 
 # build with test
 ./build-managed.sh -BuildTests=True -SkipTests=True -BuildPackages=False
+
+# with Outerloop
+./build-managed.sh -BuildTests=True -SkipTests=True -BuildPackages=False -- /p:Outerloop=True
 ```
 #### CoreFX Testing
 
@@ -106,6 +109,17 @@ $NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
 --sequential \
 | tee $NETCORE/corefxtest-rpi3.log
 ```
+
+A single test use `--test-dir`
+```
+$NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
+--corefx-tests $NETCORE/corefx/bin \
+--os Linux --arch arm \
+--sequential \
+--test-dir Unix.AnyCPU.Debug/System.Net.WebSockets.Client.Tests \
+| tee $NETCORE/corefxtest-rpi3.log
+```
+
 
 
 

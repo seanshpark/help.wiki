@@ -96,6 +96,9 @@ cp corerun dotnet
 
 # remove ni as it's x64
 rm System.Private.CoreLib.ni.dll
+
+# copy runner
+cp -v $NETCORE/corefx/run-test.sh .
 ```
 
 Test programs (Optional)

@@ -111,6 +111,12 @@ cp -Rv $NETCORE/corefx/bin/AnyOS.AnyCPU.Debug/*.Tests AnyOS.AnyCPU.Debug/.
 cp -Rv $NETCORE/corefx/bin/Unix.AnyCPU.Debug/*.Tests Unix.AnyCPU.Debug/.
 cp -Rv $NETCORE/corefx/bin/Linux.AnyCPU.Debug/*.Tests Linux.AnyCPU.Debug/.
 ```
+Invariant needs an option
+```
+vi AnyOS.AnyCPU.Debug/Invariant.Tests/netcoreapp/RunTests.sh
+# add CORECLR_GLOBAL_INVARIANT=1
+CORECLR_GLOBAL_INVARIANT=1 $RUNTIME_PATH/dotnet xunit.console.netcore.exe Invariant.Tests.dll ..
+```
 
 
 Run test

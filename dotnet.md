@@ -149,7 +149,8 @@ $NETCORE/corefx/run-test.sh --runtime $NETCORE/zoverlay.arm \
 Check with direct connection
 - System.Net.WebSockets.Client.Tests
 - System.Net.Http.Functional.Tests
-- System.Net.Tests
+- System.Net.Tests --> X
+- System.Net.Requests.Tests
 
 
 ---

@@ -252,3 +252,10 @@ sudo update-grub
 sudo reboot
 ```
 
+## `coredump` in some other folder
+```
+echo '/home/maxwell/u/tmp/core_%e.%p' | sudo tee /proc/sys/kernel/core_pattern
+```
+
+Reference
+- http://stackoverflow.com/questions/16048101/changing-location-of-core-dump

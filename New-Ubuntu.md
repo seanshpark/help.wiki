@@ -238,6 +238,15 @@ For Raspberry Pi 2 running Ubuntu 16.04
 sudo apt-get remove snapd
 ```
 
+
+## `coredump` in some other folder
+```
+echo '/home/maxwell/u/tmp/core_%e.%p' | sudo tee /proc/sys/kernel/core_pattern
+```
+
+Reference
+- http://stackoverflow.com/questions/16048101/changing-location-of-core-dump
+
 # Server in text mode
 
 To change text console size... open `/etc/default/grub` and
@@ -251,11 +260,3 @@ and then run `update-grub` and reboot
 sudo update-grub
 sudo reboot
 ```
-
-## `coredump` in some other folder
-```
-echo '/home/maxwell/u/tmp/core_%e.%p' | sudo tee /proc/sys/kernel/core_pattern
-```
-
-Reference
-- http://stackoverflow.com/questions/16048101/changing-location-of-core-dump

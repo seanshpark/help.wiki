@@ -156,6 +156,9 @@ sudo apt-get install clang-3.8 lldb-3.8-dev
 # for arm
 sudo apt-get install binutils-arm-linux-gnueabihf
 sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
+# for armel
+sudo apt-get install libc6-armel-cross libc6-dev-armel-cross
+sudo apt-get install binutils-arm-linux-gnueabi
 ```
 
 ## When something goes wrong with package install

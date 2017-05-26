@@ -39,12 +39,21 @@ chmod 600 ~/.ssh/authorized_keys
 ```
 # partition
 sudo fdisk /dev/sdb
+# in fdisk
+n: new partition
+p: primary
+1: partition 1
+# and then First sector 2048, Last sector some number
+w: write table to disk and exit
 
 # format
 sudo mkfs.ext4 /dev/sdb1
 
 # /etc/fstab for mount
 /dev/sdb1 /home/maxwell/u ext4 defaults 0 1
+
+# mount all
+sudo mount -a
 ```
 
 ## Samba

@@ -21,6 +21,12 @@ sudo apt-get update
 sudo apt-get install ssh vim samba git build-essential cmake
 ```
 
+## SSH KEY Init
+
+```
+ssh-keygen -t rsa
+```
+
 ## New storage disk
 
 ```

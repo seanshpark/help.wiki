@@ -27,6 +27,13 @@ sudo apt-get install ssh vim samba git build-essential cmake
 ssh-keygen -t rsa
 ```
 
+Add client id_rsa.pub content to server `~/.ssh/authorized_keys`
+
+And fix file attribbute
+```
+chmod 600 ~/.ssh/authorized_keys
+```
+
 ## New storage disk
 
 ```

@@ -137,3 +137,7 @@ How to disable auto matic reboot after the installation of updates using the Reg
 4. Create a new `DWORD-32` value.
 5. Name it NoAutoRebootWithLoggedOnUsers.
 6. Double-click it, type `1` and click `OK`
+
+### Disable cortana 
+
+Ref: https://www.howtogeek.com/265027/how-to-disable-cortana-in-windows-10/

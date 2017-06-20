@@ -1,7 +1,7 @@
 # Help!
 
 Hobby
-* [Raspberry Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
+* [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
 * [Raspberry Pi 2 Home Server](https://github.com/seanshpark/help/wiki/Raspberry-Pi-2-Home-server)
 * [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
 * [Device customization](https://github.com/seanshpark/help/wiki/Device-customization)

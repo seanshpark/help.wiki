@@ -75,12 +75,13 @@ Temperature
 
 ### Remote debug with gdb
 
-RPi should be also connected to network with IP address
+#### Better to install this
 
-Better to install this
 ```
 sudo apt-get install libc6-dbg
 ```
+
+RPi should be also connected to network with IP address
 
 #### run gdb server in RPi
 

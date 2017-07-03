@@ -172,7 +172,7 @@ sudo ntpdate ntp.ubuntu.com
 ```
 sudo apt-get install cmake ninja-build
 sudo apt-get install qemu qemu-user-static binfmt-support debootstrap
-sudo apt-get install libxml2-dev python2.7-dev
+sudo apt-get install libxml2-dev libxml2-utils python2.7-dev
 sudo apt-get install swig libunwind8-dev liblttng-ust-dev uuid-dev
 # clang
 sudo apt-get install clang-3.9 liblldb-3.9-dev

@@ -174,7 +174,10 @@ sudo apt-get install cmake ninja-build
 sudo apt-get install qemu qemu-user-static binfmt-support debootstrap
 sudo apt-get install libxml2-dev python2.7-dev
 sudo apt-get install swig libunwind8-dev liblttng-ust-dev uuid-dev
-sudo apt-get install clang-3.8 lldb-3.8-dev
+# clang
+sudo apt-get install clang-3.9 liblldb-3.9-dev
+# sudo apt-get install clang-3.8 lldb-3.8-dev
+
 # for arm
 sudo apt-get install binutils-arm-linux-gnueabihf
 sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf

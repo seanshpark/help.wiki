@@ -288,3 +288,18 @@ and then run `update-grub` and reboot
 sudo update-grub
 sudo reboot
 ```
+
+## gdb segment fault in Ubuntu 16.04 ARM
+
+```
+(gdb) r
+Starting program: /home/.../hello 
+
+Program received signal SIGSEGV, Segmentation fault.
+0x76fd9822 in ?? () from /lib/ld-linux-armhf.so.3
+```
+
+Need to install libc debug files
+```
+sudo apt-get install libc6-dbg
+```

@@ -1,3 +1,12 @@
+# Settings
+
+Adapter1: NAT
+- Set port forwarding as below
+
+Adapter2: Host-only
+- for accessing from host computer
+
+
 # Connecting from Outside the Host
 
 If you want to connect, through SSH, use "port forwarding"

@@ -50,7 +50,7 @@ w: write table to disk and exit
 sudo mkfs.ext4 /dev/sdb1
 
 # /etc/fstab for mount
-/dev/sdb1 /home/maxwell/u ext4 defaults 0 1
+/dev/sdb1 /home/maxwell/u ext4 defaults 0 2
 
 # mount all
 sudo mount -a

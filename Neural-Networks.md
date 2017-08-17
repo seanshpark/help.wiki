@@ -10,6 +10,10 @@
 * http://www.deeplearningbook.org/
 * http://natureofcode.com/book/introduction/
 
+## Tutorials
+
+* http://deeplearning.stanford.edu/tutorial/
+
 ## Samples
 
 * https://github.com/huangzehao/SimpleNeuralNetwork

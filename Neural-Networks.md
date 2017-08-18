@@ -12,16 +12,15 @@
 
 ## Tutorials, Courses
 
+* http://code-spot.co.za/2009/10/08/15-steps-to-implemented-a-neural-net/
+* https://takinginitiative.wordpress.com/2008/04/23/basic-neural-network-tutorial-c-implementation-and-source-code/
 * http://deeplearning.stanford.edu/tutorial/
 * http://cs231n.github.io/convolutional-networks/
    * http://cs231n.stanford.edu/
    * https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv
-
 ## Samples
 
 * https://github.com/huangzehao/SimpleNeuralNetwork
 
-## Tutorials
 
-* http://code-spot.co.za/2009/10/08/15-steps-to-implemented-a-neural-net/
-* https://takinginitiative.wordpress.com/2008/04/23/basic-neural-network-tutorial-c-implementation-and-source-code/
+

@@ -14,6 +14,7 @@
 
 * http://deeplearning.stanford.edu/tutorial/
 * http://cs231n.github.io/convolutional-networks/
+   * http://cs231n.stanford.edu/
    * https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv
 
 ## Samples

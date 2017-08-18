@@ -10,9 +10,10 @@
 * http://www.deeplearningbook.org/
 * http://natureofcode.com/book/introduction/
 
-## Tutorials
+## Tutorials, Classes
 
 * http://deeplearning.stanford.edu/tutorial/
+* http://cs231n.github.io/convolutional-networks/
 
 ## Samples
 

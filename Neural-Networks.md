@@ -18,6 +18,8 @@
 * http://cs231n.github.io/convolutional-networks/
    * http://cs231n.stanford.edu/
    * https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv
+* http://hunkim.github.io/ml/
+
 ## Samples
 
 * https://github.com/huangzehao/SimpleNeuralNetwork

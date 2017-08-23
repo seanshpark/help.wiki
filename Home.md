@@ -14,7 +14,7 @@ Development
 * [GDB](https://github.com/seanshpark/help/wiki/GDB)
 * [Graphics](https://github.com/seanshpark/help/wiki/Graphics)
 * [Remote DBG w/Eclipse](https://github.com/seanshpark/help/wiki/Remote-debugging-with-Eclipse)
-* [Neural Networks for All Lectures](https://github.com/seanshpark/help/wiki/Neural-Networks-for-All-Lecture)
+* [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

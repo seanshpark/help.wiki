@@ -1,0 +1,61 @@
+# Lectures
+
+From the site: http://hunkim.github.io/ml/
+
+# Deep learning basics
+
+Code: https://github.com/hunkim/DeepLearningZeroToAll
+
+List of Videos
+
+- [About](https://www.youtube.com/watch?v=BS6O0zOGX4E)
+- [Basic derivative](https://www.youtube.com/watch?v=oZyvmtqLmLo)
+- [Lecture 1, Machine learning basics](https://www.youtube.com/watch?v=qPMeuL2LIqY)
+   - [Lab 1, TensorFlow basics](https://www.youtube.com/watch?v=-57Ne86Ia8w)
+- [Lecture 2, Linear Regression](https://www.youtube.com/watch?v=Hax03rCn3UI)
+   - [Lab 2, Linear Regression](https://www.youtube.com/watch?v=mQGwjrStQgg)
+- [Lecture 3, How to minimize cost](https://www.youtube.com/watch?v=TxIVr-nk1so)
+   - [Lab 3, Minimizing cost](https://www.youtube.com/watch?v=Y0EF9VqRuEA)
+- [Lecture 4, Multivariable linear regression](https://www.youtube.com/watch?v=kPxpJY6fRkY)
+   - [Lab 4-1, Multivariable linear regression](https://www.youtube.com/watch?v=fZUV3xjoZSM)
+   - [Lab 4-2, Loading Data from File](https://www.youtube.com/watch?v=o2q4QNnoShY)
+- [Lecture 5-1, Logistic(regression) classification](https://www.youtube.com/watch?v=PIjno6paszY)
+   - [Lecture 5-2, Logistic(regression) classification: cost function & gradient decent](https://www.youtube.com/watch?v=6vzchGYEJBc)
+   - [Lab 5, Logistics(regression) classifier](https://www.youtube.com/watch?v=2FeWGgnyLSw)
+- [Lecture 6-1, Softmax classification: Multinomial classification](https://www.youtube.com/watch?v=MFAnsx1y9ZI)
+   - [Lecture 6-2, (continue)](https://www.youtube.com/watch?v=jMU9G5WEtBc)
+   - [Lab 6-1, Softmax classifier](https://www.youtube.com/watch?v=VRnubDzIy3A)
+   - [Lab 6-2, Fancy Softmax Classifier cross_entropy, one_hot, reshape](https://www.youtube.com/watch?v=E-io76NlsqA)
+- [Lecture 7-1, Application & Tips: Learning rate, data preprocessing, overfitting](https://www.youtube.com/watch?v=1jPjVoDV_uo)
+   - [Lecture 7-2, Application & Tips: Learning and test data sets](https://www.youtube.com/watch?v=KVv1nMSlPzY)
+   - [Lab 7-1, Learning rate, Evaluation](https://www.youtube.com/watch?v=oSJfejG2C3w)
+   - [Lab 7-2, MNIST data](https://www.youtube.com/watch?v=ktd5yrki_KA)
+- [Lecture 8-1, Deep Neural Nets for Everyone](https://www.youtube.com/watch?v=n7DNueHGkqE)
+   - [Lecture 8-2, Deep Neural Nets for Everyone](https://www.youtube.com/watch?v=AByVbUX1PUI)
+   - [Lab 8, Tensor Manipulation](https://www.youtube.com/watch?v=ZYX0FaqUeN4)
+- [Lecture 9-1, Neural Nets(NN) for XOR](https://www.youtube.com/watch?v=GYecDQQwTdI)
+   - [Lecture 9-2, Backpropagation](https://www.youtube.com/watch?v=573EZkzfnZ0)
+   - [Lab 9-1, NN for XOR](https://www.youtube.com/watch?v=oFGHOsAYiz0)
+   - [Lab 9-2, Tensorboard for XOR NN](https://www.youtube.com/watch?v=lmrWZPFYjHM)
+- [Lecture 10-1, ReLU: Better non-linearity](https://www.youtube.com/watch?v=cKtg_fpw88c)
+   - [Lecture 10-2, Initialize weights in a smart way](https://www.youtube.com/watch?v=4rC0sWrp3Uw)
+   - [Lecture 10-3, NN dropout and model ensemble](https://www.youtube.com/watch?v=wTxMsp22llc)
+   - [Lecture 10-4, NN LEGO Play](https://www.youtube.com/watch?v=YHsbHjTBx9Q)
+   - [Lab 10, NN, ReLU, Xavier, Dropout and Adam](https://www.youtube.com/watch?v=6CCXyfvubvY)
+- [Lecture 11-1, CNN introduction](https://www.youtube.com/watch?v=Em63mknbtWo)
+   - [Lecture 11-2, CNN introduction: Max pooling and others](https://www.youtube.com/watch?v=2-75C-yZaoA)
+   - [Lecture 11-3, CNN case study](https://www.youtube.com/watch?v=KbNbWTnlYXs)
+   - [Lab 11-1, CNN basics](https://www.youtube.com/watch?v=E9Xh_fc9KnQ)
+   - [Lab 11-2, CNN MNIST: 99%!](https://www.youtube.com/watch?v=pQ9Y9ZagZBk)
+   - [Lab 11-3, Class, Layers, Ensemble](https://www.youtube.com/watch?v=c62uTWdhhMw)
+- [Lecture 12, RNN](https://www.youtube.com/watch?v=-SHPG_KMUkQ)
+   - [Lab 12-1, RNN basics](https://www.youtube.com/watch?v=B5GtZuUvujQ)
+   - [Lab 12-2, Hi Hello RNN](https://www.youtube.com/watch?v=39_P23TqUnw)
+   - [Lab 12-3, RNN with long sequences](https://www.youtube.com/watch?v=2R6nfCNNz1U)
+   - [Lab 12-4, RNN with long sequences: Stacked RNN + Softmax layer](https://www.youtube.com/watch?v=vwjt1ZE5-K4)
+   - [Lab 12-5, Dynamic RNN](https://www.youtube.com/watch?v=aArdoSpdMEc)
+   - [Lab 12-6, RNN with time series data(stock)](https://www.youtube.com/watch?v=odMGK7pwTqY)
+- Bonus
+   - [Lab 13, TensorFlow GPU @AWS](https://www.youtube.com/watch?v=9VckXVoJEe0)
+   - [Lab 14, TensorFlow GPU @AWS Spot Instances without losing data](https://www.youtube.com/watch?v=orIXr5xd6P0)
+   - [Google Cloud ML Examples](https://www.youtube.com/watch?v=8Jkz2HexDAM)

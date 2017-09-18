@@ -195,6 +195,7 @@ SSH
 # Enable by default
 sudo update-rc.d ssh defaults
 ```
+--> USE `raspi-config` !!!
 
 Boot logo
 ```
@@ -204,6 +205,7 @@ sudo apt-get remove plymouth
 # reinstall
 sudo apt-get install lightdm plymouth plymouth-label plymouth-theme-ubuntu-mate-logo
 ```
+--> USE `raspi-config` ALSO !!!
 
 CPU clock?
 ```

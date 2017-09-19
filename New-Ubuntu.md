@@ -192,6 +192,17 @@ sudo apt-get install binutils-arm-linux-gnueabi
 sudo dpkg --configure -a
 ```
 
+## Web server
+https://www.stewright.me/2012/09/tutorial-install-apache-php-and-mysql-on-raspberry-pi/
+```
+apt-get install apache2 apache2-doc apache2-utils
+apt-get install libapache2-mod-php5 php5 php-pear php5-xcache
+apt-get install php5-mysql
+apt-get install mysql-server mysql-client
+```
+
+
+
 ## annoying things
 
 Storage is keep doing things...

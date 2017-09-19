@@ -171,10 +171,19 @@ sudo ntpdate ntp.ubuntu.com
 https://www.stewright.me/2012/09/tutorial-install-apache-php-and-mysql-on-raspberry-pi/
 ```
 sudo apt-get install apache2 apache2-doc apache2-utils
-sudo apt-get install libapache2-mod-php5 php5 php-pear php5-xcache
+sudo apt-get install libapache2-mod-php php php-pear
+sudo apt-get install php-mysql
+sudo apt-get install mysql-server mysql-client
+```
+
+for Raspbian
+```
+sudo apt-get install apache2 apache2-doc apache2-utils
+sudo apt-get install libapache2-mod-php5 php php-pear php5-xcache
 sudo apt-get install php5-mysql
 sudo apt-get install mysql-server mysql-client
 ```
+
 
 
 ## Development tools

@@ -177,6 +177,44 @@ dtparam=i2c_arm=on
 dtparam=spi=on
 ```
 
+### Moving mysql data to another drive
+
+Follow https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-16-04
+
+```
+# stop
+sudo service mysql stop
+sudo service mysql status
+
+# move
+sudo rsync -av /var/lib/mysql /var/hdd/mysqldb
+
+# change cfg
+sudo vi /etc/mysql/mysql.conf.d/mysqld.cnf
+# change to new location
+datadir=/var/hdd/mysqldb/mysql
+# and maybe for the log
+
+# update AppArmor
+sudo vi /etc/apparmor.d/tunables/alias
+# add locations
+alias /var/lib/mysql/ -> /var/hdd/mysqldb/mysql/,
+alias /var/log/mysql/ -> /var/hdd/log/mysql/,
+
+# restart AppArmor
+sudo service apparmor restart
+
+# fake mysql starter
+sudo mkdir /var/lib/mysql/mysql -p
+
+# start mysqld
+sudo service mysql start
+
+# check 
+mysql -u root -p
+# where?
+select @@datadir;
+```
 
 ## For Raspbian
 

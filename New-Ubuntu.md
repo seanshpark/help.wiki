@@ -223,6 +223,8 @@ sudo chmod -x /etc/cron.daily/mlocate
   * Settings > Keyboard > Shortcuts > "Key to show the HUD" >> "BACKSPACE" to disable it
   * Search "compizconfig-settings-manager" in software center
     * Ubuntu Unity Plugin > "Key to show the menu bar while pressed" >> disable it
+    * And in Launcher tab, "Key to show the Dash, Launcher and Help Overlay" >> disable it
+    * To disable, click on the button and uncheck "Enabled" checkbox
   * Reboot
 
 

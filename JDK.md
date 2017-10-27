@@ -5,6 +5,7 @@ Download and extract, ex) `jdk-8u144-linux-x64.tar.gz`
 sudo mkdir -p /usr/lib/jvm
 cd /usr/lib/jvm
 sudo tar xvf /(downloaded folder)/jdk-8u144-linux-x64.tar.gz 
+sudo ln -s jdk1.8.0_144 jdk
 ```
 
 Register

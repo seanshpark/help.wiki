@@ -1,3 +1,18 @@
+## JDK on Ubuntu 16.04
+
+Download and extract, ex) `jdk-8u144-linux-x64.tar.gz`
+```
+sudo mkdir -p /usr/lib/jvm
+cd /usr/lib/jvm
+sudo tar xvf /(downloaded folder)/jdk-8u144-linux-x64.tar.gz 
+```
+
+Register
+```
+sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk/bin/javac" 1
+sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk/bin/java" 1
+```
+
 ## JDK on Ubuntu 14.04
 
 1, Download JDK from oracle site

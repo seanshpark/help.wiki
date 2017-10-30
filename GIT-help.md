@@ -94,23 +94,27 @@ git apply --check (the patch file)
 # apply
 git am < (the patch file)
 ```
+#### Detect TAB
 
+```
+git grep -P '\t'
+```
 
-#### remove old remote branch information in local
+#### Remove old remote branch information in local
 
 If your local has delete remote branch and want to remove them,
 ```
 git fetch origin --prune
 ```
 
-#### set name, email for repo
+#### Set name, email for repo
 
 ```
 git config --local user.email "user@domain.com"
 git config --local user.name "Firstname Lastname"
 ```
 
-### better log
+### Better log
 
 ```
 git config --global alias.lg "log --color --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit"
@@ -123,7 +127,7 @@ git lg
 
 from : https://coderwall.com/p/euwpig/a-better-git-log
 
-### cache id and password
+### Cache id and password
 
 ```
 $ git config credential.helper 'cache --timeout=2592000'

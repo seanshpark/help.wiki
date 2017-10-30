@@ -15,7 +15,6 @@ Development
 * [Graphics](https://github.com/seanshpark/help/wiki/Graphics)
 * [Remote DBG w/Eclipse](https://github.com/seanshpark/help/wiki/Remote-debugging-with-Eclipse)
 * [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
-* [Docker](https://github.com/seanshpark/help/wiki/Docker)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
@@ -25,6 +24,7 @@ Development Tools
 * [MSBuild](https://github.com/seanshpark/help/wiki/MSBuild)
 * [JDK](https://github.com/seanshpark/help/wiki/JDK)
 * [VirtualBox](https://github.com/seanshpark/help/wiki/VirtualBox)
+* [Docker](https://github.com/seanshpark/help/wiki/Docker)
 
 Measurements
 * [Disk performance](https://github.com/seanshpark/help/blob/master/documents/disk.performance.md)

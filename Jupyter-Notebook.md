@@ -1,6 +1,7 @@
 # Settings
 
 Run Jupyter-notebook as a service at http://localhost:3010/
+
 Apache2 will proxy http://localhost:3010/ to http://domain.com/jupyter/
 
 

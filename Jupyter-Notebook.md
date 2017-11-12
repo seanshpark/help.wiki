@@ -29,8 +29,8 @@ c.NotebookApp.port = 3010
 ```
 ### set apache2 proxy to foward to internet
 ```
-        ProxyPass /jpyt http://127.0.0.1:3010/jupyter
-        ProxyPassReverse /jpyt http://127.0.0.1:3010/jupyter
+        ProxyPass /jupyter http://127.0.0.1:3010/jupyter
+        ProxyPassReverse /jupyter http://127.0.0.1:3010/jupyter
 ```
 
 ### service

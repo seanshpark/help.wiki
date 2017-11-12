@@ -5,6 +5,7 @@ Hobby
 * [Raspberry Pi 2 Home Server](https://github.com/seanshpark/help/wiki/Raspberry-Pi-2-Home-server)
 * [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
 * [Device customization](https://github.com/seanshpark/help/wiki/Device-customization)
+* [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)

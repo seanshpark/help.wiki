@@ -1,0 +1,62 @@
+# Settings
+### create config file
+```
+jupyter notebook --generate-config
+```
+will create
+```
+/home/pi/.jupyter/jupyter_notebook_config.py
+```
+
+### create password
+```
+$ python
+Python 2.7.9 (default, Sep 17 2016, 20:26:04)
+[GCC 4.9.2] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from notebook.auth import passwd; passwd()
+Enter password:
+Verify password:
+'sha1:whatever-the-result'
+```
+
+### set config
+```
+c.NotebookApp.base_url = '/jupyter/'
+c.NotebookApp.open_browser = False
+c.NotebookApp.password = u'sha1:whatever-the-result'
+c.NotebookApp.port = 3010
+```
+### set apache2 proxy to foward to internet
+```
+        ProxyPass /jpyt http://127.0.0.1:3010/jupyter
+        ProxyPassReverse /jpyt http://127.0.0.1:3010/jupyter
+```
+
+### service
+```
+/etc/systemd/system/jupyter.service
+```
+```
+[Unit]
+Description=Jupyter-Notebook
+
+[Service]
+Type=simple
+PIDFile=/run/jupyter-notebook.pid
+ExecStart=/usr/local/bin/jupyter-notebook --config=/home/pi/.jupyter/jupyter_notebook_config.py
+User=pi
+Group=pi
+WorkingDirectory=/var/jupyter
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
+```
+
+### restart
+```
+sudo systemctl restart apache2
+sudo systemctl restart jupyter.service
+```

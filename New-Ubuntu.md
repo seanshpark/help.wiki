@@ -18,7 +18,7 @@ iface enp0s5 inet static
 
 ```
 sudo apt-get update
-sudo apt-get install ssh vim samba git build-essential cmake
+sudo apt-get install ssh vim samba git build-essential cmake pkg-config
 ```
 
 ## SSH KEY Init

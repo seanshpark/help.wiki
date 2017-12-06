@@ -1,5 +1,11 @@
 ### Git while working
 
+#### Editor to VIM
+
+```
+export GIT_EDITOR=vim
+```
+
 #### branch
 
 delete branch local

@@ -78,7 +78,7 @@ git reset <filename>
 
 remove all untracked files
 ```
-git clean -f
+git clean -df
 ```
 
 #### patch

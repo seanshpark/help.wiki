@@ -124,6 +124,10 @@ sudo apt-get install nfs-kernel-server
 ```
 where set `192.168.1.0` to your client IP sub net
 
+If you want to make the client write as UID/GUID(1000/1000) of the NFS server which has different UID/GUID in the client
+> /home/maxwell/usbdisk      192.168.1.0/255.255.255.0(anonuid=1000,anongid=1000,rw,sync,no_subtree_check,no_root_squash,all_squash)
+
+Add `anonuid=1000,anongid=1000,all_squash`
 
 service check, start if not running
 ```

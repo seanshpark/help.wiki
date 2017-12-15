@@ -337,7 +337,7 @@ Then, Install
 ```
 sudo mkdir -p /usr/lib/jvm
 cd /usr/lib/jvm
-sudo tar xvf /home/jenkins/jdk-8u144-linux-x64.tar.gz 
+sudo tar xvf ~/Download/jdk-8u144-linux-x64.tar.gz 
 
 sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk/bin/javac" 1
 sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk/bin/java" 1

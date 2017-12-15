@@ -342,3 +342,8 @@ sudo ln -s jdk1.8.0_131 jdk
 sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk/bin/javac" 1
 sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk/bin/java" 1
 ```
+
+Add to envioronment
+```
+export JDK=/usr/lib/jvm/jdk
+```

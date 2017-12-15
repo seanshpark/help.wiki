@@ -345,5 +345,5 @@ sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk/bin/
 
 Add to envioronment
 ```
-export JDK=/usr/lib/jvm/jdk
+export JAVA_HOME=/usr/lib/jvm/jdk
 ```

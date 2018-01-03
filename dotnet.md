@@ -1,3 +1,7 @@
+## About .NET
+
+- http://mattwarren.org/2017/03/23/Hitchhikers-Guide-to-the-CoreCLR-Source-Code/
+
 ## dotnet for x86/arm, ubuntu xenial, Work In Progress
 
 #### Environment

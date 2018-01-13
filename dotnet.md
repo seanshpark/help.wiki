@@ -6,10 +6,10 @@
 
 #### Environment
 ```
-export NETCORE=$HOME/v/netcore
-export ROOTFS_X86=$HOME/v/rootfs/x86-xenial
+export NETCORE=$HOME/w/netcore
+export ROOTFS_X86=$HOME/w/rootfs/x86-xenial
 # or
-export ROOTFS_ARM=$HOME/v/rootfs/arm-xenial
+export ROOTFS_ARM=$HOME/w/rootfs/arm-xenial
 ```
 
 #### Packages

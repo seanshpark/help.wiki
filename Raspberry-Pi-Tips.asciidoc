@@ -1,0 +1,9 @@
+# Tips of using RPi
+
+## Wake up RPi blank screen
+
+When RPi screeen is blank and want to wake it from the SSH connection,
+```
+sudo su
+echo -ne "\033[9;0]" >/dev/tty1
+```

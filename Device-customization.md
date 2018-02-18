@@ -27,7 +27,7 @@ TabS is `320`
 단기Tab is `160`
 - default: 800 x 1280, density 160 (188x189) dpi
 
-To Change
+To Change:
 ```
 (in command prompt)
 adb shell
@@ -36,6 +36,8 @@ adb shell
 wm density 480
 reboot
 ```
+TabS Home program will abnormally quit when not 320.
+- Browser will work. Press program list to choose browser
 
 단기tab: Home will abnormally quit.
 1. launcher browser (chrome)

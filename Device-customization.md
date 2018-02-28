@@ -1,4 +1,4 @@
-## Galaxy Tab S2 8"
+## Galaxy Tab-S2 8", Tab-S 7"(maybe)
 
 First...
 - Enable Debug mode
@@ -58,7 +58,7 @@ Tab-S Home program will abnormally quit when not 320.
    ```
 3. don't quit the browser
 
-Reference
+### Reference
 - http://android.stackexchange.com/questions/44480/a-way-to-get-the-current-resolution-size-and-dpi-from-the-command-line-terminal
 - https://forum.xda-developers.com/galaxy-s7/how-to/guide-how-to-change-dpi-root-t3335596
 

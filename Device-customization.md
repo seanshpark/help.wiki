@@ -21,7 +21,7 @@ TabS2 is `320` for 8"
 - Keyboard layout is broken
 - Camera won't work. It stops.
 
-TabS is `320`
+Tab S is `320`
 > mBaseDisplayInfo=DisplayInfo{"湲곕낯?쇰줈 ?쒓났?섎뒗 ?붾㈃", uniqueId "local:0", app 1600 x 2560, real 1600 x 2560, largest app 1600 x 2560, smallest app 1600 x 2560, mode 1, defaultMode 1, modes [{id=1, width=1600, height=2560, fps=60.000004}], colorTransformId 1, defaultColorTransformId 1, supportedColorTransforms [{id=1, colorTransform=-22}], rotation 0, density 320 (359.646 x 361.244) dpi, layerStack 0, appVsyncOff 0, presDeadline 17666666, type BUILT_IN, state ON, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS}
 
 단기Tab is `160`

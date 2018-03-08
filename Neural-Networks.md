@@ -20,6 +20,9 @@
    * https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv
 * http://hunkim.github.io/ml/
 
+## Blogs, presentations
+* https://www.slideshare.net/IldooKim/deep-object-detectors-1-20166
+
 ## Samples
 
 * https://github.com/huangzehao/SimpleNeuralNetwork

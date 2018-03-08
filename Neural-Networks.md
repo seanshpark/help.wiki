@@ -21,7 +21,8 @@
 * http://hunkim.github.io/ml/
 
 ## Blogs, presentations
-* https://www.slideshare.net/IldooKim/deep-object-detectors-1-20166
+* RCNN
+   * https://www.slideshare.net/IldooKim/deep-object-detectors-1-20166
 
 ## Samples
 

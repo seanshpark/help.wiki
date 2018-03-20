@@ -187,7 +187,11 @@ sudo apt-get install php5-mysql
 sudo apt-get install mysql-server mysql-client
 ```
 
+## Adding new user
 
+```
+sudo adduser newuser
+```
 
 ## Development tools
 

@@ -136,7 +136,7 @@ sudo service nfs-kernel-server start
 
 reload configuration
 ```
-exportfs -r
+sudo exportfs -r
 ```
 
 check status

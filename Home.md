@@ -19,6 +19,9 @@ Development
 * [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
 * [Neural Networks inside](https://github.com/seanshpark/help/wiki/Nerual-Networks-inside)
 
+Dev sites
+* [CMake Variables](https://cmake.org/Wiki/CMake_Useful_Variables)
+
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
 * [NuGet](https://github.com/seanshpark/help/wiki/NuGet)

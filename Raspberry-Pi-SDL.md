@@ -7,16 +7,6 @@ sudo apt-get install gcc make binutils-arm-linux-gnueabi
 sudo apt-get install gcc-arm-linux-gnueabihf  g++-arm-linux-gnueabihf
 ```
 
-## Build SDL-ttf
-
-```
-mkdir build && cd build
-../configure --prefix=/opt/rpi \
---host=arm-linux-gnueabihf
-
-make
-```
-
 ## Build SDL
 
 Clone from https://github.com/SDL-mirror/SDL
@@ -54,4 +44,16 @@ Build in RPi native?
 --disable-video-opengles \
 --disable-video-vulkan \
 --enable-video-rpi=yes
+
+make -j4
+```
+
+## Build SDL-ttf
+
+```
+mkdir build && cd build
+../configure --prefix=/opt/rpi \
+--host=arm-linux-gnueabihf
+
+make
 ```

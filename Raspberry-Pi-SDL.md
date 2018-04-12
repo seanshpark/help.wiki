@@ -22,6 +22,8 @@ cd build
 
 ../configure \
 --prefix=/opt/rpi \
+--with-sysroot=$ROOTFS_ARM --disable-nls \
+--with-arch=armv7l \
 --host=arm-linux-gnueabihf \
 --disable-pulseaudio \
 --disable-esd \

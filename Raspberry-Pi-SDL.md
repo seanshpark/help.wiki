@@ -40,4 +40,18 @@ cd build
 --enable-video-rpi=yes
 ```
 
-Re
+
+Build in RPi native?
+```
+../configure \
+--prefix=/opt/rpi \
+--disable-pulseaudio \
+--disable-esd \
+--disable-video-mir \
+--disable-video-wayland \
+--disable-video-x11 \
+--disable-video-opengl \
+--disable-video-opengles \
+--disable-video-vulkan \
+--enable-video-rpi=yes
+```

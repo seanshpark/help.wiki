@@ -9,7 +9,11 @@ sudo apt-get install gcc-arm-linux-gnueabihf  g++-arm-linux-gnueabihf
 
 ## Build SDL
 
-Clone from https://github.com/SDL-mirror/SDL
+Clone from https://github.com/SDL-mirror/SDL 
+
+```
+git checkout release-2.0.8
+```
 
 Configure for RPi
 ```

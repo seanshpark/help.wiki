@@ -7,6 +7,16 @@ sudo apt-get install gcc make binutils-arm-linux-gnueabi
 sudo apt-get install gcc-arm-linux-gnueabihf  g++-arm-linux-gnueabihf
 ```
 
+## Libs
+
+```
+mkdir -p $HOME/rpi && cd $HOME/rpi
+git clone https://github.com/raspberrypi/firmware
+
+cd /opt
+cp -Rv $HOME/rpi/firmware/opt/vc .
+```
+
 ## Build SDL
 
 Clone from https://github.com/SDL-mirror/SDL 

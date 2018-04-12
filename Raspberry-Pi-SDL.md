@@ -22,8 +22,7 @@ cd build
 
 ../configure \
 --prefix=/opt/rpi \
---with-sysroot=$ROOTFS_ARM --disable-nls \
---with-arch=armv7l \
+--with-sysroot=$ROOTFS_ARM \
 --host=arm-linux-gnueabihf \
 --disable-pulseaudio \
 --disable-esd \
@@ -31,7 +30,6 @@ cd build
 --disable-video-wayland \
 --disable-video-x11 \
 --disable-video-opengl \
---disable-video-opengles \
 --disable-video-vulkan \
 --enable-video-rpi=yes
 ```
@@ -47,7 +45,6 @@ Build in RPi native?
 --disable-video-wayland \
 --disable-video-x11 \
 --disable-video-opengl \
---disable-video-opengles \
 --disable-video-vulkan \
 --enable-video-rpi=yes
 

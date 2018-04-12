@@ -1,11 +1,5 @@
 # Raspberry Pi SDL without X
 
-## Source
-
-Clone from https://github.com/SDL-mirror/SDL
-
-It's more than 160MB, as of writing.
-
 ## Build Tools
 
 ```
@@ -13,7 +7,19 @@ sudo apt-get install gcc make binutils-arm-linux-gnueabi
 sudo apt-get install gcc-arm-linux-gnueabihf  g++-arm-linux-gnueabihf
 ```
 
-## Build
+## Build SDL-ttf
+
+```
+mkdir build && cd build
+../configure --prefix=/opt/rpi \
+--host=arm-linux-gnueabihf
+
+make
+```
+
+## Build SDL
+
+Clone from https://github.com/SDL-mirror/SDL
 
 Configure for RPi
 ```

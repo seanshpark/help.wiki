@@ -14,7 +14,7 @@ mkdir -p $HOME/rpi && cd $HOME/rpi
 git clone https://github.com/raspberrypi/firmware
 
 cd /opt
-cp -Rv $HOME/rpi/firmware/opt/vc .
+cp -Rv $HOME/rpi/firmware/hardfp/opt/vc .
 ```
 
 ## Build SDL

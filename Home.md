@@ -21,7 +21,7 @@ Development
 * [Raspberry Pi SDL](https://github.com/seanshpark/help/wiki/Raspberry-Pi-SDL)
 
 Dev sites
-* [CMake Variables](https://cmake.org/Wiki/CMake_Useful_Variables)
+* [CMake Variables](https://cmake.org/Wiki/CMake_Useful_Variables) (ext)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

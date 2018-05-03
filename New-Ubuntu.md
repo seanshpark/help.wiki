@@ -374,3 +374,5 @@ use_proxy=yes
 http_proxy=127.0.0.1:8080
 https_proxy=127.0.0.1:8080
 ```
+
+ref: https://stackoverflow.com/questions/11211705/setting-proxy-in-wget

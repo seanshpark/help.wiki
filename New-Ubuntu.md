@@ -356,3 +356,21 @@ Add to envioronment
 ```
 export JAVA_HOME=/usr/lib/jvm/jdk
 ```
+
+# Proxy
+## environment
+...
+
+## apt
+...
+
+## wget
+
+```
+vi ~/.wgetrc
+```
+```
+use_proxy=yes
+http_proxy=127.0.0.1:8080
+https_proxy=127.0.0.1:8080
+```

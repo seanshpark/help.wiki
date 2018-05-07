@@ -361,10 +361,24 @@ export JAVA_HOME=/usr/lib/jvm/jdk
 
 # Proxy
 ## environment
-...
+```
+vi ~/.profile
+```
+```
+export HTTP_PROXY=http://127.0.0.1:8080/
+export HTTPS_PROXY=https://127.0.0.1:8080/
+```
 
 ## apt
-...
+
+```
+vi /etc/apt/apt.conf.d/90proxy
+```
+```
+Acquire::http::proxy "http://127.0.0.1:8080/";
+Acquire::https::proxy "http://127.0.0.1:8080/";
+Acquire::ftp::proxy "ftp://127.0.0.1:8080/";
+```
 
 ## wget
 

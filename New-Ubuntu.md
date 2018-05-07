@@ -211,9 +211,6 @@ sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 # for armel
 sudo apt-get install libc6-armel-cross libc6-dev-armel-cross
 sudo apt-get install binutils-arm-linux-gnueabi
-
-# linaro build (including latest compiler versions)
-https://releases.linaro.org/components/toolchain/binaries/
 ```
 
 

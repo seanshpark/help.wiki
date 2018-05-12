@@ -6,12 +6,13 @@ Simple windowless graphics to display Image(texture)/2D/3D
 
 # SDL
 
-## Build
+## Source
 
-1) Download source
 * https://www.libsdl.org/download-2.0.php
+* https://github.com/seanshpark/SDL from https://github.com/SDL-mirror/SDL
+* https://github.com/seanshpark/SDL_ttf from https://github.com/SDL-mirror/SDL_ttf
 
-2) Build on x86_64
+## Build on x86_64
 
 Prerequisite
 ```
@@ -39,21 +40,25 @@ Add to environment
 # add $HOME/v/local/lib to LD_LIBRARY_PATH
 ```
 
-3) Build on RPi2
+## Build on RPi2/3
 
 ```
-mkdir -p ~/v/build/sdl2.arm.xenial
-cd ~/v/build/sdl2.arm.xenial
+cd SDL
+mkdir -p build.arm
+cd build.arm
 
-$HOME/v/src/SDL2-2.0.5/configure \
---prefix=$HOME/usbmem/local \
+../configure --prefix=/opt/rpi \
 --disable-pulseaudio --disable-esd --disable-video-mir \
---disable-video-wayland
+--disable-video-wayland --disable-video-x11 --without-x \
+--disable-video-opengl --disable-video-vulkan \
+--enable-video-opengles --enable-video-opengles1 \
+--enable-video-opengles2 \
+--enable-video-rpi \
+--enable-video-directfb
 
-make -j4
-make install
+make -j1
+sudo make install
 ```
-
 
 ## SDL Tutorial
 
@@ -61,3 +66,13 @@ make install
 * https://wiki.libsdl.org/Tutorials
 
 
+# SDL_ttf
+
+## Build on RPi2/3
+```
+mkdir -p build.arm
+cd build.arm
+../configure --prefix=/opt/rpi
+make
+sudo make install
+```

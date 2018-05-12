@@ -75,7 +75,7 @@ $ tvservice -p
 $ sleep 1
 $ fbset -depth 24 && fbset -depth 32
 ```
-When `tvservice -p` is called, don't know the reasone, screen is blank and doesn't show anything.
+When `tvservice -p` is called, don't know the reason, screen is blank and doesn't show anything.
 `fbset -depth 24 && fbset -depth 32` is a hack to make things visible.
 
 

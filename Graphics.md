@@ -60,6 +60,25 @@ make -j1
 sudo make install
 ```
 
+### Changing video mode
+
+SDL RPi2/3 resolution is fixed to video mode that is set on boot time.
+One can change `/boot/config.txt` to change the resolution but not prefereable.
+One can change at runtime while boot with full HD resolution.
+```
+$ tvservice -e "DMT 16"
+$ sleep 1
+```
+To restore,
+```
+$ tvservice -p
+$ sleep 1
+$ fbset -depth 24 && fbset -depth 32
+```
+When `tvservice -p` is called, don't know the reasone, screen is blank and doesn't show anything.
+`fbset -depth 24 && fbset -depth 32` is a hack to make things visible.
+
+
 ## SDL Tutorial
 
 * http://www.willusher.io/pages/sdl2/

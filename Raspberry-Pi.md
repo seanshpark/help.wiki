@@ -8,20 +8,10 @@
 sudo apt-get install vim dnsutils build-essential cmake nfs-common libunwind8-dev
 ```
 
-#### Build tools
+#### Cross build tools
 ```
 sudo apt-get install gcc make binutils-arm-linux-gnueabi
 sudo apt-get install gcc-arm-linux-gnueabihf  g++-arm-linux-gnueabihf
-```
-
-#### Tools and libraries
-```
-mkdir -p $HOME/w/github/rpi && cd $HOME/w/github/rpi
-git clone https://github.com/raspberrypi/firmware
-
-cd /opt
-sudo mv vc vc.old
-sudo cp -Rv $HOME/w/github/rpi/firmware/hardfp/opt/vc .
 ```
 
 ### DNS
@@ -56,6 +46,16 @@ Device         Boot    Start      End  Sectors  Size Id Type
 /etc/fstab
 ```
 /dev/sda1    /home/maxwell/u    ext4    defaults    0    1
+```
+
+## Tools and libraries
+```
+mkdir -p $HOME/w/github/rpi && cd $HOME/w/github/rpi
+git clone https://github.com/raspberrypi/firmware
+
+cd /opt
+sudo mv vc vc.old
+sudo cp -Rv $HOME/w/github/rpi/firmware/hardfp/opt/vc .
 ```
 
 ## Information

@@ -60,7 +60,7 @@ make -j1
 sudo make install
 ```
 
-### Changing video mode
+### Changing video resolution
 
 SDL RPi2/3 resolution is fixed to video mode that is set on boot time.
 One can change `/boot/config.txt` to change the resolution but not prefereable.

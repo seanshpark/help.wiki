@@ -6,6 +6,10 @@ sudo apt-get install python3 python3-pip
 ```
 python3 -m pip install --upgrade pip
 ```
+```
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10
+ sudo update-alternatives --install /usr/bin/python-config python-config /usr/bin/python3-config 10
+```
 
 
 # Build

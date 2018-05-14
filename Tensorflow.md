@@ -27,8 +27,8 @@ sudo update-alternatives --set python /usr/bin/python3
 bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
-pip uninstall /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp27mu-linux_x86_64.whl
-pip install /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp27mu-linux_x86_64.whl --user
+pip uninstall /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp35m-linux_x86_64.whl
+pip install /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp35m-linux_x86_64.whl
 ```
 Ref: https://www.tensorflow.org/install/install_sources
 

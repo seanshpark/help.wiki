@@ -2,6 +2,7 @@
 
 ```
 sudo apt-get install python3 python3-pip
+sudo apt-get install python3-numpy python3-dev python3-pip python3-wheel
 ```
 ```
 python3 -m pip install --upgrade pip

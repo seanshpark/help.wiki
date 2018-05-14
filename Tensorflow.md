@@ -16,8 +16,8 @@ python3 -m pip install --upgrade pip
 bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
-pip uninstall /tmp/tensorflow_pkg/tensorflow-1.8.0-cp27-cp27mu-linux_x86_64.whl
-pip install /tmp/tensorflow_pkg/tensorflow-1.8.0-cp27-cp27mu-linux_x86_64.whl --user
+pip uninstall /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp27mu-linux_x86_64.whl
+pip install /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp27mu-linux_x86_64.whl --user
 ```
 Ref: https://www.tensorflow.org/install/install_sources
 

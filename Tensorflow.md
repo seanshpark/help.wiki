@@ -8,7 +8,12 @@ python3 -m pip install --upgrade pip
 ```
 ```
 sudo update-alternatives --install /usr/bin/python python /usr/bin/python3 10
- sudo update-alternatives --install /usr/bin/python-config python-config /usr/bin/python3-config 10
+sudo update-alternatives --install /usr/bin/python-config python-config /usr/bin/python3-config 10
+```
+
+After install and then change
+```
+sudo update-alternatives --set python /usr/bin/python3
 ```
 
 

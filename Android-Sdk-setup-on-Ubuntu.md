@@ -16,7 +16,7 @@ Should look like this
 
 android-ndk-r14b/
 android-ndk-r17/
-drwxrwxr-x  7 maxwell maxwell      4096 May 31 15:07 emulator/
+emulator/
 .knownPackages
 licenses/
 patcher/

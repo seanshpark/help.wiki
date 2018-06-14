@@ -51,12 +51,8 @@ This will drop for host arch (x86-64)
 
 For ARM (WIP)
 ```
-bazel build --config=opt //tensorflow/java:libtensorflow_jni \
- --crosstool_top=//external:android/crosstool \
- --host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
- --cpu=armeabi-v7a
-```
-error:
-```
-clang: error: the clang compiler does not support '-march=native'
+bazel build //tensorflow/contrib/android:libtensorflow_inference.so \
+  --crosstool_top=//external:android/crosstool \
+  --host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
+  --cpu=armeabi-v7a
 ```

@@ -44,12 +44,7 @@ make
 
 ## Build Tensorflow Mobile JNI
 
-```
-bazel build --config=opt //tensorflow/java:libtensorflow_jni
-```
-This will drop for host arch (x86-64)
-
-For ARM (WIP)
+For Android-ARM (WIP)
 ```
 bazel build //tensorflow/contrib/android:libtensorflow_inference.so \
   --crosstool_top=//external:android/crosstool \

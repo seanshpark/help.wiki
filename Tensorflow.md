@@ -47,3 +47,11 @@ make
 ```
 bazel build --config=opt //tensorflow/java:libtensorflow_jni
 ```
+This will drop for host arch (x86-64)
+
+```
+bazel build --config=opt //tensorflow/java:libtensorflow_jni \
+ --crosstool_top=//external:android/crosstool \
+ --host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
+ --cpu=armeabi-v7a
+```

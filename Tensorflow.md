@@ -41,3 +41,9 @@ cd build
 cmake -DCMAKE_BUILD_TYPE=Release ../tensorflow/contrib/cmake
 make
 ```
+
+## Build Tensorflow Mobile JNI
+
+```
+bazel build --config=opt //tensorflow/java:libtensorflow_jni
+```

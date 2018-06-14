@@ -46,7 +46,7 @@ make
 
 For Android-ARM (WIP)
 ```
-bazel build //tensorflow/contrib/android:libtensorflow_inference.so \
+bazel build --config=opt //tensorflow/contrib/android:libtensorflow_inference.so \
   --crosstool_top=//external:android/crosstool \
   --host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
   --cpu=armeabi-v7a

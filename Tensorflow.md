@@ -44,11 +44,18 @@ make
 
 ## Build Tensorflow Mobile JNI
 
-For Android-ARM (only 32bit)
+This only generates for 32bit ARM. AArch64 is not produced now.
+
+You need Android Ndk installed. This will be asked when running `./configure`
+
+Last option of `./configure` is `-march=native` but should give something like `-O2` that `clang` understands.
+
+Build:
 ```
 bazel build --config=opt //tensorflow/contrib/android:libtensorflow_inference.so \
   --crosstool_top=//external:android/crosstool \
   --host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
   --cpu=armeabi-v7a
 ```
+
 Output resides as something like `./bazel-tensorflow/bazel-out/armeabi-v7a-py3-opt/bin/tensorflow/contrib/android/libtensorflow_inference.so `

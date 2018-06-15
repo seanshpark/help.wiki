@@ -44,10 +44,11 @@ make
 
 ## Build Tensorflow Mobile JNI
 
-For Android-ARM (WIP)
+For Android-ARM (only 32bit)
 ```
 bazel build --config=opt //tensorflow/contrib/android:libtensorflow_inference.so \
   --crosstool_top=//external:android/crosstool \
   --host_crosstool_top=@bazel_tools//tools/cpp:toolchain \
   --cpu=armeabi-v7a
 ```
+Output resides as something like `./bazel-tensorflow/bazel-out/armeabi-v7a-py3-opt/bin/tensorflow/contrib/android/libtensorflow_inference.so `

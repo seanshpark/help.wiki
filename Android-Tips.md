@@ -13,12 +13,14 @@ Log to LogCat
 
 ...
 __android_log_print(ANDROID_LOG_DEBUG, "sometag", "test int = %d", testInt);
+...
+
 ```
 
 Ref
 - https://stackoverflow.com/questions/12159316/logging-values-of-variables-in-android-native-ndk
 
-## Connection Android device with adb
+## Connect Android device with adb
 
 Get this problem ?
 ```

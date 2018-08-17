@@ -20,5 +20,8 @@ docker run -it -v /volumeHost:/volumeDocker myimage bash
 - `docker rm container_id`
 - `docker rmi image_id`
 
+## Proxy
+https://docs.docker.com/v1.13/engine/admin/systemd/#http-proxy
+
 # Reference
 - https://docs.docker.com/engine/reference/commandline/run

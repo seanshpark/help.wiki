@@ -1,8 +1,9 @@
 # Basic
 
 Build with `Dockerfile`
+
 ```
-cat Dockerfile | docker build --build-arg UBUNTU_MIRROR="kr.archive.ubuntu.com" -t myimage -
+cat Dockerfile | docker build -t myimage -
 ```
 
 Run with image

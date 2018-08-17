@@ -23,6 +23,15 @@ docker run -it -v /volumeHost:/volumeDocker myimage bash
 ## Proxy
 https://docs.docker.com/v1.13/engine/admin/systemd/#http-proxy
 
+# Problem solving
+
+Disable `debconf` warnings:
+```
+ENV DEBIAN_FRONTEND=noninteractive
+```
+- https://github.com/jessfraz/dockerfiles/issues/12
+
+
 # Reference
 - https://docs.docker.com/engine/reference/commandline/run
 - https://vsupalov.com/cache-docker-build-dependencies-without-volume-mounting/

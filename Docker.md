@@ -15,7 +15,7 @@ docker run -it -v /volumeHost:/volumeDocker myimage bash
 
 - `docker images`
 - `docker images -a`
-- `docker images -f "dangling=true"
+- `docker images -f "dangling=true"`
 - `docker ps -a`
 - `docker rm container_id`
 - `docker rmi image_id`

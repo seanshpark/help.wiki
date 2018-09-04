@@ -16,14 +16,12 @@ Development
 * [.NET Core](https://github.com/seanshpark/help/wiki/dotnet)
 * [.NET CoreCLR Debugging](https://github.com/seanshpark/help/wiki/.NET-CoreCLR-Debugging)
 * [Graphics](https://github.com/seanshpark/help/wiki/Graphics)
+* [CMake](https://github.com/seanshpark/help/wiki/CMake)
 
 Neural Networks
 * [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
 * [Neural Networks inside](https://github.com/seanshpark/help/wiki/Nerual-Networks-inside)
 * [Tensorflow](https://github.com/seanshpark/help/wiki/Tensorflow)
-
-Dev sites (outside)
-* [CMake Variables](https://cmake.org/Wiki/CMake_Useful_Variables) (ext)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

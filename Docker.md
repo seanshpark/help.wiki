@@ -10,6 +10,11 @@ Build with `Dockerfile`
 cat Dockerfile | docker build -t myimage -
 ```
 
+Build with `Dockerfile` not using cache
+
+```
+cat Dockerfile | docker build --no-cache -t myimage -
+
 Run with image
 ```
 docker run -it -v /volumeHost:/volumeDocker myimage bash

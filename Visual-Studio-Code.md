@@ -3,6 +3,9 @@
 ```
 // Place your settings in this file to overwrite the default settings
 {
+    "http.proxyStrictSSL": false,
+    "http.proxy":"http://1.2.3.4:8080/",
+
     // Controls the font size in pixels.
     "editor.fontSize": 14,
     "editor.tabSize": 2,
@@ -38,13 +41,13 @@
         "*.cu": "cpp"
     },
 
-    // Suppress the warning that the .NET CLI is not on the path.
-    "csharp.suppressDotnetInstallWarning": true,
-    // Suppress the notification window to perform a 'dotnet restore' when dependencies can't be resolved.
-    "csharp.suppressDotnetRestoreNotification": true,
-
     // Controls whether inactive preprocessor blocks are colored differently than active code. This setting is ignored by the Tag Parser engine.
     "C_Cpp.dimInactiveRegions": false
+
+    , "editor.detectIndentation": false
+    , "[makefile]" : {
+      "editor.tabSize": 4
+    }
 
 }
 ```

@@ -33,6 +33,7 @@ Development Tools
 * [VirtualBox](https://github.com/seanshpark/help/wiki/VirtualBox)
 * [Docker](https://github.com/seanshpark/help/wiki/Docker)
 * [Valgrind](https://github.com/seanshpark/help/wiki/Valgrind)
+* [Doxygen](https://github.com/seanshpark/help/wiki/Doxygen)
 
 Measurements
 * [Disk performance](https://github.com/seanshpark/help/blob/master/documents/disk.performance.md)

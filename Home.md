@@ -17,7 +17,7 @@ Development
 * [.NET CoreCLR Debugging](https://github.com/seanshpark/help/wiki/.NET-CoreCLR-Debugging)
 * [Graphics](https://github.com/seanshpark/help/wiki/Graphics)
 * [CMake](https://github.com/seanshpark/help/wiki/CMake)
-* C++
+* [C++](https://github.com/seanshpark/help/wiki/Cxx)
 
 Neural Networks
 * [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)

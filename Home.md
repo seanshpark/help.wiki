@@ -8,6 +8,7 @@ Hobby
 * [Device customization](https://github.com/seanshpark/help/wiki/Device-customization)
 * [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
+* [ODroid XU4](https://github.com/seanshpark/help/wiki/ODroid-XU)
 
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)

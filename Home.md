@@ -10,6 +10,9 @@ Hobby
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
 * [ODroid XU4](https://github.com/seanshpark/help/wiki/ODroid-XU)
 
+Gist
+* https://gist.github.com/seanshpark
+
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
 * [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)

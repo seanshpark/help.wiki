@@ -4,7 +4,6 @@ Hobby
 * [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
 * [Raspberry Pi Tips](https://github.com/seanshpark/help/wiki/Raspberry-Pi-Tips)
 * [Raspberry Pi 2 Home Server](https://github.com/seanshpark/help/wiki/Raspberry-Pi-2-Home-server)
-* [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
 * [Device customization](https://github.com/seanshpark/help/wiki/Device-customization)
 * [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
@@ -25,6 +24,7 @@ Development
 * [C++](https://github.com/seanshpark/help/wiki/Cxx)
 
 Neural Networks
+* [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
 * [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
 * [Neural Networks inside](https://github.com/seanshpark/help/wiki/Nerual-Networks-inside)
 * [Tensorflow](https://github.com/seanshpark/help/wiki/Tensorflow)

@@ -58,4 +58,14 @@ bazel build --config=opt //tensorflow/contrib/android:libtensorflow_inference.so
   --cpu=armeabi-v7a
 ```
 
-Output resides as something like `./bazel-tensorflow/bazel-out/armeabi-v7a-py3-opt/bin/tensorflow/contrib/android/libtensorflow_inference.so `
+Output resides as something like `./bazel-tensorflow/bazel-out/armeabi-v7a-py3-opt/bin/tensorflow/contrib/android/libtensorflow_inference.so`
+
+## TFlite model JSON
+
+```
+flatc -t schema.fbs -- input_model.tflite
+```
+
+This will create a input_model.json
+
+- https://stackoverflow.com/questions/50646958/how-to-know-tensorflow-lite-models-input-output-feature-info

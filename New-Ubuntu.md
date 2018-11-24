@@ -56,6 +56,10 @@ sudo mkfs.ext4 /dev/sdb1
 sudo mount -a
 ```
 
+## Swap on Ubuntu 18.04
+
+- https://bogdancornianu.com/change-swap-size-in-ubuntu/
+
 ## Samba
 
 ```

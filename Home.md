@@ -1,5 +1,8 @@
 # Help!
 
+Gist
+* https://gist.github.com/seanshpark
+
 Hobby
 * [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
 * [Raspberry Pi Tips](https://github.com/seanshpark/help/wiki/Raspberry-Pi-Tips)
@@ -8,9 +11,6 @@ Hobby
 * [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
 * [ODroid XU4](https://github.com/seanshpark/help/wiki/ODroid-XU)
-
-Gist
-* https://gist.github.com/seanshpark
 
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
@@ -23,11 +23,8 @@ Development
 * [CMake](https://github.com/seanshpark/help/wiki/CMake)
 * [C++](https://github.com/seanshpark/help/wiki/Cxx)
 
-Neural Networks
-* [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
-* [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
-* [Neural Networks inside](https://github.com/seanshpark/help/wiki/Nerual-Networks-inside)
-* [Tensorflow](https://github.com/seanshpark/help/wiki/Tensorflow)
+Environment
+* [tmux](https://github.com/seanshpark/help/wiki/tmux)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)
@@ -40,6 +37,13 @@ Development Tools
 * [Docker](https://github.com/seanshpark/help/wiki/Docker)
 * [Valgrind](https://github.com/seanshpark/help/wiki/Valgrind)
 * [Doxygen](https://github.com/seanshpark/help/wiki/Doxygen)
+
+Neural Networks
+* [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)
+* [Neural Networks for All](https://github.com/seanshpark/help/wiki/%22Neural-Networks-for-All%22-Lectures-from-Sung-Kim)
+* [Neural Networks inside](https://github.com/seanshpark/help/wiki/Nerual-Networks-inside)
+* [Tensorflow](https://github.com/seanshpark/help/wiki/Tensorflow)
+
 
 Measurements
 * [Disk performance](https://github.com/seanshpark/help/blob/master/documents/disk.performance.md)

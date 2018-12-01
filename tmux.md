@@ -1,0 +1,12 @@
+Manual
+- http://man.openbsd.org/OpenBSD-current/man1/tmux.1
+
+Status bar color
+- https://unix.stackexchange.com/questions/60968/tmux-bottom-bar-color-change
+
+`~/.tmux.conf` file as
+```
+set -g default-terminal "screen-256color"
+set -g status-bg "colour33"
+set -g status-fg "white"
+```

@@ -10,3 +10,6 @@ set -g default-terminal "screen-256color"
 set -g status-bg "colour33"
 set -g status-fg "white"
 ```
+
+Tutorial
+- https://www.linode.com/docs/networking/ssh/persistent-terminal-sessions-with-tmux/

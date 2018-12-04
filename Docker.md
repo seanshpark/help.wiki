@@ -42,7 +42,7 @@ docker.someservice.com/v2/_catalog?n=100&last=100
 ```
 
 ```
-docker.someservice.com/v2/star/(name)/tags/list
+docker.someservice.com/v2/(name/sub)/tags/list
 ```
 
 # Problem solving

@@ -32,6 +32,18 @@ docker run -it -v /volumeHost:/volumeDocker myimage bash
 ## Proxy
 https://docs.docker.com/v1.13/engine/admin/systemd/#http-proxy
 
+# Query
+
+```
+docker.someservice.com/v2/_catalog
+docker.someservice.com/v2/_catalog?n=100
+docker.someservice.com/v2/_catalog?n=100&last=100
+```
+
+```
+docker.someservice.com/v2/star/(name)/tags/list
+```
+
 # Problem solving
 
 Disable `debconf` warnings:

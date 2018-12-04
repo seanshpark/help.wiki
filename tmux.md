@@ -11,5 +11,11 @@ set -g status-bg "colour33"
 set -g status-fg "white"
 ```
 
+Lots of history
+```
+set -g history-limit 8192
+```
+
 Tutorial
 - https://www.linode.com/docs/networking/ssh/persistent-terminal-sessions-with-tmux/
+

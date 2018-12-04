@@ -14,6 +14,7 @@ Build with `Dockerfile` not using cache
 
 ```
 cat Dockerfile | docker build --no-cache -t myimage -
+```
 
 Run with image
 ```

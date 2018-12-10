@@ -71,5 +71,5 @@ This will create a input_model.json
 - https://stackoverflow.com/questions/50646958/how-to-know-tensorflow-lite-models-input-output-feature-info
 
 # Paper
-- https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45166.pdf
+- https://static.googleusercontent.com/media/research.google.com/en/pubs/archive/45166.pdf
 - https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf

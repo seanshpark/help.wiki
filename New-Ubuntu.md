@@ -121,6 +121,11 @@ from https://ubuntuforums.org/showthread.php?t=2268135
 sudo dumpe2fs /dev/sda1 | grep -e 'Block size'
 ```
 
+#### restart samba
+```
+sudo systemctl restart smbd
+```
+
 ## NFS
 
 reference

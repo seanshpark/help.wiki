@@ -34,6 +34,18 @@ And fix file attribbute
 chmod 600 ~/.ssh/authorized_keys
 ```
 
+## Time zone
+
+```
+sudo timedatectl set-timezone Asia/Seoul
+```
+
+Check
+```
+timedatectl
+```
+
+
 ## New storage disk
 
 ```

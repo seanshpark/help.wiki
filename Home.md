@@ -25,6 +25,7 @@ Development
 
 Environment
 * [tmux](https://github.com/seanshpark/help/wiki/tmux)
+* [nvidia](https://github.com/seanshpark/help/wiki/nvidia)
 
 Development Tools
 * [.NET and Visual Studio](https://github.com/seanshpark/help/wiki/dotnet-and-visual-studio)

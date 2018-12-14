@@ -20,8 +20,15 @@ auto install
 sudo ubuntu-drivers autoinstall
 ```
 
-## cuda tool kit
+## cuda tool kit 10.0
+- https://developer.nvidia.com/cuda-downloads
+
+```
+
+## cuda tool kit 9.1
 ```
 sudo apt install nvidia-cuda-toolkit
 ```
+
+
 

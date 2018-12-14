@@ -23,8 +23,21 @@ sudo ubuntu-drivers autoinstall
 ## cuda tool kit 10.0
 - https://developer.nvidia.com/cuda-downloads
 ```
-TBD
+sudo ./cuda_10.0.130_410.48_linux.run
 ```
+
+message
+> Please make sure that
+>  -   PATH includes /usr/local/cuda-10.0/bin
+>  -   LD_LIBRARY_PATH includes /usr/local/cuda-10.0/lib64, or, add /usr/local/cuda-10.0/lib64 to /etc/ld.so.conf and run ldconfig as root
+>
+> To uninstall the CUDA Toolkit, run the uninstall script in /usr/local/cuda-10.0/bin
+> To uninstall the NVIDIA Driver, run nvidia-uninstall
+> 
+> Please see CUDA_Installation_Guide_Linux.pdf in /usr/local/cuda-10.0/doc/pdf for detailed information on setting up CUDA.
+> 
+> Logfile is /tmp/cuda_install_7988.log
+
 
 ## cuda tool kit 9.1
 ```

@@ -39,6 +39,23 @@ message
 > Logfile is /tmp/cuda_install_7988.log
 
 
+A test
+```
+ ./matrixMulCUBLAS
+[Matrix Multiply CUBLAS] - Starting...
+GPU Device 0: "GeForce GTX 1050 Ti" with compute capability 6.1
+
+GPU Device 0: "GeForce GTX 1050 Ti" with compute capability 6.1
+
+MatrixA(640,480), MatrixB(480,320), MatrixC(640,320)
+Computing result using CUBLAS...done.
+Performance= 1201.25 GFlop/s, Time= 0.164 msec, Size= 196608000 Ops
+Computing result using host CPU...done.
+Comparing CUBLAS Matrix Multiply with CPU results: PASS
+
+NOTE: The CUDA Samples are not meant for performance measurements. Results may vary when GPU Boost is enabled.
+```
+
 ## cuda tool kit 9.1
 ```
 sudo apt install nvidia-cuda-toolkit

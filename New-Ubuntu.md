@@ -249,7 +249,7 @@ sudo dpkg --configure -a
 
 ## Drivers
 
-#### nvidia
+### nvidia
 
 install detector
 ```

@@ -65,6 +65,15 @@ add `/usr/local/cuda/lib64` to `/etc/ld.so.conf/cuda.conf` and
 ```
 sudo ldconfig
 ```
+#### Test
+
+```
+cp -R /usr/src/cudnn_samples_v7/mnistCUDNN ~/work/.
+cd ~/work/mnistCUDNN 
+make clean
+make
+./mnistCUDNN
+```
 
 ## cuda tool kit 9.1
 ```

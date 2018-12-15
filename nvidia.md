@@ -1,24 +1,26 @@
-## Install
-(what is this?)
+## Install drivers
+
+Download driver from:
+- https://www.nvidia.com/content/DriverDownload-March2009/confirmation.php?url=/XFree86/Linux-x86_64/410.78/NVIDIA-Linux-x86_64-410.78.run&lang=us&type=TITAN
+
 ```
-sudo apt install ubuntu-drivers-common
+sudo bash NVIDIA-Linux-x86_64-410.78.run
 ```
+need to disable nouveau, run script will detect and disable by adding to blacklist.
+
+update initramfs to apply.
 ```
-ubuntu-drivers devices
+sudo update-initramfs -u
 ```
-this shows something like this
+reboot. screen may go to black empty. login with terminal.
+
+re-run
 ```
-== /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0 ==
-modalias : pci:v000010DEd00001C82sv000010DEsd000011BFbc03sc00i00
-vendor   : NVIDIA Corporation
-model    : GP107 [GeForce GTX 1050 Ti]
-driver   : nvidia-driver-390 - distro non-free recommended
-driver   : xserver-xorg-video-nouveau - distro free builtin
+sudo bash NVIDIA-Linux-x86_64-410.78.run
 ```
-auto install
-```
-sudo ubuntu-drivers autoinstall
-```
+
+reboot again.
+
 
 ## cuda tool kit 10.0
 - https://developer.nvidia.com/cuda-downloads

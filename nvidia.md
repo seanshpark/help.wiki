@@ -40,6 +40,7 @@ message
 > 
 > Logfile is /tmp/cuda_install_7988.log
 
+> To uninstall the CUDA Toolkit, run the uninstall script in /usr/local/cuda-10.0/bin
 
 A test
 ```

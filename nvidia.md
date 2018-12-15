@@ -56,6 +56,15 @@ Comparing CUBLAS Matrix Multiply with CPU results: PASS
 
 NOTE: The CUDA Samples are not meant for performance measurements. Results may vary when GPU Boost is enabled.
 ```
+## cuDNN
+```
+sudo tar xvf cudnn-10.0-linux-x64-v7.4.1.5.tgz -C /usr/local
+```
+
+add `/usr/local/cuda/lib64` to `/etc/ld.so.conf/cuda.conf` and
+```
+sudo ldconfig
+```
 
 ## cuda tool kit 9.1
 ```

@@ -33,6 +33,12 @@ c.NotebookApp.open_browser = False
 c.NotebookApp.password = u'sha1:whatever-the-result'
 c.NotebookApp.port = 3010
 ```
+
+to run without apache proxy
+```
+c.NotebookApp.ip = '192.168.1.100'
+```
+
 ### set apache2 proxy to foward to internet
 ```
         ProxyPass /jupyter http://127.0.0.1:3010/jupyter

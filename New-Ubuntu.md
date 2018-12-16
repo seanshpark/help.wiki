@@ -251,29 +251,7 @@ sudo dpkg --configure -a
 
 ### nvidia
 
-install detector
-```
-sudo apt install ubuntu-drivers-common
-```
-
-check drivers
-```
-ubuntu-drivers devices
-```
-result something like this
-```
-== /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0 ==
-modalias : pci:v000010DEd00001C82sv000010DEsd000011BFbc03sc00i00
-vendor   : NVIDIA Corporation
-model    : GP107 [GeForce GTX 1050 Ti]
-driver   : nvidia-driver-390 - distro non-free recommended
-driver   : xserver-xorg-video-nouveau - distro free builtin
-```
-auto-install
-```
-sudo ubuntu-drivers autoinstall
-```
-
+Check this: (nvidia)[https://github.com/seanshpark/help/wiki/nvidia] page
 
 ## annoying things
 

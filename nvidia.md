@@ -24,6 +24,10 @@ reboot again.
 
 ## cuda tool kit 10.0
 - https://developer.nvidia.com/cuda-downloads
+- need `nouveau` removed
+- `nouveau` seems to make problems with some hardware and keeps segmentation fault, logs in `dmesg`
+- this keeps booting and shutdown pretty long... :(
+
 ```
 sudo ./cuda_10.0.130_410.48_linux.run
 ```

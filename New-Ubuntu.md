@@ -251,7 +251,7 @@ sudo dpkg --configure -a
 
 ### nvidia
 
-Check this: (nvidia)[https://github.com/seanshpark/help/wiki/nvidia] page
+Check this: [nvidia](https://github.com/seanshpark/help/wiki/nvidia) page
 
 ## annoying things
 

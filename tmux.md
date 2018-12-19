@@ -16,6 +16,12 @@ Lots of history
 set -g history-limit 8192
 ```
 
+Use mouse
+```
+set -g mouse on
+```
+- mouse selection is not working as it used to. cannot use in os-x
+
 Tutorial
 - https://www.linode.com/docs/networking/ssh/persistent-terminal-sessions-with-tmux/
 

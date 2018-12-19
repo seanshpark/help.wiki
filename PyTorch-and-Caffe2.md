@@ -17,9 +17,11 @@ Use build from source
 #!/bin/bash
 
 PYTORCH_HOME=(folder to pythorch)
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PYTORCH_HOME/build/caffe2/python
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PYTORCH_HOME/build/torch/lib
+
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PYTORCH_HOME/build/lib.linux-x86_64-2.7/caffe2/python
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$PYTORCH_HOME/build/lib.linux-x86_64-2.7/torch/lib
+
 export PYTHONPATH=$PYTHONPATH:$PYTORCH_HOME/build
 
-python ./test.py
+python $1 $2 $3 $4 $5
 ```

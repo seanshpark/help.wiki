@@ -194,6 +194,21 @@ sync time
 sudo ntpdate ntp.ubuntu.com
 ```
 
+## Boot X, Non-X ubuntu 16.04
+
+Text
+```
+sudo systemctl set-default multi-user.target
+```
+X
+```
+sudo systemctl set-default graphical.target
+```
+Get
+```
+sudo systemctl get-default
+```
+
 ## Web server
 https://www.stewright.me/2012/09/tutorial-install-apache-php-and-mysql-on-raspberry-pi/
 ```

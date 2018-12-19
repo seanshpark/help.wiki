@@ -18,6 +18,10 @@ After install and then change
 sudo update-alternatives --set python /usr/bin/python3
 ```
 
+required python packages
+```
+pip install --user keras_preprocessing
+```
 
 # Build
 

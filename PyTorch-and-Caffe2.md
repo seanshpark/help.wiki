@@ -1,3 +1,17 @@
+## Packages
+```
+
+sudo apt-get install libgoogle-glog-dev libgtest-dev libgflags-dev \
+      libiomp-dev libleveldb-dev liblmdb-dev libopencv-dev libopenmpi-dev \
+      libsnappy-dev libprotobuf-dev
+
+sudo apt-get install openmpi-bin  protobuf-compiler
+sudo apt-get install python-dev python-pip
+
+pip install --user future numpy protobuf typing hypothesis
+pip install --user pyyaml image tqdm scikit-image
+```
+
 ## Build
 
 ```

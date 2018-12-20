@@ -200,13 +200,17 @@ Text
 ```
 sudo systemctl set-default multi-user.target
 ```
-X
+X dm
 ```
 sudo systemctl set-default graphical.target
 ```
 Get
 ```
 sudo systemctl get-default
+```
+Reinstall
+```
+sudo apt-get install --reinstall ubuntu-desktop
 ```
 
 ## Web server

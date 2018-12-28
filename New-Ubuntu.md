@@ -230,6 +230,13 @@ sudo apt-get install php5-mysql
 sudo apt-get install mysql-server mysql-client
 ```
 
+## Change boot message
+
+```
+cd /etc/update-motd.d/
+```
+Edit whatever the files inside
+
 ## Adding new user
 
 ```

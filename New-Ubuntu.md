@@ -230,7 +230,7 @@ sudo apt-get install php5-mysql
 sudo apt-get install mysql-server mysql-client
 ```
 
-## Change boot message
+## Change logon welcome message
 
 ```
 cd /etc/update-motd.d/

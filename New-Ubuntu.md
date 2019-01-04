@@ -75,9 +75,11 @@ sudo mount -a
 - https://bogdancornianu.com/change-swap-size-in-ubuntu/
 
 ```
-sudo swapoff -a
 # make 8G swap
-sudo dd if=/dev/zero of=/var/swapfile bs=1G count=8
+sudo dd if=/dev/zero of=/var/swapfile bs=2048 count=4194304
+sudo chmod 600 /var/swapfile
+
+sudo swapoff -a
 sudo mkswap /var/swapfile
 sudo swapon /var/swapfile
 grep SwapTotal /proc/meminfo

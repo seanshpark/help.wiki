@@ -12,6 +12,12 @@ update initramfs to apply.
 ```
 sudo update-initramfs -u
 ```
+
+disable graphic ui
+```
+sudo systemctl set-default multi-user.target
+```
+
 reboot. screen may go to black empty. login with terminal.
 
 re-run
@@ -19,8 +25,12 @@ re-run
 sudo bash NVIDIA-Linux-x86_64-410.78.run
 ```
 
-reboot again.
+enable gui
+```
+sudo systemctl set-default graphical.target
+```
 
+reboot again.
 
 ## cuda tool kit 10.0
 - https://developer.nvidia.com/cuda-downloads

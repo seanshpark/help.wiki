@@ -21,6 +21,7 @@
    * http://cs231n.stanford.edu/
    * https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv
 * http://hunkim.github.io/ml/
+* https://cognitivedemons.wordpress.com/2017/07/06/a-neural-network-in-10-lines-of-c-code/
 
 * PyTorch
    * http://www.navisphere.net/6003/learning-pytorch-with-examples-2-autograd/

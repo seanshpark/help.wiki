@@ -2,6 +2,7 @@
 
 Download driver from:
 - https://www.nvidia.com/content/DriverDownload-March2009/confirmation.php?url=/XFree86/Linux-x86_64/410.78/NVIDIA-Linux-x86_64-410.78.run&lang=us&type=TITAN
+- or from https://www.nvidia.com for your Card
 
 ```
 sudo bash NVIDIA-Linux-x86_64-410.78.run

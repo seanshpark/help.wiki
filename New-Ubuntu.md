@@ -70,6 +70,12 @@ sudo mkfs.ext4 /dev/sdb1
 sudo mount -a
 ```
 
+### show disks
+
+```
+lsblk -o +UUID,MODEL,MOUNTPOINT,SIZE
+```
+
 ## Swap on Ubuntu 18.04
 
 - https://bogdancornianu.com/change-swap-size-in-ubuntu/

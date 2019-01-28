@@ -26,6 +26,11 @@
 * PyTorch
    * http://www.navisphere.net/6003/learning-pytorch-with-examples-2-autograd/
 
+* CTC
+   * https://towardsdatascience.com/intuitively-understanding-connectionist-temporal-classification-3797e43a86c
+   * https://medium.com/corti-ai/ctc-networks-and-language-models-prefix-beam-search-explained-c11d1ee23306
+
+
 ## Projects, Codes
 
 * https://github.com/tiny-dnn/tiny-dnn

@@ -77,3 +77,6 @@ This will create a input_model.json
 # Paper
 - https://static.googleusercontent.com/media/research.google.com/en/pubs/archive/45166.pdf
 - https://www.usenix.org/system/files/conference/osdi16/osdi16-abadi.pdf
+
+# Models
+- https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/models.md

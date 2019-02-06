@@ -1,5 +1,12 @@
 ## PC
 - TBA
 
+## Toy
+* [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
+* [Raspberry Pi Tips](https://github.com/seanshpark/help/wiki/Raspberry-Pi-Tips)
+* [Raspberry Pi 2 Home Server](https://github.com/seanshpark/help/wiki/Raspberry-Pi-2-Home-server)
+* [ODroid XU4](https://github.com/seanshpark/help/wiki/ODroid-XU)
+* [Device customization](https://github.com/seanshpark/help/wiki/Device-customization)
+
 ## Network
 - https://gzhls.at/blob/ldb/b/6/3/7/4f099abf9a61b1540e662156151f6f24989f.pdf

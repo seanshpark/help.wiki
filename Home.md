@@ -4,13 +4,8 @@ Gist
 * https://gist.github.com/seanshpark
 
 Hobby
-* [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
-* [Raspberry Pi Tips](https://github.com/seanshpark/help/wiki/Raspberry-Pi-Tips)
-* [Raspberry Pi 2 Home Server](https://github.com/seanshpark/help/wiki/Raspberry-Pi-2-Home-server)
-* [Device customization](https://github.com/seanshpark/help/wiki/Device-customization)
 * [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
-* [ODroid XU4](https://github.com/seanshpark/help/wiki/ODroid-XU)
 
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
@@ -51,6 +46,7 @@ Measurements
 
 Hardware
 * [Gear](https://github.com/seanshpark/help/wiki/Gear)
+* TBA
 
 Old things in documents
 * https://github.com/seanshpark/help/tree/master/documents

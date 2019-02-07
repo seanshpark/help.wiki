@@ -148,7 +148,7 @@ $ git push http://example.com/repo.git
 
 from : https://git-scm.com/docs/git-credential-cache
 
-### user .gitignore
+### User .gitignore
 
 To set User level `.gitignore`,
 

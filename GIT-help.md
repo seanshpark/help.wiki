@@ -147,3 +147,14 @@ $ git push http://example.com/repo.git
 ```
 
 from : https://git-scm.com/docs/git-credential-cache
+
+### user .gitignore
+
+To set User level `.gitignore`,
+
+Edit `~/.gitignore_global` and add files to ignore to all git projects in User level.
+
+And run
+```
+git config --global core.excludesfile ~/.gitignore_global
+```

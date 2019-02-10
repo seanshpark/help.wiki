@@ -46,6 +46,8 @@ c.NotebookApp.ip = '192.168.1.100'
 ```
 
 ### service
+
+Create a file
 ```
 /etc/systemd/system/jupyter.service
 ```
@@ -67,8 +69,10 @@ RestartSec=30
 WantedBy=multi-user.target
 ```
 
-### restart
+### register and restart
 ```
 sudo systemctl restart apache2
+sudo systemctl reenable jupyter.service
 sudo systemctl restart jupyter.service
 ```
+

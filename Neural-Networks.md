@@ -6,6 +6,10 @@
 
 * [Neural Networks with FANN](https://github.com/seanshpark/help/wiki/Neural-Networks-FANN)
 
+## Papers
+
+* [RefineNet](https://arxiv.org/pdf/1611.06612.pdf)
+
 ## Books
 
 * http://neuralnetworksanddeeplearning.com/index.html

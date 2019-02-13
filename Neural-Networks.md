@@ -11,6 +11,7 @@
 * [Microsoft COCO](https://arxiv.org/pdf/1405.0312.pdf)
 * [RefineNet](https://arxiv.org/pdf/1611.06612.pdf)
 * [RefineDet](https://arxiv.org/abs/1711.06897v1)
+* https://pdfs.semanticscholar.org/1b4f/fd5eee8f49b3bfa059b4f54d6960247d2aa8.pdf
 
 
 ## Books

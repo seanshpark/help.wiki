@@ -46,6 +46,10 @@
    * https://towardsdatascience.com/intuitively-understanding-connectionist-temporal-classification-3797e43a86c
    * https://medium.com/corti-ai/ctc-networks-and-language-models-prefix-beam-search-explained-c11d1ee23306
 
+## Visualize
+- Netron
+- https://josephpcohen.com/w/visualizing-cnn-architectures-side-by-side-with-mxnet/
+
 ## Samples
 
 * https://github.com/huangzehao/SimpleNeuralNetwork

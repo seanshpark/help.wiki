@@ -9,6 +9,7 @@
 ## Papers
 
 * [RefineNet](https://arxiv.org/pdf/1611.06612.pdf)
+* [RefineDet](https://arxiv.org/abs/1711.06897v1)
 
 ## Books
 

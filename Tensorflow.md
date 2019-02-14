@@ -80,3 +80,5 @@ This will create a input_model.json
 
 # Models
 - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/models.md
+- https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet_v1.md
+- https://www.tensorflow.org/lite/models

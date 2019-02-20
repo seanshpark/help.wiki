@@ -13,6 +13,9 @@
 * [RefineDet](https://arxiv.org/abs/1711.06897v1)
 * https://pdfs.semanticscholar.org/1b4f/fd5eee8f49b3bfa059b4f54d6960247d2aa8.pdf
 
+## Related Workshop and others
+
+* https://www.c4ml.org/
 
 ## Books
 

@@ -34,6 +34,7 @@ Development Tools
 * [Docker](https://github.com/seanshpark/help/wiki/Docker)
 * [Valgrind](https://github.com/seanshpark/help/wiki/Valgrind)
 * [Doxygen](https://github.com/seanshpark/help/wiki/Doxygen)
+* [Bazel](https://github.com/seanshpark/help/wiki/Bazel)
 
 Neural Networks
 * [Neural Networks](https://github.com/seanshpark/help/wiki/Neural-Networks)

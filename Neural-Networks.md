@@ -50,6 +50,8 @@
    * https://medium.com/corti-ai/ctc-networks-and-language-models-prefix-beam-search-explained-c11d1ee23306
 * TVM
    * https://drive.google.com/file/d/1xx8Fj3q71MnFKz1XXG-tdiSUlrAoucru/view
+* XLA
+   * https://drive.google.com/file/d/1AfNoznbCIejQLErblXF7CV_Wk4cJypuC/view
 
 ## Visualize
 - Netron

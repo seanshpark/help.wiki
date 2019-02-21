@@ -48,6 +48,8 @@
 * CTC
    * https://towardsdatascience.com/intuitively-understanding-connectionist-temporal-classification-3797e43a86c
    * https://medium.com/corti-ai/ctc-networks-and-language-models-prefix-beam-search-explained-c11d1ee23306
+* TVM
+   * https://drive.google.com/file/d/1xx8Fj3q71MnFKz1XXG-tdiSUlrAoucru/view
 
 ## Visualize
 - Netron

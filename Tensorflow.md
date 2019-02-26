@@ -20,7 +20,9 @@ sudo update-alternatives --set python /usr/bin/python3
 
 required python packages
 ```
-pip install --user keras_preprocessing
+pip install -U --user pip six numpy wheel mock
+pip install -U --user keras_applications==1.0.6 --no-deps
+pip install -U --user keras_preprocessing==1.0.5 --no-deps
 ```
 
 # Build
@@ -31,8 +33,8 @@ pip install --user keras_preprocessing
 bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
-pip uninstall /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp35m-linux_x86_64.whl
-pip install /tmp/tensorflow_pkg/tensorflow-1.8.0-cp35-cp35m-linux_x86_64.whl --user
+pip uninstall /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl
+pip install /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl --user
 ```
 Ref: https://www.tensorflow.org/install/install_sources
 

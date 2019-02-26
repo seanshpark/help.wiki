@@ -40,6 +40,8 @@
 ## Projects, Codes
 
 * https://github.com/tiny-dnn/tiny-dnn
+* http://tensor-compiler.org/
+* http://tiramisu-compiler.org/
 
 ## Blogs, presentations
 * RCNN

@@ -62,3 +62,4 @@ Hot documents
 
 Rest!
 * https://xkcd.com/927/
+* https://codingcompetitions.withgoogle.com/kickstart

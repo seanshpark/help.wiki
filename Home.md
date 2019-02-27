@@ -6,6 +6,7 @@ Gist
 Hobby
 * [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
+* [Colours! 2^](https://material.io/design/color/the-color-system.html)
 
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)

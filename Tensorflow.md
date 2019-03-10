@@ -85,3 +85,6 @@ This will create a input_model.json
 - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/lite/g3doc/models.md
 - https://github.com/tensorflow/models/blob/master/research/slim/nets/mobilenet_v1.md
 - https://www.tensorflow.org/lite/models
+
+# Learning TF
+- [TensorFlow Dev Summit 2019](https://www.youtube.com/playlist?list=PLQY2H8rRoyvzoUYI26kHmKSJBedn3SQuB)

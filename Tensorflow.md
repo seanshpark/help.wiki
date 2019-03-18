@@ -38,6 +38,16 @@ pip install /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl --
 ```
 Ref: https://www.tensorflow.org/install/install_sources
 
+
+### Debug build
+```
+bazel build --copt=-O -c dbg -c opt //tensorflow/tools/pip_package:build_pip_package
+```
+for `label_image` example program,
+```
+bazel build --copt=-O -c dbg -c opt tensorflow/examples/label_image/...
+```
+
 ## Build with CMake
 
 ```

@@ -101,6 +101,14 @@ sudo smbpasswd -a maxwell
 sudo vi /etc/samba/smb.conf
 ```
 
+For smb only accounts
+```
+# add dummy account
+sudo adduser --no-create-home --disabled-password --disabled-login smbusername
+# add smb account 
+sudo smbpasswd -a smbusername
+```
+
 #### fix to preserve file attributes
 
 add to global

@@ -1,3 +1,9 @@
+# GPU
+
+## OpenCL
+
+- https://sites.google.com/site/csc8820/opencl-basics/opencl-concepts
+
 # Common Graphics for x86 PC and RPi2/3
 For both Ubuntu with/without X11 and Raspberry Pi 2/3 on Ubuntu
 

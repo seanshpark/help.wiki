@@ -3,6 +3,9 @@
 Want to open multiple instances of Android Studio
 - https://github.com/seanshpark/help/wiki/GIT-help
 
+## Resource Download
+- https://developer.android.com/design/downloads/index.html
+
 ## Debugging
 
 Log to LogCat

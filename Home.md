@@ -19,6 +19,7 @@ Development
 * [CMake](https://github.com/seanshpark/help/wiki/CMake)
 * [C++](https://github.com/seanshpark/help/wiki/Cxx)
 * [Compiler](https://github.com/seanshpark/help/wiki/Compiler)
+* [Android Tips](https://github.com/seanshpark/help/wiki/Android-Tips)
 
 Environment
 * [tmux](https://github.com/seanshpark/help/wiki/tmux)

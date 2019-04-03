@@ -44,6 +44,7 @@ Neural Networks
 * [Neural Networks inside](https://github.com/seanshpark/help/wiki/Nerual-Networks-inside)
 * [Tensorflow](https://github.com/seanshpark/help/wiki/Tensorflow)
 * [PyTorch and Caffe2](https://github.com/seanshpark/help/wiki/PyTorch-and-Caffe2)
+* [NPU](https://github.com/seanshpark/help/wiki/NPU)
 
 Measurements
 * [Disk performance](https://github.com/seanshpark/help/blob/master/documents/disk.performance.md)

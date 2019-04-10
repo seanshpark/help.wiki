@@ -33,6 +33,21 @@ sudo systemctl set-default graphical.target
 
 reboot again.
 
+
+## cuda tool kit 10.1
+(2019-04-10)
+```
+wget https://developer.nvidia.com/compute/cuda/10.1/Prod/local_installers/cuda_10.1.105_418.39_linux.run
+
+sudo sh cuda_10.1.105_418.39_linux.run
+```
+
+Result
+- There is another attempt to install the driver
+- As it is loaded and used, this fails
+- cuda 10.1 installation is success 
+
+
 ## cuda tool kit 10.0
 - https://developer.nvidia.com/cuda-downloads
 - need `nouveau` removed

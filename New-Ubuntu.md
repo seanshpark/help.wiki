@@ -474,3 +474,14 @@ https_proxy=127.0.0.1:8080
 ```
 
 ref: https://stackoverflow.com/questions/11211705/setting-proxy-in-wget
+
+# Tweaking
+
+## Caps lock to Ctrl
+
+```
+sudo apt install gnome-tweak-tool
+```
+```
+Gnome Tweaks -> Keyboard & Mouse -> Additional Layout Options -> Caps Lock key behavior.
+```

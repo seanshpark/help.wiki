@@ -485,3 +485,17 @@ sudo apt install gnome-tweak-tool
 ```
 Gnome Tweaks -> Keyboard & Mouse -> Additional Layout Options -> Caps Lock key behavior.
 ```
+## Disable USB automounting
+
+https://help.ubuntu.com/community/Mount/USB
+
+1 Run
+   ```
+   dconf-editor
+   ```
+2 Open
+- `org - gnome - desktop - media-handling`
+
+3 Turn off/on switch
+
+

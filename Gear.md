@@ -1,9 +1,9 @@
 ## PC
 - TBA
 
-## Mac BT Keyboard
+## Apple Magic Keyboard
 
-Using this in Windows10
+Using this in Windows10 with BT connection
 - Install WinA1314, now https://github.com/samartzidis/WinAppleKey driver
 
 ## Toy

@@ -4,7 +4,8 @@
 ## Apple Magic Keyboard
 
 Using this in Windows10 with BT connection
-- Install WinA1314, now https://github.com/samartzidis/WinAppleKey driver
+- Install WinA1314 https://github.com/jsakamoto/WinA1314
+- what is this? https://github.com/samartzidis/WinAppleKey
 
 ## Toy
 * [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)

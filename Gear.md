@@ -1,6 +1,11 @@
 ## PC
 - TBA
 
+## Mac BT Keyboard
+
+Using this in Windows10
+- Install WinA1314, now https://github.com/samartzidis/WinAppleKey driver
+
 ## Toy
 * [Raspberry Pi, 2, 3](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
 * [Raspberry Pi Tips](https://github.com/seanshpark/help/wiki/Raspberry-Pi-Tips)

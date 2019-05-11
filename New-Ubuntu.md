@@ -256,6 +256,14 @@ sudo apt-get install libapache2-mod-php5 php php-pear php5-xcache
 sudo apt-get install php5-mysql
 sudo apt-get install mysql-server mysql-client
 ```
+### Bigger font size for mobile view of directory listing
+
+1. Add `mobile.conf` at `conf-available` folder with
+   ```
+   IndexHeadInsert "<meta name='viewport' content='width=device-width, initial-scale=1'>"
+   ```
+2. Make an alias of this file in `conf-enabled` folder
+3. restart apache2
 
 ## Change logon welcome message
 

@@ -1,3 +1,14 @@
+## Setup with Ubuntu 18.04 LTS
+
+### Ubuntu Server aarch64 now available
+- https://www.ubuntu.com/download/iot/raspberry-pi-2-3
+
+### raspi-config
+
+Download from https://archive.raspberrypi.org/debian/pool/main/r/raspi-config/
+
+Follow https://askubuntu.com/questions/1130052/enable-i2c-on-raspberry-pi-ubuntu
+
 ## Setup with Ubuntu Mate 16.04 LTS 
 * https://ubuntu-mate.org/raspberry-pi/
 * https://ubuntu-pi-flavour-maker.org/download/

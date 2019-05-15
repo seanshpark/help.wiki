@@ -51,6 +51,7 @@ Measurements
 
 Hardware
 * [Gear](https://github.com/seanshpark/help/wiki/Gear)
+* [Raspberry-Pi](https://github.com/seanshpark/help/wiki/Raspberry-Pi)
 * TBA
 
 Old things in documents

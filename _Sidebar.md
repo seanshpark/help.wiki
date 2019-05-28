@@ -3,3 +3,4 @@
 * [New Windows 10](https://github.com/seanshpark/help/wiki/New-Windows-10)
 * [Mac settings](https://github.com/seanshpark/help/wiki/Mac-settings)
 * [Docker](https://github.com/seanshpark/help/wiki/Docker)
+* [Music](https://github.com/seanshpark/help/wiki/Music)

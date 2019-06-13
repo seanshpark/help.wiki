@@ -63,6 +63,7 @@ Old documents for history
 Hot documents
 * https://monoinfinito.wordpress.com/series/exception-handling-in-c/
 * http://mattwarren.org/2017/03/23/Hitchhikers-Guide-to-the-CoreCLR-Source-Code/
+* https://www.d2l.ai/index.html
 
 Rest!
 * https://xkcd.com/927/

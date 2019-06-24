@@ -36,39 +36,57 @@ sudo chroot $HOME/v/rootfs/arm-xenial/ apt-get -y upgrade
 
 ### 1) get the source
 ```
-cd $HOME/v/src
+cd $HOME/github/seanshpark
 git clone git@github.com:seanshpark/llvm.git
+   git remote add ups git@github.com:llvm-mirror/llvm
+
 cd llvm/tools
 git clone git@github.com:seanshpark/clang.git
+   git remote add ups git@github.com:llvm-mirror/clang
 git clone git@github.com:seanshpark/lldb.git
+   git remote add ups git@github.com:llvm-mirror/lldb
+
+cd llvm/projects
+git clone git@github.com:seanshpark/libcxx.git
+   git remote add ups git@github.com:llvm-mirror/libcxx
+git clone git@github.com:seanshpark/compiler-rt.git
+    git remote add ups git@github.com:llvm-mirror/compiler-rt
+
 ```
 
-### 2) checkout 3.8 branch
+### 2) checkout release_80 branch
 ```
-cd $HOME/v/src/llvm
-git checkout origin/release_38
-git checkout -b release_38
-cd tools/clang
-git checkout release_38
-cd ../lldb
-git checkout release_38
+# branch exist for latest fork
+git checkout release_80
+
+# checkout from upstream
+git checkout release_80
+git push --set-upstream origin release_80
 ```
 
 ### 3) build for x86_64 and install; needed to cross build for arm
 ```
 # create build folder
-mkdir -p $HOME/v/build/llvm-3.8
-cd $HOME/v/build/llvm-3.8
+mkdir -p $HOME/github/seanshpark/llvm.build
+cd $HOME/github/seanshpark/llvm.build
 
 # configure
 cmake -G "Ninja" \
 -DCMAKE_BUILD_TYPE=Release \
--DCMAKE_INSTALL_PREFIX=$HOME/bin/llvm-3.8 \
--DLLVM_ENABLE_DOXYGEN=0 -DLLVM_ENABLE_TERMINFO=0 \
--DLLVM_INCLUDE_EXAMPLES=0 -DLLVM_BUILD_RUNTIME=0 -DLLVM_INCLUDE_TESTS=0 \
+-DCMAKE_INSTALL_PREFIX=$HOME/bin/llvm-80 \
+-DLLVM_INCLUDE_TESTS=0 \
 -DLLVM_TARGETS_TO_BUILD='ARM;X86;AArch64' \
--DLLDB_DISABLE_LIBEDIT=1 -DLLDB_DISABLE_CURSES=1 -DLLDB_DISABLE_PYTHON=1 \
-$HOME/v/src/llvm
+$HOME/github/seanshpark/llvm
+
+# other options
+-DLLVM_ENABLE_DOXYGEN=0 \
+-DLLVM_ENABLE_TERMINFO=0 \
+-DLLVM_INCLUDE_EXAMPLES=0 \
+-DLLVM_BUILD_RUNTIME=0 \
+-DLLDB_DISABLE_LIBEDIT=1 \
+-DLLDB_DISABLE_CURSES=1 \
+-DLLDB_DISABLE_PYTHON=1 \
+
 
 # build
 cmake --build .
@@ -77,15 +95,15 @@ cmake --build .
 cmake --build . --target install
 ```
 
-#### 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-3.8/bin` folder. it isn't installed.
+#### 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-80/bin` folder. it isn't installed.
 ```
-cp -v ./bin/clang-tblgen $HOME/bin/llvm-3.8/bin/.
+cp -v ./bin/clang-tblgen $HOME/bin/llvm-80/bin/.
 ```
 
 #### 3-2) make a symbolic link
 ```
 cd ~/bin
-ln -s llvm-3.8 llvm
+ln -s llvm-80 llvm
 
 ```
 
@@ -97,6 +115,9 @@ export LD_LIBRARY_PATH=$HOME/bin/llvm/lib:$LD_LIBRARY_PATH
 ```
 
 ### 4) cross build for arm-linux (RPi2, ubuntu 16.04, xenial)
+
+TO-BE-CHECKED
+
 ```
 # change into build for arm
 mkdir -p $HOME/v/build/llvm-3.8.arm.xenial

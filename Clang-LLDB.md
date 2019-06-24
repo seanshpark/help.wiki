@@ -5,6 +5,8 @@ Reference:
 
 ### 0) prepare `arm-rootfs-xenial` with CoreCLR tool, for Ubuntu 16.04
 
+TO-BE-CHECKED
+
 ```
 # prepare arm-linux rootfs, in coreclr folder
 cd (coreclr folder)

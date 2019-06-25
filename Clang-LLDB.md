@@ -97,7 +97,9 @@ cmake --build .
 cmake --build . --target install
 ```
 
-#### 3-1) copy `clang-tblgen` file to `/home/maxwell/bin/llvm-80/bin` folder. it isn't installed.
+#### 3-1) copy `clang-tblgen` file to `$HOME/bin/llvm-80/bin`
+
+This file isn't installed.
 ```
 cp -v ./bin/clang-tblgen $HOME/bin/llvm-80/bin/.
 ```

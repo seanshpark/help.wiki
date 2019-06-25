@@ -48,6 +48,7 @@ git clone git@github.com:seanshpark/clang.git
 git clone git@github.com:seanshpark/lldb.git
    git remote add ups git@github.com:llvm-mirror/lldb
 
+# below two won't compile. ignore these.
 cd llvm/projects
 git clone git@github.com:seanshpark/libcxx.git
    git remote add ups git@github.com:llvm-mirror/libcxx

@@ -4,6 +4,10 @@ Now my main editing tool in Linux...
 
 https://code.visualstudio.com/
 
+#### Settings
+
+https://gist.github.com/seanshpark/d26cf6d7fd8cbe9a722b0e3f4ad70d46
+
 #### Installing plugins behind proxy firewall
 
 Open user settings and add...

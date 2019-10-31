@@ -120,6 +120,20 @@ git config --local user.email "user@domain.com"
 git config --local user.name "Firstname Lastname"
 ```
 
+### Submodule
+
+Submodule update inside the submodule
+```
+git pull origin master
+```
+
+Update to parent master
+```
+git add [submodule]
+git commit -m "bla bla bla"
+git push
+```
+
 ### Better log
 
 ```

@@ -25,6 +25,41 @@ pip install -U --user keras_applications==1.0.6 --no-deps
 pip install -U --user keras_preprocessing==1.0.5 --no-deps
 ```
 
+# Inspect model
+```py
+#!/usr/bin/env python
+
+import sys
+import tensorflow as tf
+
+in_file=sys.argv[1]
+
+with tf.gfile.GFile(in_file, 'rb') as f:
+    graph_def = tf.GraphDef()
+    graph_def.ParseFromString(f.read())
+
+with tf.Graph().as_default() as graph:
+    tf.import_graph_def(graph_def, name="")
+
+fmt_str = ""
+max_op = 10
+max_sh = 10
+
+for node in graph.as_graph_def(add_shapes=True).node:
+    sh_str = str([ d.size for d in node.attr['_output_shapes'].list.shape[0].dim ])
+    max_op = max(max_op, len(node.op))
+    max_sh = max(max_sh, len(sh_str))
+
+fmt_str = "{:4d} | {:" + str(max_op) + "s} | {:" + str(max_sh) + "s}"
+
+node_order = 1
+for node in graph.as_graph_def(add_shapes=True).node:
+    sh_str = str([ d.size for d in node.attr['_output_shapes'].list.shape[0].dim ])
+    print(fmt_str.format(node_order, node.op, sh_str) + " | " + node.name)
+    node_order = node_order + 1
+
+```
+
 # Build
 
 ```

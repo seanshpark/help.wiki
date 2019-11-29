@@ -252,8 +252,8 @@ sudo apt-get install mysql-server mysql-client
 for Raspbian
 ```
 sudo apt-get install apache2 apache2-doc apache2-utils
-sudo apt-get install libapache2-mod-php5 php php-pear php5-xcache
-sudo apt-get install php5-mysql
+sudo apt-get install php php-pear
+sudo apt-get install php7-mysql libapache2-mod-php7 php7-xcache
 sudo apt-get install mysql-server mysql-client
 ```
 ### Bigger font size for mobile view of directory listing

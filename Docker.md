@@ -1,6 +1,6 @@
 # Install
 
-Follow https://docs.docker.com/install/linux/docker-ce/ubuntu/#set-up-the-repository
+Follow https://docs.docker.com/engine/install/ubuntu/
 
 # Basic
 

@@ -18,6 +18,7 @@ Development
 * [Graphics](https://github.com/seanshpark/help/wiki/Graphics)
 * [CMake](https://github.com/seanshpark/help/wiki/CMake)
 * [C++](https://github.com/seanshpark/help/wiki/Cxx)
+* [python](https://github.com/seanshpark/help/wiki/Python)
 * [Compiler](https://github.com/seanshpark/help/wiki/Compiler)
 * [Android Tips](https://github.com/seanshpark/help/wiki/Android-Tips)
 

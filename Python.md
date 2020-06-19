@@ -1,0 +1,24 @@
+## Virtual environment
+
+```
+sudo apt-get install python3-venv
+```
+
+Create and enter
+```
+virtualenv --system-site-packages -p python3 ./py3venv
+
+source ./py3venv/bin/activate
+```
+
+Install packages
+```
+pip install --upgrade pip
+pip install --upgrade numpy
+pip install --upgrade tensorflow
+```
+
+Exit
+```
+deactivate
+```

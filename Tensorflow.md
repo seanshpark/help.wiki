@@ -95,28 +95,41 @@ for node in graph.as_graph_def(add_shapes=True).node:
 
 # Build
 
+(2.3.0-dev)
 ```
 ./configure
 
-bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
+# bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
+
+bazel build \
+--config=noaws --config=nogcp --config=nohdfs --config=nonccl \
+-c opt //tensorflow/tools/pip_package:build_pip_package
+
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
-pip uninstall /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl
-pip install /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl --user
+# pip uninstall /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl
+# pip install /tmp/tensorflow_pkg/tensorflow-1.12.0-cp35-cp35m-linux_x86_64.whl --user
 ```
 Ref: https://www.tensorflow.org/install/install_sources
 
 
 ### Debug build
 ```
-bazel build --copt=-O -c dbg -c opt //tensorflow/tools/pip_package:build_pip_package
+# bazel build --copt=-O -c dbg -c opt //tensorflow/tools/pip_package:build_pip_package
+
+CC_OPT_FLAGS="-O0 -g" ./configure
+
+bazel build \
+--config=noaws --config=nogcp --config=nohdfs --config=nonccl \
+-c dbg --strip=never //tensorflow/tools/pip_package:build_pip_package
+
 ```
 for `label_image` example program,
 ```
 bazel build --copt=-O -c dbg -c opt tensorflow/examples/label_image/...
 ```
 
-## Build with CMake
+## Build with CMake ?
 
 ```
 cd tensorflow
@@ -126,7 +139,7 @@ cmake -DCMAKE_BUILD_TYPE=Release ../tensorflow/contrib/cmake
 make
 ```
 
-## Build Tensorflow Mobile JNI
+## Build Tensorflow Mobile JNI ?
 
 This only generates for 32bit ARM. AArch64 is not produced now.
 

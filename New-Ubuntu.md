@@ -322,6 +322,17 @@ Storage is keep doing things...
 sudo chmod -x /etc/cron.daily/mlocate
 ```
 
+disable auto update
+```
+sudo apt-get remove unattended-upgrades
+
+sudo touch /etc/cloud/cloud-init.disabled
+```
+
+
+
+
+
 ## To disable ALT or Window key to show search menu
 * http://askubuntu.com/questions/122209/how-do-i-modify-or-disable-the-huds-use-of-the-alt-key
   * Settings > Keyboard > Shortcuts > "Key to show the HUD" >> "BACKSPACE" to disable it

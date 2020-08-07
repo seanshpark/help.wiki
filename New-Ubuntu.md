@@ -518,3 +518,9 @@ https://help.ubuntu.com/community/Mount/USB
 3 Turn off/on switch
 
 
+## Corporate certificate
+
+- Go to /usr/local/share/ca-certificates/
+- Copy the .crt file 
+- Permissions 644
+- `sudo update-ca-certificates`

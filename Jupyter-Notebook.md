@@ -21,6 +21,10 @@ pip install --upgrade numpy --user
 pip install --upgrade jupyter --user
 ```
 
+```
+python3 -m ipykernel install --user --name=[venv_name]
+```
+replace `venv_name` with your virtual env name
 
 ### create config file
 ```

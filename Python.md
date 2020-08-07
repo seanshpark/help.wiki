@@ -16,7 +16,7 @@ Install packages
 ```
 pip install --upgrade pip
 pip install --upgrade numpy
-pip install --upgrade tensorflow
+pip install --upgrade tensorflow-cpu
 ```
 
 Exit

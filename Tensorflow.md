@@ -98,10 +98,11 @@ for node in graph.as_graph_def(add_shapes=True).node:
 ```
 ./configure
 
-# bazel build --config=opt //tensorflow/tools/pip_package:build_pip_package
+# normal
+bazel build --config=opt --config=noaws //tensorflow/tools/pip_package:build_pip_package
 
-bazel build \
---config=noaws --config=nogcp --config=nohdfs --config=nonccl \
+# minimal?
+bazel build --config=noaws --config=nogcp --config=nohdfs --config=nonccl \
 -c opt //tensorflow/tools/pip_package:build_pip_package
 
 bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg

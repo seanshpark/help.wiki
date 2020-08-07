@@ -15,6 +15,7 @@ source ./py3venv/bin/activate
 Install packages
 ```
 pip install --upgrade pip
+pip install --upgrade setuptools
 pip install --upgrade numpy
 pip install --upgrade tensorflow-cpu
 ```

@@ -1,6 +1,7 @@
 ## Virtual environment
 
 ```
+sudo apt-get install virtualenv
 sudo apt-get install python3-venv
 ```
 

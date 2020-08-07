@@ -9,8 +9,12 @@ Apache2 will proxy http://localhost:3010/ to http://domain.com/jupyter/
 ```
 sudo apt-get update
 
-sudo apt-get -y install ipython
+sudo apt-get install python3-pip python3-dev
+sudo apt-get install ipython
 
+python -m pip install --upgrade pip
+
+pip install --upgrade numpy --user
 pip install --upgrade jupyter --user
 ```
 

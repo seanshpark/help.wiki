@@ -20,3 +20,13 @@ bazel clean --expunge
 ```
 export TEST_TMPDIR=/path/to/directory
 ```
+
+## Limit resource
+
+file : `~/.bazelrc`
+
+```
+startup --batch_cpu_scheduling --io_nice_level 1
+build --jobs 1 --local_ram_resources=HOST_RAM*0.5
+test --jobs 1
+```

@@ -93,6 +93,8 @@ RestartSec=30
 WantedBy=multi-user.target
 ```
 
+Add `www-data` user to `ubuntu` group in `/etc/group` file
+
 ### register and restart
 ```
 sudo systemctl restart apache2

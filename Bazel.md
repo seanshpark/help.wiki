@@ -3,3 +3,9 @@
 ```
 bazel clean --expunge
 ```
+
+## Set cache folder
+
+```
+export TEST_TMPDIR=/path/to/directory
+```

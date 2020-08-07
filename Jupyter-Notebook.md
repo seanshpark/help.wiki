@@ -4,6 +4,16 @@ Run Jupyter-notebook as a **Service** at http://localhost:3010/
 
 Apache2 will proxy http://localhost:3010/ to http://domain.com/jupyter/
 
+### prerequisite
+
+```
+sudo apt-get update
+
+sudo apt-get -y install ipython
+
+pip install --upgrade jupyter --user
+```
+
 
 ### create config file
 ```

@@ -114,11 +114,12 @@ source venv/tf2_3_0/bin/activate
 
 # setup
 pip install --upgrade pip
+pip install --upgrade numpy
 pip install --upgrade tensorflow-cpu==2.3.0
 
 # or from build
 pip install ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl --user
-pip install numpy
+
 
 # exit
 deactivate

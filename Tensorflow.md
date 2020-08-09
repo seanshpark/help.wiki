@@ -24,40 +24,6 @@ pip install -U --user keras_applications==1.0.6 --no-deps
 pip install -U --user keras_preprocessing==1.0.5 --no-deps
 ```
 
-# With VirtualEnv
-
-```
-sudo apt-get install python-dev python-virtualenv
-
-cd ~
-
-# for TF2.1.0 as of today
-virtualenv --system-site-packages -p python3 venv/tf2_1_0
-
-# enter
-source venv/tf2_1_0/bin/activate
-
-# setup
-pip install --upgrade pip
-pip install --upgrade tensorflow==2.1.0
-# Downloading tensorflow-2.1.0-cp36-cp36m-manylinux2010_x86_64.whl (421.8 MB)
-
-pip install numpy
-
-# exit
-deactivate
-```
-
-Re-enter
-```
-source venv/tf2_1_0/bin/activate
-...
-deactivate
-```
-
-
-
-
 # Build
 
 2.3.0
@@ -132,6 +98,40 @@ flatc -t schema.fbs -- input_model.tflite
 This will create a input_model.json
 
 - https://stackoverflow.com/questions/50646958/how-to-know-tensorflow-lite-models-input-output-feature-info
+
+# With VirtualEnv
+
+```
+sudo apt-get install python-dev python-virtualenv
+
+cd ~
+
+# for TF2.3.0 as of today
+virtualenv --system-site-packages -p python3 venv/tf2_3_0
+
+# enter
+source venv/tf2_3_0/bin/activate
+
+# setup
+pip install --upgrade pip
+pip install --upgrade tensorflow-cpu==2.3.0
+
+# or from build
+pip install ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl --user
+pip install numpy
+
+# exit
+deactivate
+```
+
+Re-enter
+```
+source venv/tf2_3_0/bin/activate
+
+...
+
+deactivate
+```
 
 # Operators
 

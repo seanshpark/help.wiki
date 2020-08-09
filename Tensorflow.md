@@ -105,7 +105,7 @@ bazel build --config=opt --config=noaws //tensorflow/tools/pip_package:build_pip
 bazel build --config=noaws --config=nogcp --config=nohdfs --config=nonccl \
 -c opt //tensorflow/tools/pip_package:build_pip_package
 
-bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
+bazel-bin/tensorflow/tools/pip_package/build_pip_package ~/temp/tensorflow_pkg
 
 pip uninstall /tmp/tensorflow_pkg/tensorflow-2.2.0-cp35-cp35m-linux_x86_64.whl
 pip install /tmp/tensorflow_pkg/tensorflow-2.2.0-cp35-cp35m-linux_x86_64.whl --user

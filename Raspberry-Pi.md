@@ -59,6 +59,24 @@ Device         Boot    Start      End  Sectors  Size Id Type
 /dev/sda1    /home/maxwell/u    ext4    defaults    0    1
 ```
 
+## Mount SSD and replace work, var
+
+attach, edit `/etc/fstab`
+```
+UUID=whatever /ssd ext4 defaults 0 2
+```
+
+reboot and rsync var
+```
+sudo rsync -aqxP /var /ssd
+```
+
+change `/var` in `/etc/fstab`
+```
+/ssd/ssd /home/ubuntu/ssd none bind
+/ssd/var /var none bind
+```
+
 ## Tools and libraries
 ```
 mkdir -p $HOME/w/github/rpi && cd $HOME/w/github/rpi

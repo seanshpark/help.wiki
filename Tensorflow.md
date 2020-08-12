@@ -37,6 +37,13 @@ bazel build --config=opt --config=noaws //tensorflow/tools/pip_package:build_pip
 bazel build --config=opt --config=noaws --config=nogcp --config=nohdfs --config=nonccl \
 //tensorflow/tools/pip_package:build_pip_package
 
+# arm options?
+bazel build --config=opt --config=noaws --config=nogcp --config=nohdfs --config=nonccl \
+--copt="-mfpu=neon-vfpv4" --copt="-ftree-vectorize" \
+//tensorflow/tools/pip_package:build_pip_package
+
+# ??? --copt="-funsafe-math-optimizations" --copt="-fomit-frame-pointer"
+
 bazel-bin/tensorflow/tools/pip_package/build_pip_package ~/temp/tensorflow_pkg
 
 pip uninstall ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl

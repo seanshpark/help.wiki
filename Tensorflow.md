@@ -34,8 +34,8 @@ pip install -U --user keras_preprocessing==1.0.5 --no-deps
 bazel build --config=opt --config=noaws //tensorflow/tools/pip_package:build_pip_package
 
 # minimal?
-bazel build --config=noaws --config=nogcp --config=nohdfs --config=nonccl \
--c opt //tensorflow/tools/pip_package:build_pip_package
+bazel build --config=opt --config=noaws --config=nogcp --config=nohdfs --config=nonccl \
+//tensorflow/tools/pip_package:build_pip_package
 
 bazel-bin/tensorflow/tools/pip_package/build_pip_package ~/temp/tensorflow_pkg
 

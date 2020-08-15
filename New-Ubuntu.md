@@ -297,6 +297,14 @@ sudo apt-get install libc6-armel-cross libc6-dev-armel-cross
 sudo apt-get install binutils-arm-linux-gnueabi
 ```
 
+Python 2.x, 3.x use both
+```
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 10
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7 20
+
+# choose
+sudo update-alternatives --config python
+```
 
 
 ### Sites

@@ -10,6 +10,7 @@ Apache2 will proxy http://localhost:3010/ to http://domain.com/jupyter/
 sudo apt-get update
 
 sudo apt-get install python-is-python3
+# or use update-alternatives command
 
 sudo apt-get install build-essential libssl-dev libffi-dev
 sudo apt-get install python3-pip python3-dev

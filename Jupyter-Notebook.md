@@ -21,7 +21,7 @@ python -m pip install --upgrade numpy
 python -m pip install --upgrade jupyter
 ```
 ```
-pip install --upgrade ipykernel --user
+python -m pip install --upgrade ipykernel
 python -m ipykernel install --user --name [virtualEnv] --display-name "[displayKenrelName]"
 ```
 Look inside and edit `~/.local/share/jupyter/kernels/`

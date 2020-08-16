@@ -96,7 +96,7 @@ Description=Jupyter-Notebook
 [Service]
 Type=simple
 PIDFile=/run/jupyter-notebook.pid
-ExecStart=/usr/local/bin/jupyter-notebook --config=/home/pi/.jupyter/jupyter_notebook_config.py
+ExecStart=/home/py/.local/bin/jupyter-notebook --config=/home/pi/.jupyter/jupyter_notebook_config.py
 User=pi
 Group=pi
 WorkingDirectory=/var/jupyter
@@ -107,12 +107,12 @@ RestartSec=30
 WantedBy=multi-user.target
 ```
 
-Add `www-data` user to `ubuntu` group in `/etc/group` file
+Add `www-data` user to `pi` group in `/etc/group` file
 
 ### register and restart
 ```
-sudo systemctl restart apache2
 sudo systemctl reenable jupyter.service
 sudo systemctl restart jupyter.service
+sudo systemctl restart apache2
 ```
 

@@ -79,6 +79,9 @@ in mods-enabled/proxy.conf file
 ```
 
 restart apache2
+```
+sudo service apache2 restart
+```
 
 ### service
 

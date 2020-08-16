@@ -17,9 +17,8 @@ sudo apt-get install python3-pip python3-dev
 sudo apt-get install ipython3
 
 python -m pip install --upgrade pip
-
-pip install --upgrade numpy --user
-pip install --upgrade jupyter --user
+python -m pip install --upgrade numpy
+python -m pip install --upgrade jupyter
 ```
 ```
 pip install --upgrade ipykernel --user

@@ -66,16 +66,16 @@ c.NotebookApp.ip = '192.168.1.100'
 ```
 
 ### set apache2 proxy to foward to internet
-in mods-enabled/proxy.conf file
-```
-        ProxyPass /jupyter http://127.0.0.1:3010/jupyter
-        ProxyPassReverse /jupyter http://127.0.0.1:3010/jupyter
-```
-
 enable proxy
 ```
 sudo a2enmod proxy
 sudo a2enmod proxy_http
+```
+
+in mods-enabled/proxy.conf file
+```
+        ProxyPass /jupyter http://127.0.0.1:3010/jupyter
+        ProxyPassReverse /jupyter http://127.0.0.1:3010/jupyter
 ```
 
 restart apache2

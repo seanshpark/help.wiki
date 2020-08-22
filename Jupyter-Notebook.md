@@ -60,6 +60,8 @@ c.NotebookApp.base_url = '/jupyter/'
 c.NotebookApp.open_browser = False
 c.NotebookApp.password = u'sha1:whatever-the-result'
 c.NotebookApp.port = 3010
+
+c.NotebookApp.allow_origin='*'
 ```
 
 to run without apache proxy

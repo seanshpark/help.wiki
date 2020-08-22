@@ -16,6 +16,8 @@ sudo apt-get install build-essential libssl-dev libffi-dev
 sudo apt-get install python3-pip python3-dev
 sudo apt-get install ipython3
 
+
+
 python -m pip install --upgrade pip
 python -m pip install --upgrade numpy
 python -m pip install --upgrade jupyter
@@ -116,3 +118,18 @@ sudo systemctl restart jupyter.service
 sudo systemctl restart apache2
 ```
 
+### Debug
+
+add
+```
+c.Session.debug = True
+```
+to config
+
+add `--debug` to `/etc/systemd/system/jupyter.service`
+
+```
+sudo systemctl daemon-reload
+sudo systemctl restart jupyter.service
+sudo systemctl status jupyter.service
+```

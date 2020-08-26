@@ -96,6 +96,12 @@ bazel build --config=opt //tensorflow/contrib/android:libtensorflow_inference.so
 
 Output resides as something like `./bazel-tensorflow/bazel-out/armeabi-v7a-py3-opt/bin/tensorflow/contrib/android/libtensorflow_inference.so`
 
+## Purge cache
+
+```
+bazel clean --expunge
+```
+
 ## TFlite model JSON
 
 ```

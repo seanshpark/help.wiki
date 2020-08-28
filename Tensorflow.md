@@ -136,8 +136,10 @@ pip install --upgrade numpy
 pip install --upgrade tensorflow-cpu==2.3.0
 
 # or from build
-pip install ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl --user
+pip install ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl
 
+# 2.3.0 Py3.5
+pip install /tmp/tensorflow_pkg/tensorflow-2.3.0-cp36-cp36m-linux_x86_64.whl
 
 # exit
 deactivate

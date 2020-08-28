@@ -17,7 +17,10 @@ sudo apt-get install python3-pip python3-dev
 sudo apt-get install ipython3
 ```
 Enter VENV
-
+```
+source ~/venv/tf2_3_0/bin/activate
+```
+Install packages
 ```
 python -m pip install --upgrade pip
 python -m pip install --upgrade numpy

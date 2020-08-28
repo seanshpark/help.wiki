@@ -50,7 +50,12 @@ pip uninstall ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl
 pip install ~/temp/tensorflow_pkg/tensorflow-2.3.0-cp35-cp35m-linux_x86_64.whl --user
 ```
 Ref: https://www.tensorflow.org/install/install_sources
+```
+bazel-bin/tensorflow/tools/pip_package/build_pip_package /tmp/tensorflow_pkg
 
+pip uninstall /tmp/tensorflow_pkg/tensorflow-2.3.0-cp36-cp36m-linux_x86_64.whl
+pip install /tmp/tensorflow_pkg/tensorflow-2.3.0-cp36-cp36m-linux_x86_64.whl --user
+```
 
 ### Debug build
 ```

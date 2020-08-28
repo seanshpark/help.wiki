@@ -16,22 +16,12 @@ sudo apt-get install build-essential libssl-dev libffi-dev
 sudo apt-get install python3-pip python3-dev
 sudo apt-get install ipython3
 
-
-
 python -m pip install --upgrade pip
 python -m pip install --upgrade numpy
 python -m pip install --upgrade jupyter
-```
-```
-python -m pip install --upgrade ipykernel
-python -m ipykernel install --user --name [virtualEnv] --display-name "[displayKenrelName]"
-```
-Look inside and edit `~/.local/share/jupyter/kernels/`
 
+python -m pip install --upgrade ipykernel
 ```
-python3 -m ipykernel install --user --name=[venv_name]
-```
-replace `venv_name` with your virtual env name
 
 ### create config file
 ```
@@ -72,7 +62,7 @@ c.NotebookApp.ip = '192.168.1.100'
 # register kernel from venv
 
 ```
-ipython kernel install --name "Py3VenvTF3" --user
+python3 -m ipython kernel install --user --name "Py3VenvTF3"
 ```
 ```
 $ which python3

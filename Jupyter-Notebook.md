@@ -69,6 +69,22 @@ to run without apache proxy
 c.NotebookApp.ip = '192.168.1.100'
 ```
 
+# register kernel from venv
+
+```
+ipython kernel install --name "Py3VenvTF3" --user
+```
+```
+$ which python3
+/.../venv/tf2_3_0/bin/python3
+```
+```
+vi ~/.local/share/jupyter/kernels/py3venvtf3/kernel.json
+```
+edit `python3` path to above `python3` path
+
+# as service
+
 ### set apache2 proxy to foward to internet
 enable proxy
 ```

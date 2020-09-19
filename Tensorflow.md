@@ -158,6 +158,12 @@ deactivate
 
 Search with `REGISTER_OP` in `tensorflow/core` folder
 
+# Check
+
+```
+python3 -c 'import tensorflow as tf; print(tf.__version__)' 
+```
+
 # Inspect model
 ```py
 #!/usr/bin/env python

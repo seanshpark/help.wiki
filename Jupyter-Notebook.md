@@ -45,7 +45,7 @@ jupyter notebook --generate-config
 ```
 will create
 ```
-/home/pi/.jupyter/jupyter_notebook_config.py
+$HOME/.jupyter/jupyter_notebook_config.py
 ```
 
 ### create password

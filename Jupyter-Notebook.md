@@ -78,7 +78,7 @@ c.NotebookApp.ip = '192.168.1.100'
 # register kernel from venv
 
 ```
-python3 -m ipython kernel install --user --name "Py3VenvTF3"
+python3 -m IPython kernel install --user --name "Py3_TF230"
 ```
 ```
 $ which python3

@@ -15,6 +15,9 @@ sudo apt-get install python-is-python3
 sudo apt-get install build-essential libssl-dev libffi-dev
 sudo apt-get install python3-pip python3-dev
 sudo apt-get install ipython3
+
+python -m pip install --upgrade ipykernel --user
+python -m pip install --upgrade ipython --user
 ```
 Enter VENV
 ```

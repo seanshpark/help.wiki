@@ -85,7 +85,7 @@ $ which python3
 /.../venv/tf2_3_0/bin/python3
 ```
 ```
-vi ~/.local/share/jupyter/kernels/py3venvtf3/kernel.json
+vi ~/.local/share/jupyter/kernels/py3_tf230/kernel.json
 ```
 edit `python3` path to above `python3` path
 

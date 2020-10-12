@@ -317,6 +317,10 @@ sudo update-alternatives --config python
 sudo dpkg --configure -a
 ```
 
+```
+sudo dpkg -P --force-depends [package] [package] ...
+```
+
 ## Drivers
 
 ### nvidia

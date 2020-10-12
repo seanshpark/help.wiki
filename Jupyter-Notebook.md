@@ -19,8 +19,8 @@ sudo apt-get install ipython3
 python -m pip install --upgrade ipykernel --user
 python -m pip install --upgrade ipython --user
 python -m pip install --upgrade pip --user
-# for TF2.3.0, use 1.19.0
-python -m pip install --upgrade numpy==1.19.0 --user
+# for TF2.3.0, < 1.19.0
+python -m pip install --upgrade numpy==1.18 --user
 python -m pip install --upgrade jupyter --user
 python -m pip install --upgrade pandas --user
 python -m pip install --upgrade scipy --user
@@ -32,7 +32,7 @@ source ~/venv/tf2_3_0/bin/activate
 Install packages
 ```
 python -m pip install --upgrade pip
-python -m pip install --upgrade numpy==1.19.0
+python -m pip install --upgrade numpy==1.18
 python -m pip install --upgrade jupyter
 python -m pip install --upgrade pandas
 python -m pip install --upgrade scipy

@@ -319,6 +319,9 @@ sudo dpkg --configure -a
 
 ```
 sudo dpkg -P --force-depends [package] [package] ...
+sudo apt clean
+sudo apt -f install
+sudo apt install [package] [package] ...
 ```
 
 ## Drivers

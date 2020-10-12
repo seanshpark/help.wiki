@@ -33,6 +33,9 @@ sudo systemctl set-default graphical.target
 
 reboot again.
 
+## cuda tool kit
+
+https://developer.nvidia.com/cuda-downloads
 
 ## cuda tool kit 10.1
 (2019-04-10)

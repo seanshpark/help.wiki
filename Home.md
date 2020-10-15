@@ -67,6 +67,7 @@ Hot documents
 * https://www.d2l.ai/index.html
 
 Rest!
+* [Guitar](https://github.com/seanshpark/help/wiki/Guitar)
 * https://xkcd.com/927/
 * https://codingcompetitions.withgoogle.com/kickstart
 * https://gist.github.com/roachhd/1f029bd4b50b8a524f3c

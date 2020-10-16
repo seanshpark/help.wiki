@@ -32,6 +32,21 @@ remove already deleted branches in remote
 git remote prune origin
 ```
 
+change tracking upstream
+
+```
+git push -u origin branch_name
+```
+
+```
+git branch branch_name --set-upstream-to your_new_remote/branch_name
+```
+or
+```
+git branch branch_name -u your_new_remote/branch_name
+```
+
+
 
 #### editing pull request
 

@@ -1,3 +1,11 @@
+## 256 color
+
+add this to top of `.profile
+```
+export TERM="screen-256color"
+```
+- to make tmux color working
+
 ## Network address
 
 `/etc/network/interfaces`

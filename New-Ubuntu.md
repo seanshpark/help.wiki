@@ -6,6 +6,13 @@ export TERM="screen-256color"
 ```
 - to make tmux color working
 
+check
+```
+$ tput colors
+256
+```
+
+
 ## Network address
 
 `/etc/network/interfaces`

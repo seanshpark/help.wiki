@@ -2,7 +2,7 @@
 
 add this to top of `.profile
 ```
-export TERM="screen-256color"
+export TERM="xterm-256color"
 ```
 - to make tmux color working
 

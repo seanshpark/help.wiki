@@ -187,3 +187,8 @@ And run
 ```
 git config --global core.excludesfile ~/.gitignore_global
 ```
+
+
+### Amend multiple commits
+
+- https://wideopentech.com/how-do-i-amend-multiple-commits-with-git/

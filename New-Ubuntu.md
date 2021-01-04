@@ -1,6 +1,6 @@
 ## 256 color
 
-add this to top of `.profile
+add this to top of `.profile` file.
 ```
 export TERM="xterm-256color"
 ```

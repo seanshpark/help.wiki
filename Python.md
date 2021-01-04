@@ -1,6 +1,6 @@
 ## Learn
 
-- https://docs.python-guide.org/
+- [The Hitchhiker’s Guide to Python!](https://docs.python-guide.org/)
    - https://buildmedia.readthedocs.org/media/pdf/python-guide/latest/python-guide.pdf
 
 ## Virtual environment

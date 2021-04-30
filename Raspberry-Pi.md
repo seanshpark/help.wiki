@@ -117,6 +117,16 @@ Temperature
 * http://www.elinux.org/RPI_vcgencmd_usage
 * `vcgencmd get_config int`
 
+```
+#!/bin/bash
+
+cpu=$(</sys/class/thermal/thermal_zone0/temp)
+echo "$((cpu/1000)) c"
+
+clock=$(</sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq)
+echo "$((clock/1000)) MHz"
+```
+
 
 ### Remote debug with gdb
 

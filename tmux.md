@@ -30,6 +30,7 @@ Tmux with multiple window bash script
 tmux new-session -d -s "one"
 
 tmux new-window -c "/home/maxwell/one" -n "one"
+tmux new-window -c "/home/maxwell/one.draft" -n "one.drat"
 
 tmux attach-session -t "one"
 ```

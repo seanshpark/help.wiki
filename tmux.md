@@ -22,6 +22,19 @@ set -g mouse on
 ```
 - mouse selection is not working as it used to. cannot use in os-x
 
+Tmux with multiple window bash script
+
+```
+#!/bin/bash
+
+tmux new-session -d -s "one"
+
+tmux new-window -c "/home/maxwell/one" -n "one"
+
+tmux attach-session -t "one"
+```
+
+
 Tutorial
 - https://www.linode.com/docs/networking/ssh/persistent-terminal-sessions-with-tmux/
 

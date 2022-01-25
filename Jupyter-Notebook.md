@@ -163,13 +163,19 @@ sudo systemctl status jupyter.service
 
 ```
 vi ~/.jupyter/custom/custom.css
-
+```
+```css
 .CodeMirror {
   font-family: Consolas;
   font-size: 10pt;
 }
 
 div.output pre {
+  font-family: Consolas;
+  font-size: 10pt;
+}
+
+div.prompt {
   font-family: Consolas;
   font-size: 10pt;
 }

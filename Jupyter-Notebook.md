@@ -161,6 +161,7 @@ sudo systemctl status jupyter.service
 
 ## Custom font
 
+edit `custom.css` or create if not exist
 ```
 vi ~/.jupyter/custom/custom.css
 ```

@@ -158,3 +158,19 @@ sudo systemctl daemon-reload
 sudo systemctl restart jupyter.service
 sudo systemctl status jupyter.service
 ```
+
+### Custom font
+
+```
+vi ~/.jupyter/custom/custom.css
+
+.CodeMirror {
+  font-family: Consolas;
+  font-size: 10pt;
+}
+
+div.output pre {
+  font-family: Consolas;
+  font-size: 10pt;
+}
+```

@@ -159,7 +159,7 @@ sudo systemctl restart jupyter.service
 sudo systemctl status jupyter.service
 ```
 
-### Custom font
+## Custom font
 
 ```
 vi ~/.jupyter/custom/custom.css

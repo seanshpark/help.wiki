@@ -141,3 +141,7 @@ How to disable auto matic reboot after the installation of updates using the Reg
 ### Disable cortana 
 
 Ref: https://www.howtogeek.com/265027/how-to-disable-cortana-in-windows-10/
+
+### Remote desktop
+
+Settings file: `C:\Users\(user)\Documents\Default.drp`

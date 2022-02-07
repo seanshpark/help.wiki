@@ -1,3 +1,9 @@
+## Flash img to SD card
+
+```
+sudo dd if=what_ever.img of=/dev/sdj status=progress bs=4M
+```
+
 ## Setup with Ubuntu 18.04 LTS
 
 ### Ubuntu Server aarch64 now available
@@ -313,10 +319,4 @@ Socket(s):             1
 Model name:            ARMv7 Processor rev 4 (v7l)
 CPU max MHz:           1200.0000
 CPU min MHz:           600.0000
-```
-
-# Flash img to SD card
-
-```
-sudo dd if=what_ever.img of=/dev/sdj status=progress bs=4M
 ```

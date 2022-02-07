@@ -315,3 +315,8 @@ CPU max MHz:           1200.0000
 CPU min MHz:           600.0000
 ```
 
+# Flash img to SD card
+
+```
+sudo dd if=what_ever.img of=/dev/sdj status=progress bs=4M
+```

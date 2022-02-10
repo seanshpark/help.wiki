@@ -114,6 +114,8 @@ Edit `/etc/fstab` to reflect above changes
 sudo touch /forcefsck
 ```
 
+and reboot
+
 ## Samba
 
 ```

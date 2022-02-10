@@ -108,6 +108,12 @@ grep SwapTotal /proc/meminfo
 
 Edit `/etc/fstab` to reflect above changes
 
+## force fsck on reboot
+
+```
+sudo touch /forcefsck
+```
+
 ## Samba
 
 ```

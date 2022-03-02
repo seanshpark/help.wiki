@@ -25,6 +25,12 @@ python -m pip install --upgrade jupyter --user
 python -m pip install --upgrade pandas --user
 python -m pip install --upgrade scipy --user
 ```
+
+Creae VENV
+```
+python3 -m venv ~/venv/tf2_3_0
+```
+
 Enter VENV
 ```
 source ~/venv/tf2_3_0/bin/activate

@@ -505,7 +505,7 @@ vi ~/.profile
 ```
 ```
 export HTTP_PROXY=http://127.0.0.1:8080/
-export HTTPS_PROXY=https://127.0.0.1:8080/
+export HTTPS_PROXY=http://127.0.0.1:8080/
 ```
 
 ## apt
@@ -535,7 +535,7 @@ ref: https://stackoverflow.com/questions/11211705/setting-proxy-in-wget
 ## git
 
 ```
-git config --global https.proxy https://127.0.0.1:8080/
+git config --global https.proxy http://127.0.0.1:8080/
 git config --global http.proxy http://127.0.0.1:8080/
 ```
 

@@ -508,6 +508,9 @@ export HTTP_PROXY=http://127.0.0.1:8080/
 export HTTPS_PROXY=http://127.0.0.1:8080/
 ```
 
+why `HTTPS_PROXY=http://` ?
+- https://www.python-httpx.org/advanced/#forward-vs-tunnel
+
 ## apt
 
 ```

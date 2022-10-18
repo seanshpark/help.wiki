@@ -33,7 +33,7 @@ iface enp0s5 inet static
 ```
 sudo apt-get update
 sudo apt-get install ssh vim samba git build-essential cmake pkg-config
-sudo apt-get install tree stop tmux
+sudo apt-get install tree htop tmux
 sudo apt-get install autoconf libtool
 sudo apt-get install xutils-dev
 ```

@@ -32,10 +32,10 @@ iface enp0s5 inet static
 ## Initial programs
 ```
 sudo apt-get update
-sudo apt-get install ssh vim samba git build-essential cmake pkg-config
+sudo apt-get install ssh vim samba git build-essential 
+sudo apt-get install cmake pkg-config autoconf libtool
+sudo apt-get install xutils-dev ifconfig
 sudo apt-get install tree htop tmux
-sudo apt-get install autoconf libtool
-sudo apt-get install xutils-dev
 ```
 
 ## SSH KEY Init

@@ -178,6 +178,13 @@ sudo dumpe2fs /dev/sda1 | grep -e 'Block size'
 sudo systemctl restart smbd
 ```
 
+#### problem with Windows connect
+(1) update `global` item with
+```
+usershare allow guests = no
+```
+(2) connect with `\\WORKGROUP\user`
+
 ## NFS
 
 reference

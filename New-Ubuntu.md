@@ -108,6 +108,33 @@ grep SwapTotal /proc/meminfo
 
 Edit `/etc/fstab` to reflect above changes
 
+## Swap on Ubuntu 22.04
+
+`swapfile` in roots is managed by system daemon
+
+```
+sudo systemctl status swapfile.swap
+```
+
+to disable
+```
+sudo systemctl mask swapfile.swap
+```
+
+to enable
+```
+sudo systemctl unmask swapfile.swap
+```
+
+current
+```
+$ sudo systemctl status swapfile.swap
+○ swapfile.swap
+     Loaded: masked (Reason: Unit swapfile.swap is masked.)
+     Active: inactive (dead)
+```
+
+
 ## force fsck on reboot
 
 ```

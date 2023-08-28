@@ -149,6 +149,11 @@ git commit -m "bla bla bla"
 git push
 ```
 
+Update submodules
+```
+git submodule update --init --recursive
+```
+
 ### Better log
 
 ```

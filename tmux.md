@@ -27,12 +27,29 @@ Tmux with multiple window bash script
 ```
 #!/bin/bash
 
-tmux new-session -d -s "one"
+session="one"
 
-tmux new-window -c "/home/maxwell/one" -n "one"
-tmux new-window -c "/home/maxwell/one.draft" -n "one.drat"
+tmux new-session -d -s $session
 
-tmux attach-session -t "one"
+tmux set-window-option -g window-status-current-style fg=red,bg=white
+tmux set-option status-style fg=white,bg=red
+
+window=1
+tmux new-window -t $session:$window -n 'one'
+tmux send-keys -t $session:$window 'cd ~/github/seanshpark/one' C-m
+tmux send-keys -t $session:$window 'source /.../venvone/bin/activate' C-m
+
+window=2
+tmux new-window -t $session:$window -n 'one.dr'
+tmux send-keys -t $session:$window 'cd ~/github/seanshpark/one.draft' C-m
+tmux send-keys -t $session:$window 'source /.../venvone/bin/activate' C-m
+
+window=3
+tmux new-window -t $session:$window -n 'run.dr'
+tmux send-keys -t $session:$window 'cd ~/github/seanshpark/one.draft' C-m
+tmux send-keys -t $session:$window 'source /.../venvone/bin/activate' C-m
+
+tmux attach-session -t $session
 ```
 
 

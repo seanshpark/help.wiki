@@ -8,6 +8,10 @@ Hobby
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
 * [Colours! 2^](https://material.io/design/color/the-color-system.html)
 
+Markdown
+* [Math](https://en.wikibooks.org/wiki/LaTeX/Mathematics)
+* [emoji](https://gist.github.com/rxaviers/7360908)
+
 Development
 * [GIT help](https://github.com/seanshpark/help/wiki/GIT-help)
 * [Clang+LLDB](https://github.com/seanshpark/help/wiki/Clang-LLDB)

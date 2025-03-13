@@ -1,5 +1,11 @@
 ## Play with electronic circuits!
 
+### 3.3V vs 5V level shifter with MOSFET
+- for I2C between Raspberry Pi and 5V circuits
+- use 2N7000
+  - S to 3.3V signal, 10K to 3.3V
+  - G to 3.3V
+  - D to 5V signal, 10K to 5V
 
 ## Sites
 

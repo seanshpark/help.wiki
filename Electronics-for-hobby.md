@@ -6,6 +6,7 @@
   - S to 3.3V signal, 10K to 3.3V
   - G to 3.3V
   - D to 5V signal, 10K to 5V
+- circuit at https://analogcircuitdesign.com/level-shifter-circuit/
 
 ## Sites
 

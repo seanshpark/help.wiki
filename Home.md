@@ -7,6 +7,7 @@ Hobby
 * [Jupyter Notebook](https://github.com/seanshpark/help/wiki/Jupyter-Notebook)
 * [Colours! ^](http://www.graphviz.org/doc/info/colors.html)
 * [Colours! 2^](https://material.io/design/color/the-color-system.html)
+* [Electronics](https://github.com/seanshpark/help/wiki/Electronics-for-hobby)
 
 Markdown
 * [Math](https://en.wikibooks.org/wiki/LaTeX/Mathematics)

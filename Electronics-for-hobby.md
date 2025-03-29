@@ -11,3 +11,4 @@
 ## Sites
 
 - [RLC Low-pass Filter Design Tool](http://sim.okawa-denshi.jp/en/RLCtool.php)
+- [KiCad](https://www.kicad.org/) Schematic and PCB

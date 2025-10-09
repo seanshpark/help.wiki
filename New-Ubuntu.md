@@ -91,22 +91,31 @@ sudo mount -a
 lsblk -o +UUID,MODEL,MOUNTPOINT,SIZE
 ```
 
-## Swap on Ubuntu 18.04
+## Swap with file
 
 - https://bogdancornianu.com/change-swap-size-in-ubuntu/
 
 ```
 # make 8G swap
-sudo dd if=/dev/zero of=/var/swapfile bs=2048 count=4194304
-sudo chmod 600 /var/swapfile
+sudo dd if=/dev/zero of=/mnt/sda/swapfile bs=2048 count=4194304
+sudo chmod 600 /mnt/sda/swapfile
 
 sudo swapoff -a
-sudo mkswap /var/swapfile
-sudo swapon /var/swapfile
+sudo mkswap /mnt/sda/swapfile
+sudo swapon /mnt/sda/swapfile
+
 grep SwapTotal /proc/meminfo
 ```
 
 Edit `/etc/fstab` to reflect above changes
+
+for example
+```
+UUID=5db8f030-53ec-4b5d-878a-b0aab0af7208	/mnt/sda	ext4	defaults,errors=remount-ro	0	2
+
+/mnt/sda/swapfile	none	swap	sw	0	0
+```
+
 
 ## Swap on Ubuntu 22.04
 

@@ -91,9 +91,14 @@ undo add file
 git reset <filename>
 ```
 
+check all untracked files
+```
+git clean -ndx .
+```
+
 remove all untracked files
 ```
-git clean -df
+git clean -dfx .
 ```
 
 #### patch
